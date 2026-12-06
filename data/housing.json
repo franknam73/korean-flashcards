@@ -1,0 +1,1922 @@
+[
+  {
+    "id": "housing-001",
+    "korean": "전세",
+    "pos": "Noun",
+    "english": "jeonse (lump-sum deposit lease with no monthly rent)",
+    "nuance": "A uniquely Korean housing lease system where the tenant pays a large refundable deposit upfront—typically 50% to 80% of the property's value—for a two-year term instead of monthly rent.",
+    "sentences": [
+      {
+        "ko": "요즘 용산 쪽 아파트 전세 매물이 귀해서 조건 맞는 집 찾기가 쉽지 않아요.",
+        "en": "Jeonse listings for apartments around Yongsan are scarce these days, so it's not easy to find a place that fits my criteria.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "이번에 반전세 대신 그냥 전세로 갈아타기로 마음먹었어.",
+        "en": "This time I decided to switch straight to a full jeonse instead of a hybrid deposit-and-rent lease.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "전세 계약 체결 전에는 반드시 등기부등본과 보증보험 가입 가능 여부를 확인하셔야 합니다.",
+        "en": "Before signing a jeonse lease, you must check the property register and confirm eligibility for deposit guarantee insurance.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-002",
+    "korean": "월세",
+    "pos": "Noun",
+    "english": "monthly rent",
+    "nuance": "Refers both to the lease type (a smaller deposit plus monthly rent) and the monthly rent payment itself; increasingly common in central Seoul officetels and high-end apartments.",
+    "sentences": [
+      {
+        "ko": "서초동 오피스텔 월세가 작년보다 꽤 올라서 재계약 조건을 조율 중이에요.",
+        "en": "Monthly rent for Seocho-dong officetels went up quite a bit compared to last year, so I'm negotiating renewal terms.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "목돈을 묶어 두는 것보다 월세 내면서 현금 흐름을 유지하는 게 낫더라.",
+        "en": "I found it's better to pay monthly rent and keep my cash flow liquid than to tie up a large lump sum.",
+        "context": "Friends / Casual (-더라)"
+      },
+      {
+        "ko": "매달 25일에 월세가 임대인 계좌로 정상 이체되도록 설정해 두었습니다.",
+        "en": "I have set up the monthly rent to transfer automatically to the landlord's account on the 25th of each month.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-003",
+    "korean": "보증금",
+    "pos": "Noun",
+    "english": "security deposit",
+    "nuance": "Paid upfront for both 월세 and 전세 leases and returned upon moving out; in Korea, tenants often adjust the ratio between 보증금 and 월세 during negotiations.",
+    "sentences": [
+      {
+        "ko": "보증금을 조금 더 올리는 대신 월세를 낮출 수 있는지 집주인분께 여쭤봤어요.",
+        "en": "I asked the landlord if we could lower the monthly rent in exchange for raising the security deposit a bit.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "이사 나가는 날 보증금 제때 돌려받으려면 미리 일정 맞춰 두는 게 좋아.",
+        "en": "To get your security deposit back on time on moving day, it's good to coordinate the schedule well in advance.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "퇴실 점검을 마친 후 특이 사항이 없으면 보증금 전액을 당일 반환해 드립니다.",
+        "en": "After the move-out inspection, if there are no issues, the full security deposit will be refunded the same day.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-004",
+    "korean": "관리비",
+    "pos": "Noun",
+    "english": "building maintenance fee",
+    "nuance": "A monthly charge in Korean apartments and officetels covering common-area upkeep, security, elevators, and often bundled utilities like water or heating; officetel 관리비 tends to be higher per square meter.",
+    "sentences": [
+      {
+        "ko": "이번 달 관리비 고지서를 보니 에어컨을 자주 틀어서 전기료가 꽤 나왔네요.",
+        "en": "Looking at this month's maintenance bill, the electricity portion came out pretty high because I ran the AC often.",
+        "context": "Everyday / Polite (-네요)"
+      },
+      {
+        "ko": "오피스텔은 평수에 비해 관리비가 은근히 많이 나와서 계약 전에 꼭 확인해야 해.",
+        "en": "Officetels have surprisingly high maintenance fees for their size, so you really have to check before signing.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "관리비 세부 내역은 아파트 공식 앱이나 관리사무소에서 확인하실 수 있습니다.",
+        "en": "You can check the itemized breakdown of the maintenance fee on the apartment's official app or at the management office.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-005",
+    "korean": "공과금",
+    "pos": "Noun",
+    "english": "utility bills (electricity, gas, water, etc.)",
+    "nuance": "Umbrella term for public utility charges and municipal fees billed separately from or alongside building management fees.",
+    "sentences": [
+      {
+        "ko": "예전에는 종이 고지서로 공과금을 냈는데 요즘은 전부 모바일 앱으로 처리해요.",
+        "en": "I used to pay utility bills with paper statements, but these days I handle everything through mobile apps.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "혼자 사니까 수도세랑 가스비 같은 공과금은 생각보다 얼마 안 나오더라.",
+        "en": "Since I live alone, utility bills like water and gas come out to less than I expected.",
+        "context": "Friends / Casual (-더라)"
+      },
+      {
+        "ko": "이사 당일에는 기존 거주지의 모든 공과금을 최종 정산하신 뒤 영수증을 보관하시기 바랍니다.",
+        "en": "On moving day, please settle all utility bills for your previous residence and keep the receipts.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-006",
+    "korean": "부동산",
+    "pos": "Noun",
+    "english": "real estate; real estate agency",
+    "nuance": "Used both for the real estate market/property in general and colloquially for the neighborhood brokerage office (공인중개사 사무소) on the street corner.",
+    "sentences": [
+      {
+        "ko": "주말 오전에 성수동 근처 부동산 두 군데 들러서 매물 시세를 좀 알아보려고 해요.",
+        "en": "I'm planning to stop by two real estate offices near Seongsu-dong on Saturday morning to check current listing prices.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "요즘 부동산 경기가 조용해서 급하게 움직이기보다는 천천히 지켜보고 있어.",
+        "en": "The real estate market is quiet lately, so I'm watching slowly rather than making a rushed move.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "해당 단지의 최근 실거래가와 부동산 동향 자료를 정리해 메일로 보내드렸습니다.",
+        "en": "I have compiled the recent transaction prices and real estate trend data for that complex and emailed them to you.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-007",
+    "korean": "공인중개사",
+    "pos": "Noun",
+    "english": "licensed real estate agent",
+    "nuance": "The official title for a state-licensed Korean broker; verifying that the agent handling your lease is a registered 공인중개사 rather than an unlicensed assistant is standard practice.",
+    "sentences": [
+      {
+        "ko": "마포 쪽에서 오래 일하신 공인중개사분이라 단지별 장단점을 아주 정확하게 짚어 주셨어요.",
+        "en": "Because the licensed realtor has worked in Mapo for a long time, they pinpointed the pros and cons of each complex very accurately.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "믿을 만한 공인중개사 한 분 알아 두면 나중에 이사할 때 훨씬 수월해.",
+        "en": "If you get to know one trustworthy realtor, it makes things way smoother when you move later.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "계약서 작성 시 담당 공인중개사의 자격 등록 번호와 서명 날인을 반드시 확인하십시오.",
+        "en": "When drafting the contract, please be sure to verify the licensed agent's registration number, signature, and seal.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-008",
+    "korean": "계약 갱신",
+    "pos": "Noun",
+    "english": "lease renewal / contract renewal",
+    "nuance": "Used for extending a residential lease (typically under Korea's 2+2 year tenant renewal right, 계약갱신청구권) as well as commercial or service contracts.",
+    "sentences": [
+      {
+        "ko": "지금 사는 아파트가 조용하고 편해서 이번 가을에 계약 갱신을 하려고 해요.",
+        "en": "The apartment I live in now is quiet and comfortable, so I'm planning to renew the lease this fall.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "계약 갱신 의사는 만기 최소 두 달 전에는 집주인한테 명확하게 얘기해 둬야 해.",
+        "en": "You need to clearly tell the landlord your intention to renew at least two months before the lease expires.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "임대차 계약 갱신과 관련하여 변경된 조건이 있는지 이번 주 내로 회신 부탁드립니다.",
+        "en": "Please reply within this week regarding whether there are any revised terms for the lease renewal.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-009",
+    "korean": "확정일자",
+    "pos": "Noun",
+    "english": "fixed date stamp (official lease date registration)",
+    "nuance": "A crucial legal step for Korean tenants: getting a date stamp on your lease contract at the 주민센터 or online establishes your priority claim to your security deposit if the property is auctioned.",
+    "sentences": [
+      {
+        "ko": "잔금 치르자마자 주민센터에 들러서 전입신고랑 확정일자까지 한 번에 받았어요.",
+        "en": "Right after paying the final balance, I stopped by the district office and got my move-in registration and fixed date stamp all at once.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "요즘은 인터넷등기소에서도 확정일자 신청할 수 있어서 굳이 평일에 연차 안 써도 돼.",
+        "en": "These days you can apply for the fixed date stamp on the online registry too, so you don't even need to take a weekday off.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "보증금 보호를 위해 이사 당일 확정일자를 부여받으신 후 계약서 원본을 안전하게 보관하셔야 합니다.",
+        "en": "To protect your deposit, you must obtain the fixed date stamp on moving day and keep the original contract safe.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-010",
+    "korean": "전입신고",
+    "pos": "Noun",
+    "english": "move-in registration / change-of-address report",
+    "nuance": "Legally required within 14 days of moving to a new residence in Korea; paired with 확정일자, it grants legal opposing power (대항력) for tenants.",
+    "sentences": [
+      {
+        "ko": "이사 짐 정리 끝나자마자 정부24 앱으로 전입신고부터 먼저 신청했어요.",
+        "en": "As soon as I finished unpacking, I submitted my move-in registration first through the Gov24 app.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "전입신고 늦어지면 과태료 나올 수도 있으니까 이사하고 바로 처리해.",
+        "en": "If your move-in registration is late you could get fined, so take care of it right after you move.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "신규 주소지로 전입신고가 완료되면 다음 날 0시부터 법적 대항력이 발생합니다.",
+        "en": "Once move-in registration to the new address is complete, legal tenant protection takes effect from midnight the next day.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-011",
+    "korean": "입지",
+    "pos": "Noun",
+    "english": "location / site advantages",
+    "nuance": "Goes beyond mere address—it evaluates the strategic convenience of a property's surroundings, including transit access, Han River proximity, parks, hospitals, and neighborhood infrastructure.",
+    "sentences": [
+      {
+        "ko": "건물이 아주 새것은 아니지만 한강 공원이랑 지하철역이 가까워서 입지가 정말 좋아요.",
+        "en": "The building isn't brand new, but it's close to Han River Park and the subway station, so the location is fantastic.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "결국 서울에서 집 고를 때는 인테리어보다 입지가 제일 중요하더라고.",
+        "en": "In the end, when picking a place in Seoul, location matters way more than the interior.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "본 단지는 여의도와 광화문 업무지구 접근성이 뛰어난 핵심 입지를 갖추고 있습니다.",
+        "en": "This complex offers a prime location with excellent access to the Yeouido and Gwanghwamun business districts.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-012",
+    "korean": "채광",
+    "pos": "Noun",
+    "english": "natural lighting / sunlight exposure",
+    "nuance": "One of the top priorities when viewing Seoul apartments; good 채광 keeps a home warm in winter, reduces dampness and mold, and lifts daily mood.",
+    "sentences": [
+      {
+        "ko": "오후에 집을 보러 갔는데 거실 끝까지 햇빛이 깊게 들어와서 채광이 무척 마음에 들었어요.",
+        "en": "I went to view the apartment in the afternoon, and sunlight reached all the way across the living room—I really loved the natural light.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "겨울에 난방비 아끼려면 채광 좋은 집을 고르는 게 확실히 유리해.",
+        "en": "To save on heating bills in winter, choosing a place with good natural light definitely helps.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "앞 동과의 간격이 넓어 저층 세대임에도 하루 종일 채광이 우수합니다.",
+        "en": "Because there is generous spacing from the building in front, natural light is excellent all day even on lower floors.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-013",
+    "korean": "남향",
+    "pos": "Noun",
+    "english": "south-facing orientation",
+    "nuance": "Traditionally the most prized apartment direction in Korea for maximizing winter sun and minimizing harsh summer afternoon heat; variants include 남동향 (southeast) and 남서향 (southwest).",
+    "sentences": [
+      {
+        "ko": "같은 단지라도 남향 세대가 확실히 인기가 많아서 매물이 나오자마자 바로 나가요.",
+        "en": "Even within the same complex, south-facing units are definitely more popular and get snapped up as soon as they're listed.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "남향 집으로 이사 오고 나서는 낮에 불을 거의 켤 일이 없어.",
+        "en": "Ever since I moved into a south-facing place, I barely ever need to turn on the lights during the day.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "고객님께서 요청하신 조건에 맞춰 정남향 중층 매물 두 곳을 우선 추려 두었습니다.",
+        "en": "In line with the criteria you requested, I have shortlisted two true south-facing mid-floor listings first.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-014",
+    "korean": "조망",
+    "pos": "Noun",
+    "english": "view / outlook (from a building)",
+    "nuance": "More refined and real-estate-specific than 전망; commonly paired with 한강 조망 (Han River view) or 남산 조망 (Namsan view), which heavily impacts Seoul apartment pricing.",
+    "sentences": [
+      {
+        "ko": "거실 창으로 남산이 한눈에 보여서 밤에 조망이 정말 근사해요.",
+        "en": "You can see Namsan at a glance through the living room window, so the night view is really magnificent.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "앞이 꽉 막힌 것보다 조망이 시원하게 트여 있어야 집에서 쉴 때 기분이 좋더라.",
+        "en": "Having an open, unobstructed view feels so much nicer when relaxing at home than staring at a wall.",
+        "context": "Friends / Casual (-더라)"
+      },
+      {
+        "ko": "고층 세대여서 인근 공원과 한강까지 파노라마 조망이 확보되어 있습니다.",
+        "en": "Because it is a high-floor unit, it secures a panoramic view extending from the nearby park all the way to the Han River.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-015",
+    "korean": "주민센터",
+    "pos": "Noun",
+    "english": "neighborhood community service center (dong office)",
+    "nuance": "Formerly called 동사무소 and increasingly also called 행정복지센터; your local walk-in hub for residency papers, seal registration, move-in reports, and municipal errands.",
+    "sentences": [
+      {
+        "ko": "점심시간 전에 서빙고동 주민센터에 잠깐 들러서 서류 몇 통 떼고 왔어요.",
+        "en": "I stopped by the Seobinggo-dong community service center before lunch to get a few official documents issued.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "폐건전지나 종이팩 모아 둔 거 주민센터 가져가면 종량제 봉투로 바꿔 주기도 해.",
+        "en": "If you bring collected dead batteries or milk cartons to the neighborhood center, they even trade them for municipal trash bags.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "인감 증명서 최초 등록은 온라인으로 불가하므로 신분증을 지참해 관할 주민센터를 방문하셔야 합니다.",
+        "en": "Initial personal seal registration cannot be done online, so you must visit your local community service center with your ID.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-016",
+    "korean": "등본",
+    "pos": "Noun",
+    "english": "certified copy of resident registration (주민등록등본)",
+    "nuance": "Short for 주민등록등본 in everyday errands (or 등기부등본 in real estate); required constantly for banking, loans, taxes, and HR paperwork in Korea.",
+    "sentences": [
+      {
+        "ko": "은행에서 대출 연장 서류로 최근 한 달 이내 발급한 등본을 제출해 달라고 해요.",
+        "en": "The bank asked me to submit a resident registration copy issued within the past month for the loan extension.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "등본은 지하철역 무인발급기에서도 지문만 찍으면 1분 만에 바로 나와.",
+        "en": "You can print a resident registration copy at a subway station kiosk in one minute just by scanning your fingerprint.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "제출하시는 등본에는 주민등록번호 뒷자리가 모두 표시되도록 발급해 주시기 바랍니다.",
+        "en": "Please have the submitted resident registration copy issued with the full back digits of your resident ID number visible.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-017",
+    "korean": "인감",
+    "pos": "Noun",
+    "english": "registered personal seal",
+    "nuance": "A physical stamp registered at the 주민센터 that serves as a legally binding signature for major transactions like property deeds, vehicle transfers, and loans.",
+    "sentences": [
+      {
+        "ko": "오랜만에 부동산 계약에 쓸 일이 있어서 서랍 깊숙이 넣어 둔 인감도장을 꺼냈어요.",
+        "en": "Since I needed it for a real estate contract for the first time in a while, I pulled out my registered seal from the back of the drawer.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "요즘은 본인서명사실확인서로 대체하는 경우도 많지만 아직 인감 요구하는 데가 꽤 있어.",
+        "en": "A lot of places accept a verified signature certificate now, but quite a few still ask for a registered seal.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "위임장에는 반드시 본인 인감을 날인하시고 인감증명서 1통을 첨부해 주셔야 합니다.",
+        "en": "Please affix your registered personal seal to the power of attorney and attach one copy of your seal certificate.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-018",
+    "korean": "공동인증서",
+    "pos": "Noun",
+    "english": "joint digital certificate (Korean online ID/banking certificate)",
+    "nuance": "The successor to Korea's legacy 공인인증서; still widely used alongside financial certificates (금융인증서) and Kakao/Naver 간편인증 for tax filings, banking, and government sites.",
+    "sentences": [
+      {
+        "ko": "공동인증서 유효기간이 이번 주까지라서 은행 앱에서 미리 갱신해 뒀어요.",
+        "en": "My joint digital certificate expires this week, so I renewed it in advance on my banking app.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "컴퓨터 바꿀 때마다 공동인증서 옮기는 게 아직도 제일 번거로워.",
+        "en": "Transferring my digital certificate every time I switch computers is still the most tedious part.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "전자계약서에 서명하시려면 공동인증서 또는 금융인증서로 본인 인증을 완료해 주십시오.",
+        "en": "To sign the electronic contract, please complete identity authentication using a joint or financial digital certificate.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-019",
+    "korean": "계좌이체",
+    "pos": "Noun",
+    "english": "bank account transfer",
+    "nuance": "The backbone of Korean everyday payments—used seamlessly for everything from paying a plumber or sending congratulatory money to settling monthly rent and real estate balances.",
+    "sentences": [
+      {
+        "ko": "카드 단말기가 안 된다고 해서 수리비는 그 자리에서 바로 계좌이체로 보내드렸어요.",
+        "en": "They said the card terminal wasn't working, so I sent the repair fee via bank transfer right on the spot.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "오늘 저녁값은 내가 먼저 결제할 테니까 나중에 편할 때 계좌이체해 줘.",
+        "en": "I'll pay for dinner first tonight, so just bank-transfer me your share whenever it's convenient.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "고액 계좌이체 시 1일 이체 한도를 초과할 수 있으므로 사전에 한도를 확인하시기 바랍니다.",
+        "en": "Large bank transfers may exceed your daily limit, so please check your transfer limit in advance.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-020",
+    "korean": "자동이체",
+    "pos": "Noun",
+    "english": "automatic transfer / autopay",
+    "nuance": "Setting up recurring payments for 관리비, gas, electricity, insurance, or telecom bills so nothing goes overdue; many utilities offer a small discount for autopay.",
+    "sentences": [
+      {
+        "ko": "관리비랑 통신비는 깜빡할까 봐 주거래 은행 계좌로 자동이체를 걸어 뒀어요.",
+        "en": "I set up autopay from my main bank account for maintenance fees and phone bills so I don't forget them.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "이사할 때는 예전 집 관리비 자동이체 해지하는 거 절대 잊어버리지 마.",
+        "en": "When you move, never forget to cancel the autopay for your old apartment's maintenance fee.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "도시가스 요금을 자동이체로 신청하시면 매월 소정의 할인 혜택을 받으실 수 있습니다.",
+        "en": "If you enroll your city gas bill in automatic transfer, you can receive a small monthly discount.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-021",
+    "korean": "수수료",
+    "pos": "Noun",
+    "english": "fee / commission / service charge",
+    "nuance": "Applies broadly to bank wire/ATM fees, currency exchange spreads, real estate brokerage commissions (중개수수료/복비), and ticket cancellation charges.",
+    "sentences": [
+      {
+        "ko": "주거래 은행 모바일 앱을 쓰면 타행 이체 수수료가 면제돼서 편해요.",
+        "en": "Using my main bank's mobile app waives interbank transfer fees, which is convenient.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "부동산 중개수수료도 법정 상한선 안에서 협의할 수 있으니까 미리 물어봐.",
+        "en": "Real estate brokerage fees can also be negotiated within the legal cap, so ask ahead of time.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "해외 송금 시 국내 은행 수수료 외에 중계은행 수수료가 별도로 발생할 수 있습니다.",
+        "en": "For international wire transfers, intermediary bank fees may apply in addition to domestic bank charges.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-022",
+    "korean": "환전",
+    "pos": "Noun",
+    "english": "currency exchange",
+    "nuance": "In Korea, professionals usually request preferential exchange rates (환율 우대) via banking apps and pick up foreign cash at a local branch or Incheon Airport counter.",
+    "sentences": [
+      {
+        "ko": "다음 주 도쿄 출장 가기 전에 은행 앱으로 엔화 환전 신청을 미리 해 뒀어요.",
+        "en": "Before my business trip to Tokyo next week, I submitted a yen currency exchange order in advance on my banking app.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "공항 환전소는 수수료가 비싸니까 시내 은행이나 앱에서 우대받고 환전하는 게 나아.",
+        "en": "Airport exchange counters have steep fees, so it's better to exchange at a city bank or through an app with a preferential rate.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "미리 신청하신 외화는 신분증을 지참하시면 지정 지점에서 즉시 환전 수령이 가능합니다.",
+        "en": "If you bring your ID, you can pick up your pre-ordered foreign currency immediately at your designated branch.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-023",
+    "korean": "세금",
+    "pos": "Noun",
+    "english": "tax",
+    "nuance": "Encompasses income tax (소득세), property tax (재산세), local resident tax (주민세), and vehicle tax (자동차세) that Korean adults manage seasonally.",
+    "sentences": [
+      {
+        "ko": "7월이 되니까 어김없이 재산세랑 각종 세금 고지서가 우편함에 쌓이네요.",
+        "en": "Sure enough, now that it's July, property tax and various other tax bills are piling up in the mailbox.",
+        "context": "Everyday / Polite (-네요)"
+      },
+      {
+        "ko": "자동차세는 1월에 연납하면 세금을 조금이라도 아낄 수 있어서 매년 그렇게 내.",
+        "en": "If you prepay your car tax for the year in January, you save a bit on taxes, so I do that every year.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "지방세와 국세 등 주요 세금 납부 기한을 놓치지 않도록 위택스 알림을 설정해 두었습니다.",
+        "en": "I have enabled WeTax notifications so that no major local or national tax payment deadlines are missed.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-024",
+    "korean": "연말정산",
+    "pos": "Noun",
+    "english": "year-end tax settlement",
+    "nuance": "Often nicknamed 'the 13th-month paycheck (13월의 월급)'—or a dreaded extra bill; every January, salaried workers submit receipts via Hometax (홈택스) to reconcile deductions.",
+    "sentences": [
+      {
+        "ko": "이번 연말정산에서는 월세 세액공제 서류를 챙겨서 다행히 환급을 조금 받았어요.",
+        "en": "For this year-end tax settlement, I made sure to submit my rent tax credit documents and luckily got a modest refund.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "연말정산 시즌만 되면 홈택스 들어가서 의료비랑 기부금 내역 확인하느라 정신없어.",
+        "en": "Whenever year-end tax season rolls around, it's hectic logging into Hometax to check medical and donation records.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "임직원 여러분께서는 다음 주 금요일까지 연말정산 간소화 자료를 인사팀에 제출해 주시기 바랍니다.",
+        "en": "All employees are kindly asked to submit their simplified year-end tax settlement files to HR by next Friday.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-025",
+    "korean": "현금영수증",
+    "pos": "Noun",
+    "english": "cash receipt (for tax deduction)",
+    "nuance": "Registered by giving your phone number at checkout when paying by cash or bank transfer; automatically logged with the National Tax Service for income tax deductions.",
+    "sentences": [
+      {
+        "ko": "동네 세탁소에서 계좌이체로 결제하면서 휴대폰 번호로 현금영수증 발급을 부탁드렸어요.",
+        "en": "When paying by bank transfer at the neighborhood dry cleaner, I asked them to issue a cash receipt under my mobile number.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "인테리어 잔금 현금으로 보낼 때도 현금영수증 꼭 챙겨야 나중에 공제받아.",
+        "en": "Even when you send the final renovation balance in cash, make sure to get a cash receipt so you can claim the deduction later.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "개인 소득공제용과 사업자 지출증빙용 중 원하시는 현금영수증 유형을 선택해 주십시오.",
+        "en": "Please select your desired cash receipt type between personal income deduction and business expense proof.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-026",
+    "korean": "우체국",
+    "pos": "Noun",
+    "english": "post office",
+    "nuance": "Handles domestic mail, EMS international shipping, registered legal notices, and reliable parcel services; Korean post office banking is also widely used.",
+    "sentences": [
+      {
+        "ko": "해외 거래처에 보낼 샘플이 있어서 퇴근 전에 광화문 우체국에 들렀어요.",
+        "en": "I had samples to send to an overseas client, so I stopped by the Gwanghwamun Post Office before heading home.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "우체국 택배는 박스도 튼튼하고 배송이 정확해서 중요한 물건 보낼 때 제일 믿음직해.",
+        "en": "Post office courier boxes are sturdy and delivery is reliable, so it's the most trustworthy choice for important items.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "오후 4시 이전에 우체국 창구에서 접수하시면 수도권 지역은 익일 배송이 가능합니다.",
+        "en": "If you drop off your item at the post office counter before 4 PM, next-day delivery is available within the Seoul metropolitan area.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-027",
+    "korean": "등기 우편",
+    "pos": "Noun",
+    "english": "registered mail",
+    "nuance": "Tracked mail requiring a recipient signature; used for official contracts, bank cards, legal notices (내용증명), and government correspondence.",
+    "sentences": [
+      {
+        "ko": "재발급받은 법인카드가 등기 우편으로 왔는데 집에 없어서 내일 다시 받기로 했어요.",
+        "en": "My reissued corporate card arrived by registered mail, but I wasn't home so I arranged to receive it tomorrow.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "중요한 원본 서류는 일반 우편 말고 꼭 등기 우편으로 보내야 분실 걱정이 없어.",
+        "en": "Send important original documents by registered mail instead of regular mail so you don't have to worry about them getting lost.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "계약 해지 통지서는 법적 효력을 명확히 하기 위해 내용증명 등기 우편으로 발송하였습니다.",
+        "en": "To ensure clear legal effect, the lease termination notice was sent via certified-content registered mail.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-028",
+    "korean": "택배",
+    "pos": "Noun",
+    "english": "parcel delivery / courier package",
+    "nuance": "Refers to both the courier service and the delivered box itself; in Seoul apartments, parcels are routinely left right outside your front door with a photo notification.",
+    "sentences": [
+      {
+        "ko": "퇴근하고 집에 오니까 현관문 앞에 주문했던 택배 상자가 두 개 와 있네요.",
+        "en": "I got home from work and saw two parcel boxes I ordered sitting right outside my front door.",
+        "context": "Everyday / Polite (-네요)"
+      },
+      {
+        "ko": "택배 기사님한테 공동현관 비밀번호 문자에 적어 두면 문 앞에 잘 두고 가셔.",
+        "en": "If you include the building's main entrance passcode in the delivery instructions, the courier will leave it neatly by your door.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "파손 우려가 있는 물품은 완충재로 이중 포장하신 뒤 택배 접수를 진행해 주시기 바랍니다.",
+        "en": "Please double-wrap fragile items with cushioning material before submitting them for parcel delivery.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-029",
+    "korean": "새벽배송",
+    "pos": "Noun",
+    "english": "dawn delivery (overnight delivery arriving before 7 AM)",
+    "nuance": "A hallmark of modern Seoul solo living (popularized by Market Kurly, Coupang, and SSG): order fresh produce, bread, or essentials by late evening and find an insulated bag at your door before breakfast.",
+    "sentences": [
+      {
+        "ko": "평일에는 마트 갈 시간이 없어서 샐러드랑 과일은 주로 새벽배송으로 시켜요.",
+        "en": "I don't have time to go to the supermarket on weekdays, so I mostly order salads and fruit via dawn delivery.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "어젯밤 11시에 주문했는데 오늘 아침 6시에 새벽배송 와 있는 거 보면 진짜 편해.",
+        "en": "It's honestly so convenient seeing an order placed at 11 PM last night sitting at my door at 6 AM through dawn delivery.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "보냉백 회수를 위해 다음 새벽배송 주문 시 빈 가방을 문 앞에 내놓아 주시면 됩니다.",
+        "en": "For insulated bag collection, simply leave the empty bag outside your door when placing your next dawn delivery order.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-030",
+    "korean": "당일배송",
+    "pos": "Noun",
+    "english": "same-day delivery",
+    "nuance": "Standard across major Seoul e-commerce platforms and neighborhood marts when ordering before a morning or early-afternoon cutoff.",
+    "sentences": [
+      {
+        "ko": "갑자기 손님이 오시기로 해서 오전에 와인잔 세트를 당일배송으로 주문했어요.",
+        "en": "A guest is suddenly coming over, so I ordered a set of wine glasses with same-day delivery this morning.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "서울은 급하게 필요한 생필품도 당일배송으로 몇 시간 만에 오니까 살기 편해.",
+        "en": "In Seoul, even urgently needed household essentials arrive within hours via same-day delivery, which makes life so easy.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "오후 2시 이전 결제 완료 건에 한해 서울 전 지역 당일배송 서비스를 제공합니다.",
+        "en": "Same-day delivery across all of Seoul is provided for orders with payment completed before 2 PM.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-031",
+    "korean": "반품",
+    "pos": "Noun",
+    "english": "product return",
+    "nuance": "Returning a purchased item for cancellation/refund; in Korean online shopping, you simply tap 반품 신청 and leave the re-boxed item outside your apartment door for courier pickup.",
+    "sentences": [
+      {
+        "ko": "온라인으로 산 조명이 거실 분위기랑 안 어울려서 아쉽지만 반품 신청했어요.",
+        "en": "The lamp I bought online didn't match the living room vibe, so regrettably I requested a return.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "단순 변심이면 왕복 택배비가 빠지니까 반품하기 전에 무료 반품 조건인지 먼저 봐.",
+        "en": "For change-of-mind returns, round-trip shipping is deducted, so check if it qualifies for free returns first.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "제품 수령 후 7일 이내에 포장이 훼손되지 않은 상태라면 반품 처리가 가능합니다.",
+        "en": "Returns can be processed within seven days of receipt provided the packaging remains undamaged.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-032",
+    "korean": "교환",
+    "pos": "Noun",
+    "english": "exchange (of purchased goods)",
+    "nuance": "Swapping an item for a different size, color, or undamaged replacement; commonly contrasted with 반품 (return) and 환불 (refund).",
+    "sentences": [
+      {
+        "ko": "배송된 커피 머신 옆면에 긁힌 자국이 있어서 새 제품으로 교환 요청했어요.",
+        "en": "There was a scratch on the side of the coffee machine that arrived, so I requested an exchange for a new unit.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "재킷 사이즈가 살짝 작아서 이번 주말에 백화점 가서 한 치수 큰 걸로 교환하려고 해.",
+        "en": "The jacket is slightly snug, so I'm going to the department store this weekend to exchange it for one size up.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "제품 하자로 인한 교환의 경우 왕복 배송비는 전액 당사에서 부담합니다.",
+        "en": "In the case of an exchange due to a product defect, our company covers the full round-trip shipping cost.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-033",
+    "korean": "환불",
+    "pos": "Noun",
+    "english": "refund",
+    "nuance": "Getting money back after cancelling a purchase, reservation, or service; credit card refunds in Korea typically take 3–5 business days to reflect on statements.",
+    "sentences": [
+      {
+        "ko": "회수 완료 문자는 받았는데 카드 결제 취소 환불이 아직 안 들어와서 문의해 보려고요.",
+        "en": "I got the pickup confirmation text, but the credit card cancellation refund hasn't come through yet, so I'm going to inquire.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "헬스장 장기 회원권은 중도 해지할 때 환불 규정을 꼭 먼저 확인해야 해.",
+        "en": "For a long-term gym membership, you really have to check the refund policy for early cancellation upfront.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "반품 상품 검수가 완료되면 영업일 기준 3일 이내에 결제 수단으로 환불 처리됩니다.",
+        "en": "Once the returned item passes inspection, a refund will be issued to your original payment method within three business days.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-034",
+    "korean": "무인 택배함",
+    "pos": "Noun",
+    "english": "unmanned parcel locker",
+    "nuance": "Automated lockers installed near apartment entrances, officetel lobbies, and subway stations; recipients receive a PIN code by text to retrieve packages securely.",
+    "sentences": [
+      {
+        "ko": "며칠 출장을 가야 해서 택배 기사님께 1층 무인 택배함에 넣어 달라고 부탁드렸어요.",
+        "en": "Since I'm going on a business trip for a few days, I asked the courier to put the package in the first-floor parcel locker.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "무인 택배함에 48시간 넘게 두면 보관료 나올 수 있으니까 퇴근길에 바로 찾아와.",
+        "en": "If you leave a package in the parcel locker for over 48 hours, a storage fee might apply, so pick it up on your way home.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "택배가 무인 택배함에 보관되면 입주민 휴대전화로 인증 번호가 자동 발송됩니다.",
+        "en": "When a parcel is stored in the unmanned locker, an access code is automatically sent to the resident's mobile phone.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-035",
+    "korean": "분리수거",
+    "pos": "Noun",
+    "english": "sorting recyclables / recycling collection",
+    "nuance": "A strictly observed weekly or daily ritual in Seoul apartments—residents separate paper, clear PET bottles (labels removed!), vinyl, cans, glass, and styrofoam into dedicated bins.",
+    "sentences": [
+      {
+        "ko": "우리 아파트는 매주 수요일이 분리수거 날이라서 화요일 밤에 미리 정리해 둬요.",
+        "en": "Wednesday is recycling day at my apartment, so I sort everything in advance on Tuesday night.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "요즘은 투명 페트병 라벨까지 다 떼서 따로 버려야 해서 분리수거가 꽤 꼼꼼해졌어.",
+        "en": "These days you even have to peel labels off clear plastic bottles and sort them separately, so recycling has gotten pretty thorough.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "이물질이 묻은 용기는 물로 깨끗이 헹군 뒤 지정된 분리수거함에 배출해 주시기 바랍니다.",
+        "en": "Please rinse containers with residue thoroughly with water before placing them in the designated recycling bins.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-036",
+    "korean": "종량제 봉투",
+    "pos": "Noun",
+    "english": "pay-as-you-throw municipal trash bag",
+    "nuance": "District-specific official garbage bags bought at convenience stores or supermarkets; using the wrong gu's (district's) bag or an unmarked bag can result in fines or uncollected trash.",
+    "sentences": [
+      {
+        "ko": "집에 종량제 봉투가 다 떨어져서 퇴근길에 편의점에서 20리터짜리 한 묶음 샀어요.",
+        "en": "I ran out of municipal trash bags at home, so I picked up a pack of 20-liter bags at the convenience store on my way home.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "다른 구로 이사 가면 예전에 쓰던 종량제 봉투는 주민센터에서 스티커 받아야 쓸 수 있어.",
+        "en": "If you move to a different district, you have to get a sticker from the community center to use up your old trash bags.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "일반 생활 쓰레기는 반드시 관할 구청에서 지정한 규격 종량제 봉투에 담아 배출하셔야 합니다.",
+        "en": "General household trash must be disposed of in standard pay-as-you-throw bags designated by your local district office.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-037",
+    "korean": "음식물 쓰레기",
+    "pos": "Noun",
+    "english": "food waste",
+    "nuance": "Separated rigorously from general trash in Korea—either weighed in RFID smart bins in apartments or put in yellow food-waste bags; bones, shells, and onion skins go in general trash, not food waste.",
+    "sentences": [
+      {
+        "ko": "여름에는 냄새가 금방 나서 음식물 쓰레기는 양이 적어도 매일 저녁에 바로 버려요.",
+        "en": "In summer odors build up fast, so I take out food waste right away every evening even if it's a small amount.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "달걀 껍데기나 과일 씨앗은 음식물 쓰레기가 아니라 일반 쓰레기로 버려야 해.",
+        "en": "Eggshells and fruit pits aren't food waste—you have to throw them out with general trash.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "단지 내 음식물 쓰레기 종량기 이용 시 세대별 RFID 카드를 단말기에 먼저 태그해 주십시오.",
+        "en": "When using the complex's food waste meter bin, please tap your household RFID card on the reader first.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-038",
+    "korean": "대형 폐기물",
+    "pos": "Noun",
+    "english": "bulky waste (furniture, large appliances)",
+    "nuance": "Items too large for standard trash bags—like chairs, mattresses, or old fans—require registering online (via district site or the '빼기' app) and attaching a disposal fee sticker or receipt number.",
+    "sentences": [
+      {
+        "ko": "오래된 서재 의자를 바꾸면서 구청 홈페이지에서 대형 폐기물 배출 신고를 했어요.",
+        "en": "While replacing my old study chair, I filed a bulky waste disposal report on the district office website.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "요즘은 앱으로 사진 찍어서 결제하면 대형 폐기물 스티커 프린트 안 하고 번호만 종이에 써 붙여도 돼.",
+        "en": "These days if you take a photo and pay on an app, you don't even have to print a bulky waste sticker—just write the number on paper and tape it on.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "신고 필증이 부착되지 않은 대형 폐기물은 수거되지 않으며 무단 투기 시 과태료가 부과됩니다.",
+        "en": "Bulky waste without a disposal permit attached will not be collected, and illegal dumping incurs a fine.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-039",
+    "korean": "재활용",
+    "pos": "Noun",
+    "english": "recycling",
+    "nuance": "Refers both to the concept of recycling and, in daily apartment speech, to recyclable items (재활용품) or taking them down to the recycling station.",
+    "sentences": [
+      {
+        "ko": "택배 상자 테이프랑 송장을 다 떼어 내고 재활용장에 깔끔하게 내놓고 왔어요.",
+        "en": "I peeled all the tape and shipping labels off the parcel boxes and neatly took them out to the recycling area.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "영수증 감열지는 종이 같아 보여도 재활용이 안 되니까 일반 쓰레기에 버려야 해.",
+        "en": "Thermal paper receipts look like regular paper, but they can't be recycled, so toss them in regular trash.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "깨진 유리나 도자기류는 재활용 품목에 해당하지 않으므로 신문지에 싸서 불연성 마대에 버려 주십시오.",
+        "en": "Broken glass and ceramics are not recyclable, so please wrap them in newspaper and dispose of them in non-combustible waste sacks.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-040",
+    "korean": "환기하다",
+    "pos": "Verb",
+    "english": "to ventilate / air out a room",
+    "nuance": "A daily habit in Korean households—opening opposite windows for cross-breeze (맞통풍), though Seoul residents habitually check fine dust (미세먼지) levels before opening up.",
+    "sentences": [
+      {
+        "ko": "오늘은 미세먼지가 '좋음'이라서 아침에 창문을 활짝 열고 20분쯤 환기했어요.",
+        "en": "Fine dust is rated 'good' today, so I opened the windows wide this morning and aired the place out for about 20 minutes.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "겨울에도 하루에 한 번은 짧게라도 환기해야 집 안 공기가 덜 답답해.",
+        "en": "Even in winter, you have to air out the place briefly at least once a day so the indoor air doesn't feel stuffy.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "도배나 가구 교체 직후에는 실내 유해 물질 배출을 위해 충분히 환기하시는 것이 좋습니다.",
+        "en": "Right after wallpapering or replacing furniture, it is advisable to ventilate thoroughly to clear indoor volatile compounds.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-041",
+    "korean": "제습기",
+    "pos": "Noun",
+    "english": "dehumidifier",
+    "nuance": "An absolute staple in Seoul homes during the humid July–August monsoon season (장마철), used both to keep bedding crisp and to dry indoor laundry without musty odors.",
+    "sentences": [
+      {
+        "ko": "장마철이라 집이 눅눅해서 드레스룸에 제습기를 하루 종일 틀어 놓고 있어요.",
+        "en": "It's monsoon season and the apartment feels clammy, so I've been running the dehumidifier in the dressing room all day.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "제습기 물통이 생각보다 빨리 차니까 자기 전에 한 번 비워 두는 게 편해.",
+        "en": "The dehumidifier tank fills up faster than you'd think, so it's easier to empty it once before bed.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "실내 습도를 45에서 55퍼센트 사이로 유지하시면 제습기 효율과 쾌적함을 동시에 높일 수 있습니다.",
+        "en": "Maintaining indoor humidity between 45 and 55 percent maximizes both dehumidifier efficiency and comfort.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-042",
+    "korean": "공기청정기",
+    "pos": "Noun",
+    "english": "air purifier",
+    "nuance": "Virtually standard equipment in Seoul apartments and offices to cope with spring yellow dust (황사), fine dust (미세먼지), and cooking smells; filters need periodic replacement.",
+    "sentences": [
+      {
+        "ko": "공기청정기 필터 교체 알림 불이 들어와서 정품 필터를 새로 주문했어요.",
+        "en": "The filter-replacement indicator light came on on my air purifier, so I ordered a genuine replacement filter.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "요리하고 나면 공기청정기 센서가 바로 빨간불로 바뀌면서 세게 돌아가더라.",
+        "en": "Right after cooking, the air purifier sensor turns red and kicks into high gear immediately.",
+        "context": "Friends / Casual (-더라)"
+      },
+      {
+        "ko": "임원실과 회의실에 설치된 공기청정기는 분기별로 전문 업체가 방문해 점검하고 있습니다.",
+        "en": "The air purifiers installed in executive offices and meeting rooms are inspected quarterly by a specialist vendor.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-043",
+    "korean": "정리 정돈",
+    "pos": "Noun",
+    "english": "tidying up / keeping things neatly organized",
+    "nuance": "Refers to maintaining order and putting everything in its proper place rather than scrubbing grime; widely used for home habits, desks, and minimalist adult living.",
+    "sentences": [
+      {
+        "ko": "주말 아침에 커피 한 잔 마시면서 서재 책상을 정리 정돈하면 한 주가 개운하게 시작돼요.",
+        "en": "Tidying up my study desk on a weekend morning with a cup of coffee makes the week start off feeling fresh.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "혼자 살수록 평소 정리 정돈 습관을 들여 놔야 집이 금방 어수선해지지 않아.",
+        "en": "The more you live solo, the more important it is to keep up tidying habits so the place doesn't get cluttered quickly.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "이사 짐 반입 전 기존 가구와 서류들을 항목별로 정리 정돈해 두었습니다.",
+        "en": "Before the moving load arrives, I have neatly organized existing furniture and documents by category.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-044",
+    "korean": "대청소",
+    "pos": "Noun",
+    "english": "deep cleaning / thorough housecleaning",
+    "nuance": "A top-to-bottom seasonal or pre-move cleanup—washing window tracks, wiping behind appliances, and clearing out closets—distinct from light daily vacuuming (청소).",
+    "sentences": [
+      {
+        "ko": "날씨가 선선해져서 이번 토요일에는 창틀이랑 베란다까지 대청소를 한번 하려고 해요.",
+        "en": "Now that the weather has cooled down, I'm planning to do a deep clean this Saturday, including the window tracks and veranda.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "오랜만에 하루 날 잡고 대청소했더니 몸은 좀 뻐근해도 집이 환해져서 기분 좋네.",
+        "en": "I finally set aside a day for a thorough deep clean—my body's a bit sore, but the apartment looks so bright it feels great.",
+        "context": "Friends / Casual (-네)"
+      },
+      {
+        "ko": "입주 전 전문 청소 업체를 통해 주방 후드와 욕실 틈새까지 입주 대청소를 진행하였습니다.",
+        "en": "Before moving in, we hired a professional service to perform a move-in deep clean from the kitchen hood to the bathroom crevices.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-045",
+    "korean": "수납",
+    "pos": "Noun",
+    "english": "storage / putting things away neatly",
+    "nuance": "A major buzzword in Korean apartment design (수납공간, 붙박이장 수납, 펜트리); good built-in 수납 is often a deal-maker when evaluating Seoul apartments and officetels.",
+    "sentences": [
+      {
+        "ko": "이 오피스텔은 벽면 전체가 붙박이장으로 짜여 있어서 수납공간이 넉넉해요.",
+        "en": "This officetel has built-in cabinets along the entire wall, so there is plenty of storage space.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "물건을 줄이는 것도 중요하지만 수납 바구니를 통일하면 훨씬 깔끔해 보이더라.",
+        "en": "Decluttering matters, too, but using matching storage baskets makes everything look way cleaner.",
+        "context": "Friends / Casual (-더라)"
+      },
+      {
+        "ko": "주방 팬트리와 현관 신발장 내부의 수납 구성을 실사용 동선에 맞춰 설계했습니다.",
+        "en": "The storage layout inside the kitchen pantry and entryway shoe cabinet was designed around practical daily flow.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-046",
+    "korean": "가구 배치",
+    "pos": "Noun",
+    "english": "furniture arrangement / layout",
+    "nuance": "Refers to planning where sofas, desks, bookshelves, and beds go to maximize natural light, walking space, and power outlet access.",
+    "sentences": [
+      {
+        "ko": "거실 소파랑 책장 위치만 바꿨는데 가구 배치가 달라지니까 집이 훨씬 넓어 보여요.",
+        "en": "I only swapped the living room sofa and bookshelf, and changing the furniture layout makes the whole place look much bigger.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "이사 전에 줄자로 벽 길이 재서 가구 배치 미리 그려 두면 당일에 헤매지 않아.",
+        "en": "If you measure the walls with a tape measure and sketch the furniture layout before moving, you won't scramble on moving day.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "채광과 냉난방 효율을 고려하여 창가 쪽을 비워 두는 방향으로 가구 배치를 제안드립니다.",
+        "en": "Considering sunlight and heating/cooling efficiency, we recommend a furniture layout that keeps the window area open.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-047",
+    "korean": "누수",
+    "pos": "Noun",
+    "english": "water leak",
+    "nuance": "One of the most stressful headaches in Korean high-rise apartment living, because an upstairs unit's pipe leak (윗집 누수) directly stains the downstairs ceiling and often involves insurance claims (일상생활배상책임보험).",
+    "sentences": [
+      {
+        "ko": "욕실 천장에 물기가 맺혀서 관리사무소에 연락해 누수 점검을 요청했어요.",
+        "en": "Moisture started forming on the bathroom ceiling, so I contacted the management office to request a leak inspection.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "윗집 배관 누수 때문에 벽지가 젖어서 이번 주에 탐지 업체가 오기로 했어.",
+        "en": "The wallpaper got wet from a pipe leak upstairs, so a leak detection crew is coming this week.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "정밀 누수 탐지 결과 온수 배관 연결 부위에서 미세한 균열이 확인되었습니다.",
+        "en": "A precision leak inspection confirmed a hairline crack at the hot-water pipe joint.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-048",
+    "korean": "보일러",
+    "pos": "Noun",
+    "english": "boiler (heating and hot-water system)",
+    "nuance": "Powers Korea's iconic ondol (온돌) underfloor heating and domestic hot water; key settings include 외출 모드 (away mode) to prevent winter pipe freezes (동파) while traveling.",
+    "sentences": [
+      {
+        "ko": "겨울에 며칠 집을 비울 때는 동파 막으려고 보일러를 꼭 외출 모드로 맞춰 둬요.",
+        "en": "When I'm away for a few days in winter, I always set the boiler to away mode to prevent frozen pipes.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "어젯밤에 갑자기 보일러 에러 코드가 떠서 찬물 나올까 봐 깜짝 놀랐어.",
+        "en": "An error code suddenly popped up on the boiler last night, and I panicked thinking I'd lose hot water.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "노후된 보일러 교체 비용은 임대인의 시설 유지 의무에 해당하므로 사전에 협의하시면 됩니다.",
+        "en": "Replacing an aging boiler falls under the landlord's maintenance obligation, so you may discuss it with them beforehand.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-049",
+    "korean": "난방",
+    "pos": "Noun",
+    "english": "heating",
+    "nuance": "Korean apartments use either 개별난방 (individual gas boiler) or 지역난방 (district hot-water heating); winter heating bills (난방비) are a frequent topic of neighborly conversation.",
+    "sentences": [
+      {
+        "ko": "여기는 지역난방이라서 바닥이 은근하게 따뜻하고 겨울 난방비도 덜 나와요.",
+        "en": "This place has district heating, so the floor stays gently warm and winter heating bills are lower.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "한파 주의보 내렸길래 오늘은 평소보다 난방 온도를 2도쯤 올려 놨어.",
+        "en": "Since a cold wave advisory was issued, I bumped the heating up by about two degrees today.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "동절기 난방 효율을 높이기 위해 각 방 분배기 밸브의 공기 빼기 작업을 완료했습니다.",
+        "en": "To improve winter heating efficiency, we completed bleeding air from the manifold valves for each room.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-050",
+    "korean": "냉방",
+    "pos": "Noun",
+    "english": "air conditioning / cooling",
+    "nuance": "Used for both residential AC cooling and central office HVAC systems; commonly paired with 냉방병 (air-conditioning sickness) during humid Seoul summers.",
+    "sentences": [
+      {
+        "ko": "사무실 냉방이 너무 세서 여름에도 의자 뒤에 얇은 카디건을 걸어 두고 있어요.",
+        "en": "The office air conditioning is so strong that I keep a light cardigan draped over my chair even in summer.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "시스템 에어컨으로 바꾸고 나니까 거실이랑 안방 냉방이 골고루 잘 돼서 편해.",
+        "en": "After switching to ceiling system AC, both the living room and master bedroom cool evenly—it's so comfortable.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "에너지 절약 지침에 따라 실내 적정 냉방 온도는 26도로 유지하고 있습니다.",
+        "en": "In accordance with energy conservation guidelines, the indoor cooling temperature is maintained at 26 degrees Celsius.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-051",
+    "korean": "에어컨 청소",
+    "pos": "Noun",
+    "english": "air conditioner cleaning",
+    "nuance": "In Korea, booking a professional 완전 분해 (full disassembly) AC cleaning service in May or early June before peak summer demand is a beloved adult ritual to eliminate moldy smells.",
+    "sentences": [
+      {
+        "ko": "본격적으로 더워지기 전에 미리 예약해서 지난주에 전문 업체에 에어컨 청소를 맡겼어요.",
+        "en": "I booked ahead before the real heat hit and had a professional service clean my AC last week.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "6월 넘어가면 에어컨 청소 예약 잡기 하늘의 별 따기니까 5월에 미리 신청해 둬.",
+        "en": "Once June starts, booking an AC cleaning is nearly impossible, so schedule it in May.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "냉각핀 고압 세척과 살균 스팀까지 포함한 시스템 에어컨 청소 작업이 모두 종료되었습니다.",
+        "en": "The ceiling air conditioner cleaning—including high-pressure coil washing and steam sanitization—has been completed.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-052",
+    "korean": "곰팡이",
+    "pos": "Noun",
+    "english": "mold / mildew",
+    "nuance": "A frequent nemesis in Seoul bathrooms, silicone caulking, and winter condensation-prone outer walls (결로 곰팡이); tackled with bleach gel, dehumidifiers, and regular ventilation.",
+    "sentences": [
+      {
+        "ko": "욕실 타일 실리콘에 곰팡이가 살짝 보여서 전용 젤을 발라 깨끗이 없앴어요.",
+        "en": "I spotted a bit of mildew on the bathroom tile silicone, so I applied a specialty gel and cleared it right off.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "겨울에 창문 결로 생기는 걸 그대로 두면 벽지에 곰팡이 피기 쉬우니까 자주 닦아 줘.",
+        "en": "If you leave window condensation alone in winter, mold easily grows on the wallpaper, so wipe it down often.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "외벽 단열 보강 공사를 병행해야 결로로 인한 곰팡이 재발을 근본적으로 방지할 수 있습니다.",
+        "en": "Reinforcing exterior wall insulation alongside cleaning is required to fundamentally prevent condensation mold from returning.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-053",
+    "korean": "배수구",
+    "pos": "Noun",
+    "english": "drain (sink, shower, or veranda drain)",
+    "nuance": "Refers to the drain opening and trap in bathrooms, kitchen sinks, or utility rooms; odor-blocking traps (배수구 트랩) are a popular Seoul apartment upgrade.",
+    "sentences": [
+      {
+        "ko": "욕실 배수구에서 냄새가 살짝 올라오는 것 같아서 트랩을 새로 갈아 끼웠어요.",
+        "en": "A faint odor seemed to be coming up from the bathroom drain, so I installed a new odor-blocking trap.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "샤워하고 나서 배수구 거름망만 바로바로 비워 줘도 물 빠짐이 훨씬 좋아.",
+        "en": "Just emptying the drain strainer right after showering keeps the water draining way better.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "주방 싱크대 하부 배수구 호스가 노후되어 새 부품으로 교체 시공해 드렸습니다.",
+        "en": "The drain hose beneath the kitchen sink had deteriorated, so we replaced and fitted a new component.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-054",
+    "korean": "막히다",
+    "pos": "Verb",
+    "english": "to get clogged / blocked",
+    "nuance": "In household contexts, used for clogged drains, sinks, or toilets (배수구가 막히다, 변기가 막히다); distinct from its traffic meaning (차가 막히다).",
+    "sentences": [
+      {
+        "ko": "싱크대 물이 잘 안 내려가더니 결국 배관이 막혀서 배관 업체를 불렀어요.",
+        "en": "The kitchen sink was draining slowly and eventually clogged completely, so I called a plumbing service.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "기름기 있는 국물을 싱크대에 그냥 부으면 배수구가 금방 막히니까 키친타월로 닦고 버려.",
+        "en": "If you pour greasy broth straight down the sink, the drain clogs fast, so wipe it with a paper towel first.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "세탁실 배수관이 이물질로 막혀 있어 고압 통수 장비로 세척 작업을 진행하겠습니다.",
+        "en": "The laundry room drain pipe is clogged with debris, so we will clear it using high-pressure jetting equipment.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-055",
+    "korean": "교체하다",
+    "pos": "Verb",
+    "english": "to replace / change out (parts, filters, fixtures)",
+    "nuance": "More formal and precise than 바꾸다 or 갈다; the standard verb for swapping filters, LED lights, door-lock batteries, faucets, and aging appliances.",
+    "sentences": [
+      {
+        "ko": "주방 형광등이 깜빡거리길래 어제 LED 등으로 직접 교체했어요.",
+        "en": "The kitchen fluorescent light was flickering, so I replaced it with an LED fixture myself yesterday.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "정수기 필터는 6개월마다 한 번씩 교체해야 물맛이 깔끔하게 유지돼.",
+        "en": "You have to replace the water purifier filter every six months to keep the water tasting crisp.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "샤워기 수전 카트리지가 마모되어 신품으로 교체한 뒤 누수 여부를 재확인했습니다.",
+        "en": "Because the shower faucet cartridge was worn out, we replaced it with a new one and rechecked for leaks.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-056",
+    "korean": "수리 기사",
+    "pos": "Noun",
+    "english": "repair technician / service engineer",
+    "nuance": "Often addressed politely as 기사님 in person; Korea's major appliance brands (Samsung, LG, Winia) and plumbing/electrical services dispatch 수리 기사 rapidly, often next-day.",
+    "sentences": [
+      {
+        "ko": "세탁기 탈수 소리가 유난히 커져서 오늘 오후에 수리 기사님 방문을 예약했어요.",
+        "en": "My washing machine started making an unusually loud spin-cycle noise, so I scheduled a repair technician to visit this afternoon.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "수리 기사님 오시기 전에 고장 증상을 영상으로 찍어 두면 설명하기가 훨씬 편해.",
+        "en": "Recording a quick video of the issue before the repair tech arrives makes it way easier to explain.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "배정된 담당 수리 기사가 방문 30분 전에 고객님 연락처로 사전 안내 전화를 드릴 예정입니다.",
+        "en": "The assigned repair technician will call your contact number 30 minutes prior to arrival.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-057",
+    "korean": "출장비",
+    "pos": "Noun",
+    "english": "service call fee / dispatch fee",
+    "nuance": "A flat visit charge (typically 20,000–30,000 KRW in Seoul, higher on weekends/evenings) billed by appliance or home-repair technicians on top of parts and labor when out of warranty.",
+    "sentences": [
+      {
+        "ko": "보증 기간이 지나서 기본 출장비에 부품값까지 합쳐 오만 원 정도 나왔어요.",
+        "en": "Since the warranty had expired, the base dispatch fee plus parts came out to about 50,000 won.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "주말이나 평일 저녁에는 야간 출장비가 추가로 붙으니까 가능하면 평일 낮에 부르는 게 나아.",
+        "en": "Weekends and weekday evenings add an after-hours dispatch surcharge, so it's better to book during weekday daytime if you can.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "단순 점검 후 수리를 진행하지 않으시더라도 기본 출장비 2만 원이 청구됩니다.",
+        "en": "Even if you decide not to proceed with repairs after inspection, a base service call fee of 20,000 won applies.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-058",
+    "korean": "AS 받다",
+    "pos": "Verb Phrase",
+    "english": "to get after-sales repair service",
+    "nuance": "AS (Konglish for 'After Service', pronounced 에이에스) is universal in Korea for warranty or out-of-warranty repair; Korean consumers heavily favor brands known for fast, reliable AS.",
+    "sentences": [
+      {
+        "ko": "커피 머신 스팀 노즐이 막혀서 주말에 서초동 서비스센터에 가서 AS 받았어요.",
+        "en": "My espresso machine's steam wand clogged, so I went to the Seocho-dong service center over the weekend to get it serviced.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "가전제품은 조금 비싸더라도 국내에서 편하게 AS 받을 수 있는 브랜드가 속 편해.",
+        "en": "Even if appliances cost a bit more, going with a brand that offers easy domestic repair service gives you peace of mind.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "구매 영수증과 보증서를 지참하시면 1년 이내 무상으로 AS 받으실 수 있습니다.",
+        "en": "If you bring your purchase receipt and warranty card, you may receive free after-sales service within one year.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-059",
+    "korean": "층간소음",
+    "pos": "Noun",
+    "english": "inter-floor noise (noise between apartment floors)",
+    "nuance": "A famously sensitive issue in high-density Seoul apartments—heavy footsteps (발망치), dragging chairs, or late-night vacuuming; etiquette recommends routing complaints through the management office rather than confronting neighbors directly.",
+    "sentences": [
+      {
+        "ko": "밤늦게 의자 끄는 소리가 들리긴 하는데 다행히 심한 층간소음은 없는 편이에요.",
+        "en": "I occasionally hear a chair scraping late at night, but thankfully there isn't serious inter-floor noise here.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "층간소음은 윗집이랑 직접 부딪치기보다 관리사무소를 통해 부드럽게 전달하는 게 낫더라.",
+        "en": "For inter-floor noise, I've found it's better to pass a polite word through the management office than to confront the upstairs neighbor directly.",
+        "context": "Friends / Casual (-더라)"
+      },
+      {
+        "ko": "야간 시간대에는 세탁기 사용과 실내 운동을 자제하여 층간소음 예방에 협조해 주시기 바랍니다.",
+        "en": "Please cooperate in preventing inter-floor noise by refraining from running laundry machines or indoor workouts late at night.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-060",
+    "korean": "방음",
+    "pos": "Noun",
+    "english": "soundproofing",
+    "nuance": "Critical when evaluating older officetels or apartments near busy Seoul avenues (대로변); paired with 이중창 (double-pane windows) for blocking street noise.",
+    "sentences": [
+      {
+        "ko": "대로변 아파트지만 이중창이 잘 되어 있어서 창문 닫으면 방음이 꽤 괜찮아요.",
+        "en": "It's an apartment right on a main boulevard, but the double-pane windows are well fitted so the soundproofing is quite good when closed.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "집 보러 갈 때 벽 한 번 톡톡 두드려 보고 옆집 방음 잘 되는지 꼭 체크해.",
+        "en": "When you tour an apartment, give the wall a light tap and check whether soundproofing from the next unit is solid.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "현관문 틈새에 방음 패킹을 보강하여 복도에서 유입되는 소음을 크게 줄였습니다.",
+        "en": "By reinforcing soundproofing gaskets around the front door gap, we significantly reduced noise entering from the hallway.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-061",
+    "korean": "도어락",
+    "pos": "Noun",
+    "english": "digital door lock",
+    "nuance": "Standard on virtually every Korean apartment and officetel front door—opened via keypad passcode, NFC card, or fingerprint, with an emergency 9V battery terminal on the outside if the AA batteries die.",
+    "sentences": [
+      {
+        "ko": "아침에 나올 때 도어락에서 배터리 부족 알람음이 울려서 퇴근길에 건전지를 사 왔어요.",
+        "en": "The low-battery chime went off on my door lock when I left this morning, so I picked up batteries on my way home.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "지문 인식 되는 도어락으로 바꾸니까 양손에 짐 들었을 때도 문 열기 진짜 편해.",
+        "en": "Switching to a fingerprint door lock makes opening the door so easy even when both hands are full.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "도어락 건전지가 완전히 방전된 경우 외부 비상 전원 단자에 9볼트 사각 건전지를 대고 해제하실 수 있습니다.",
+        "en": "If the door lock batteries die completely, you can unlock it by holding a 9-volt rectangular battery against the external emergency terminals.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-062",
+    "korean": "비밀번호",
+    "pos": "Noun",
+    "english": "passcode / password",
+    "nuance": "Used daily in Seoul both for digital accounts and for apartment front doors and shared lobby entrances (공동현관 비밀번호); tenants routinely reset their door passcode right after moving in.",
+    "sentences": [
+      {
+        "ko": "이사 들어온 첫날에 안전을 위해 현관 도어락 비밀번호부터 새로 바꿨어요.",
+        "en": "On the first day I moved in, the very first thing I did for safety was change the front door lock passcode.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "택배나 배달 때문에 알려 줬던 공동현관 비밀번호가 이번 달에 바뀌었대.",
+        "en": "Apparently the main lobby passcode we used to give out for deliveries got changed this month.",
+        "context": "Friends / Casual (-대)"
+      },
+      {
+        "ko": "세대 보안 강화를 위해 현관 비밀번호는 주기적으로 변경하여 사용하실 것을 권장합니다.",
+        "en": "To strengthen household security, we recommend changing your front door passcode periodically.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-063",
+    "korean": "열쇠 수리",
+    "pos": "Noun",
+    "english": "locksmith service / key & lock repair",
+    "nuance": "Covers emergency lockouts, jammed digital door locks, mailbox key duplication (우편함 열쇠), and replacing security latches; neighborhood locksmiths (열쇠집) also handle 24-hour emergency calls.",
+    "sentences": [
+      {
+        "ko": "우편함 자물쇠가 뻑뻑해서 안 열리길래 동네 열쇠 수리점에 들러 해결했어요.",
+        "en": "My mailbox lock was stiff and wouldn't open, so I stopped by the neighborhood locksmith to get it sorted out.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "현관문 보조키가 고장 났는데 열쇠 수리 부르니까 20분 만에 와서 금방 고쳐 주시더라.",
+        "en": "My auxiliary door lock broke, and when I called a locksmith they came in 20 minutes and fixed it in no time.",
+        "context": "Friends / Casual (-더라)"
+      },
+      {
+        "ko": "긴급 열쇠 수리 및 도어락 개문 요청 시 거주지 확인을 위해 신분증 제시가 필요합니다.",
+        "en": "For emergency locksmith service and door-lock opening requests, photo ID is required to verify residency.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-064",
+    "korean": "인테리어",
+    "pos": "Noun",
+    "english": "interior design / home decor",
+    "nuance": "Used both for aesthetic styling (furniture, curtains, lighting) and colloquially for interior contracting work (인테리어 공사) when refreshing a home or office.",
+    "sentences": [
+      {
+        "ko": "화려한 것보다는 원목이랑 베이지 톤으로 차분하게 집 인테리어를 꾸며 봤어요.",
+        "en": "Rather than anything flashy, I styled my apartment interior calmly with natural wood and beige tones.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "인테리어 업체는 견적서만 보지 말고 실제로 시공한 포트폴리오를 꼼꼼히 비교해야 해.",
+        "en": "For interior contractors, don't just look at the quote—compare their actual completed portfolios carefully.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "공사 소음이 발생하는 인테리어 작업은 평일 오전 9시부터 오후 5시 사이에만 허용됩니다.",
+        "en": "Interior work generating construction noise is permitted only between 9 AM and 5 PM on weekdays.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-065",
+    "korean": "리모델링",
+    "pos": "Noun",
+    "english": "remodeling / full renovation",
+    "nuance": "Indicates more structural or extensive renovation than light decorating—replacing windows (샷시), kitchens, bathrooms, or even an entire aging apartment building (아파트 리모델링).",
+    "sentences": [
+      {
+        "ko": "20년 된 구축 아파트인데 들어가기 전에 주방이랑 욕실을 싹 리모델링했어요.",
+        "en": "It's a 20-year-old older apartment, so I completely remodeled the kitchen and bathroom before moving in.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "전체 리모델링은 최소 한 달은 걸리니까 이사 날짜랑 공사 일정을 여유 있게 잡아야 돼.",
+        "en": "A full remodel takes at least a month, so give yourself plenty of buffer between the renovation schedule and moving day.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "세대 내 리모델링 착공 전에는 관리사무소에 공사 신고서를 제출하고 이웃 동의를 받으셔야 합니다.",
+        "en": "Before starting unit remodeling, you must submit a construction notice to the management office and obtain neighbor consent.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-066",
+    "korean": "도배",
+    "pos": "Noun",
+    "english": "wallpapering",
+    "nuance": "Unlike painted drywall in the West, Korean apartments almost universally use wallpaper (실크 벽지 or 합지 벽지), and fresh 도배 is the standard refresh before moving into a newly leased unit.",
+    "sentences": [
+      {
+        "ko": "입주 전에 집주인분께서 거실이랑 침실 도배를 새로 해 주시기로 약속하셨어요.",
+        "en": "Before I move in, the landlord agreed to have the living room and bedroom freshly wallpapered.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "도배 직후에는 풀 마를 때까지 이틀 정도 창문 닫고 자연 건조하는 게 들뜨지 않고 좋아.",
+        "en": "Right after wallpapering, keeping the windows closed for a couple of days so the paste dries naturally stops it from peeling.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "기존 벽지 철거와 밑작업이 완료되어 내일 오전부터 실크 도배 시공에 들어갈 예정입니다.",
+        "en": "Removal of the old wallpaper and wall prep are complete, and silk wallpapering will begin tomorrow morning.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-067",
+    "korean": "장판",
+    "pos": "Noun",
+    "english": "sheet vinyl / laminated floor covering",
+    "nuance": "A traditional and still very practical Korean flooring option over ondol heating—often paired with 도배 in the set phrase 도배·장판 (wallpapering and flooring), contrasted with 강마루 (engineered wood flooring).",
+    "sentences": [
+      {
+        "ko": "도배랑 장판만 밝은 톤으로 새로 깔았는데도 오래된 집이 완전히 새집처럼 달라졌어요.",
+        "en": "Just redoing the wallpaper and vinyl flooring in lighter tones made the older unit look completely brand new.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "요즘 두꺼운 장판은 마루처럼 무늬도 고급스럽고 물 흘려도 관리하기가 편하더라.",
+        "en": "Thick sheet vinyl these days has classy wood-like patterns and is super easy to wipe up if you spill water.",
+        "context": "Friends / Casual (-더라)"
+      },
+      {
+        "ko": "무거운 가구를 끌 경우 장판 표면이 찢어질 수 있으니 바닥 보호 패드를 부착해 주십시오.",
+        "en": "Dragging heavy furniture can tear the vinyl flooring surface, so please attach protective felt pads underneath.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-068",
+    "korean": "조명",
+    "pos": "Noun",
+    "english": "lighting / light fixture",
+    "nuance": "Korean apartments often come with stark white fluorescent ceiling lights (형광등/주광색); many Seoul adults upgrade to warm indirect lighting (간접 조명, 전구색) for a calmer evening atmosphere.",
+    "sentences": [
+      {
+        "ko": "저녁에는 천장 불 대신 따뜻한 색감의 스탠드 조명만 켜 두고 음악 듣는 걸 좋아해요.",
+        "en": "In the evening, I like turning off the overhead lights and listening to music with just a warm floor lamp on.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "식탁 위에 펜던트 조명 하나만 달아도 집 분위기가 카페처럼 확 살아나더라.",
+        "en": "Hanging just one pendant light over the dining table instantly gives the whole place a cafe-like atmosphere.",
+        "context": "Friends / Casual (-더라)"
+      },
+      {
+        "ko": "거실과 복도의 매립 조명을 디밍 기능이 지원되는 LED 제품으로 일괄 시공하였습니다.",
+        "en": "We installed dimmable recessed LED lighting fixtures throughout the living room and hallway.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-069",
+    "korean": "관리사무소",
+    "pos": "Noun",
+    "english": "apartment management office",
+    "nuance": "The nerve center of any Korean apartment complex or officetel: handles maintenance billing, parking registration, move-in/move-out elevator reservations, leak checks, and intercom announcements.",
+    "sentences": [
+      {
+        "ko": "주말에 가구 배송 차량이 들어와야 해서 관리사무소에 엘리베이터 사용 예약을 해 뒀어요.",
+        "en": "A furniture delivery truck is coming this weekend, so I reserved the elevator through the management office.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "복도 센서등이 안 켜지면 관리사무소에 전화 한 통만 하면 그날 바로 갈아 줘.",
+        "en": "If the hallway sensor light isn't working, just give the management office a quick call and they replace it the same day.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "방문 차량 장기 주차나 세대 공사 신청은 평일 업무 시간 중 관리사무소로 접수해 주시기 바랍니다.",
+        "en": "For extended visitor parking or unit renovation requests, please file with the management office during weekday business hours.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-070",
+    "korean": "경비실",
+    "pos": "Noun",
+    "english": "security office / guardhouse",
+    "nuance": "The staffed gatehouse or lobby desk in Korean apartments; security staff (경비원분/경비 아저씨) oversee visitor entry, parcel custody when needed, and complex safety.",
+    "sentences": [
+      {
+        "ko": "명절 선물로 들어온 과일 상자가 커서 경비실에 잠깐 맡겨 두었다가 퇴근길에 찾았어요.",
+        "en": "A holiday gift box of fruit was quite large, so I had it held at the security office and picked it up on my way home.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "집에 손님 오실 때 미리 경비실에 차량 번호 알려 두면 차단기가 바로 열려.",
+        "en": "If you give the guardhouse your guest's license plate number ahead of time, the parking gate opens right away.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "야간 긴급 상황이나 단지 내 시설 이상 발견 시 즉시 경비실 내선 번호로 연락해 주십시오.",
+        "en": "In case of a late-night emergency or facility issue within the complex, please contact the security office extension immediately.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-071",
+    "korean": "입주민",
+    "pos": "Noun",
+    "english": "resident (of an apartment complex or officetel)",
+    "nuance": "The standard official and community term for people living in a residential complex—used on notices, community fitness centers (입주민 전용 피트니스), and resident meetings.",
+    "sentences": [
+      {
+        "ko": "단지 안에 입주민 전용 피트니스센터와 골프 연습장이 있어서 평일 아침에 자주 이용해요.",
+        "en": "The complex has a residents-only fitness center and golf driving bay, so I use them often on weekday mornings.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "여기는 입주민들이 다 조용하고 매너가 좋아서 혼자 살기에 참 쾌적해.",
+        "en": "The residents here are all quiet and considerate, so it's a really pleasant place to live solo.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "지하 주차장 바닥 보수 공사 기간 동안 입주민 여러분의 양해와 협조를 부탁드립니다.",
+        "en": "We kindly ask for the understanding and cooperation of all residents during the underground parking floor repairs.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-072",
+    "korean": "주차 등록",
+    "pos": "Noun",
+    "english": "parking registration",
+    "nuance": "Registering your license plate with the apartment management office (for automatic LPR gate entry) or registering a visitor's plate on the apartment app—essential in parking-tight Seoul.",
+    "sentences": [
+      {
+        "ko": "차량을 새로 바꾸고 나서 바로 관리사무소에 자동차등록증을 내고 주차 등록을 마쳤어요.",
+        "en": "Right after getting my new car, I submitted the registration certificate to the management office and completed parking registration.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "우리 집 놀러 올 때 차 번호만 미리 카톡으로 보내 줘, 내가 앱으로 방문 주차 등록해 놓을게.",
+        "en": "Just KakaoTalk me your license plate before you drive over—I'll register visitor parking for you on the app.",
+        "context": "Friends / Casual (-게)"
+      },
+      {
+        "ko": "사전 주차 등록이 되어 있지 않은 외부 차량은 무료 회차 시간 경과 후 주차 요금이 부과됩니다.",
+        "en": "Unregistered outside vehicles will be charged parking fees once the complimentary grace period expires.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-073",
+    "korean": "세탁소",
+    "pos": "Noun",
+    "english": "dry cleaner / laundry shop",
+    "nuance": "Neighborhood corner 세탁소 shops (and app-based pickup services like 세탁특공대 or 런드리고) handle dress shirts, suits, coats, and seasonal bedding for busy Seoul professionals.",
+    "sentences": [
+      {
+        "ko": "주말 오전에 겨울 코트랑 정장 몇 벌을 집 앞 세탁소에 맡기고 왔어요.",
+        "en": "I dropped off a winter coat and a couple of suits at the dry cleaner in front of my building on Saturday morning.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "요즘은 밤에 문 앞에 내놓으면 수거해 가는 모바일 세탁소도 있어서 시간 아끼기 좋아.",
+        "en": "These days there are mobile laundry services that pick up from your door at night, which is great for saving time.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "맡기신 와이셔츠와 재킷 세탁이 완료되어 내일 오후부터 세탁소에서 수령 가능합니다.",
+        "en": "Cleaning for the dress shirts and jackets you dropped off is complete, and they will be ready for pickup at the shop from tomorrow afternoon.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-074",
+    "korean": "드라이클리닝",
+    "pos": "Noun",
+    "english": "dry cleaning",
+    "nuance": "Standard Konglish term (often shortened to 드라이 in casual speech, e.g., 드라이 맡기다) for non-water solvent cleaning of wool, cashmere, silk, and tailored outerwear.",
+    "sentences": [
+      {
+        "ko": "캐시미어 니트는 물세탁하면 줄어드니까 번거로워도 꼭 드라이클리닝을 맡겨요.",
+        "en": "Cashmere knits shrink if washed in water, so even though it's a hassle, I always send them for dry cleaning.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "드라이클리닝 끝난 옷은 비닐 덮개 바로 벗겨서 하루쯤 바람 통하게 걸어 두는 게 좋아.",
+        "en": "It's best to take the plastic cover right off dry-cleaned clothes and air them out for a day.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "해당 의류는 가죽 트리밍이 포함되어 있어 일반 물세탁 대신 전문 드라이클리닝을 권장합니다.",
+        "en": "Because this garment includes leather trim, professional dry cleaning is recommended instead of regular washing.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-075",
+    "korean": "수선집",
+    "pos": "Noun",
+    "english": "alterations shop / tailor for clothing repairs",
+    "nuance": "A neighborhood staple in Seoul—often tucked inside apartment shopping arcades (단지 상가) or traditional markets—offering fast, affordable hemming (기장 수선), waist adjustments, and zipper replacements.",
+    "sentences": [
+      {
+        "ko": "새로 산 슬랙스 기장이 조금 길어서 아파트 상가 수선집에 맡겼어요.",
+        "en": "The slacks I bought were a bit long, so I dropped them off at the alterations shop in the apartment arcade.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "마포 쪽에 솜씨 좋은 수선집 하나 알아 놨는데 정장 품 줄이는 것도 감쪽같이 잘해 줘.",
+        "en": "I found a really skilled tailor shop over in Mapo—they even take in suit jackets seamlessly.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "가죽 재킷 지퍼 교체는 부품 수급이 필요해 수선집 작업 기간이 약 3일 정도 소요됩니다.",
+        "en": "Replacing a leather jacket zipper requires sourcing the part, so the alterations shop will need about three days.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-076",
+    "korean": "철물점",
+    "pos": "Noun",
+    "english": "hardware store",
+    "nuance": "Local Korean hardware shops where seasoned owners carry every screw, silicone gun, drain trap, and door stopper—and gladly give hands-on DIY repair advice.",
+    "sentences": [
+      {
+        "ko": "화장실 문 경첩이 헐거워져서 근처 철물점에서 맞는 나사랑 드라이버를 사 왔어요.",
+        "en": "The bathroom door hinge came loose, so I went to the nearby hardware store to buy matching screws and a screwdriver.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "인터넷으로 규격 몰라 헤매는 것보다 고장 난 부품 들고 철물점 가면 사장님이 딱 맞는 걸 찾아 줘.",
+        "en": "Rather than guessing sizes online, if you bring the broken part to a hardware store, the owner finds the exact match.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "단열 문풍지와 실리콘 보수 자재는 인근 철물점이나 생활용품점에서 손쉽게 구매하실 수 있습니다.",
+        "en": "Weatherstripping and silicone caulking supplies can be easily purchased at a nearby hardware or household goods store.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-077",
+    "korean": "장보다",
+    "pos": "Verb",
+    "english": "to go grocery shopping",
+    "nuance": "The everyday Korean verb (short for 장을 보다) for buying fresh ingredients and household groceries, whether at a supermarket, department store food hall, or neighborhood market.",
+    "sentences": [
+      {
+        "ko": "일요일 오후에 근처 마트에 가서 이번 주에 먹을 채소랑 생선 위주로 장보고 왔어요.",
+        "en": "On Sunday afternoon I went to the nearby supermarket and did my grocery shopping, mostly vegetables and fish for the week.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "혼자 먹으니까 한꺼번에 많이 장보면 냉장고에서 상하기 쉬워서 소량씩 자주 사.",
+        "en": "Since I'm cooking for one, groceries spoil easily if I buy too much at once, so I shop in small amounts often.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "워크숍 다과 준비를 위해 담당 팀원들이 오전 중에 인근 대형 마트에서 장을 보고 복귀했습니다.",
+        "en": "To prepare refreshments for the workshop, team members picked up groceries at the nearby hypermarket this morning and returned.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-078",
+    "korean": "생필품",
+    "pos": "Noun",
+    "english": "daily necessities / household essentials",
+    "nuance": "Short for 생활필수품—covers everyday consumables like toilet paper, dish soap, laundry detergent, bottled water, and toothpaste that solo residents often restock online in bulk.",
+    "sentences": [
+      {
+        "ko": "생수랑 세제 같은 무거운 생필품은 굳이 들고 오지 않고 온라인으로 정기 배송받아요.",
+        "en": "For heavy household essentials like bottled water and detergent, I skip carrying them and use scheduled online delivery.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "휴지나 치약 같은 생필품은 행사할 때 미리 쟁여 두면 마음이 든든하더라.",
+        "en": "Stocking up on essentials like tissue and toothpaste when they're on sale gives you a nice sense of comfort.",
+        "context": "Friends / Casual (-더라)"
+      },
+      {
+        "ko": "해외 장기 파견 직원의 초기 정착을 위해 기본 생필품 구매 비용을 별도 지원하고 있습니다.",
+        "en": "We provide a separate allowance for purchasing basic daily necessities to help long-term overseas assignees settle in.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-079",
+    "korean": "전통시장",
+    "pos": "Noun",
+    "english": "traditional market",
+    "nuance": "Lively neighborhood markets across Seoul (such as Mangwon, Yongmun, Tongin, or Yeongdong Market) prized for seasonal fruit, fresh side dishes (반찬), sesame oil, and warm merchant banter.",
+    "sentences": [
+      {
+        "ko": "주말에 산책 겸 망원 전통시장에 들러서 제철 과일이랑 반찬 몇 가지를 사 왔어요.",
+        "en": "On the weekend I took a stroll over to Mangwon Traditional Market and picked up seasonal fruit and a few side dishes.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "전통시장에서는 온누리상품권 쓰면 할인도 되고 상인분들 인심도 넉넉해서 가끔 가는 재미가 있어.",
+        "en": "At traditional markets you get discounts with Onnuri gift certificates and the vendors are generous, so it's fun to go now and then.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "지역 상권 활성화를 위해 이번 명절 선물 세트 일부는 인근 전통시장에서 구매하기로 결정했습니다.",
+        "en": "To support neighborhood commerce, we decided to source part of this holiday's gift sets from a nearby traditional market.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "housing-080",
+    "korean": "편의점",
+    "pos": "Noun",
+    "english": "convenience store",
+    "nuance": "An indispensable 24/7 Seoul errand hub (CU, GS25, 7-Eleven, Emart24) offering far more than snacks—municipal trash bags, half-price parcel shipping (반값택배), ATM banking, coffee, and late-night essentials.",
+    "sentences": [
+      {
+        "ko": "우체국 문 닫은 시간이라서 집 앞 편의점에 가서 택배를 대신 부치고 왔어요.",
+        "en": "The post office was already closed, so I dropped off my parcel at the convenience store in front of my building instead.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "늦은 밤에 갑자기 두통약이나 건전지 필요할 때 집 밑에 편의점 있는 게 얼마나 든든한지 몰라.",
+        "en": "You have no idea how reassuring it is having a convenience store downstairs when you suddenly need painkillers or batteries late at night.",
+        "context": "Friends / Casual (-어)"
+      },
+      {
+        "ko": "모바일 상품권과 반값택배 서비스는 전국 지정 편의점 매장에서 24시간 이용하실 수 있습니다.",
+        "en": "Mobile vouchers and economy parcel services are available 24 hours a day at designated convenience stores nationwide.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  }
+]

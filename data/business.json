@@ -1,0 +1,1922 @@
+[
+  {
+    "id": "business-001",
+    "korean": "안건",
+    "pos": "Noun",
+    "english": "Agenda item, matter for discussion",
+    "nuance": "Standard corporate term for formal items tabled at a meeting or board session; often paired with 올리다 (put on the agenda) or 다루다 (cover)",
+    "sentences": [
+      {
+        "ko": "오늘 오전 임원 회의에서 다룰 핵심 안건 세 가지를 먼저 짚고 넘어가죠.",
+        "en": "Let's first go over the three key agenda items we'll cover in this morning's executive meeting.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "다음 주 이사회 안건으로 신규 법인 설립 건이 올라갈 예정입니다.",
+        "en": "The proposal to establish a new subsidiary is scheduled to be placed on next week's board agenda.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "안건도 없이 두 시간 동안 회의만 했더니 진이 다 빠졌어.",
+        "en": "Sitting through a two-hour meeting without even a proper agenda completely drained me.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-002",
+    "korean": "회의록",
+    "pos": "Noun",
+    "english": "Meeting minutes",
+    "nuance": "Official written record of decisions and action items; crucial in Korean business culture to prevent misremembered verbal agreements",
+    "sentences": [
+      {
+        "ko": "방금 끝난 미팅 회의록은 오늘 퇴근 전까지 팀 메일로 공유해 주세요.",
+        "en": "Please share the minutes from the meeting that just ended via team email before you head out today.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "지난주 협의 내용과 달라진 부분이 있으니 회의록을 다시 확인해 주시기 바랍니다.",
+        "en": "There are discrepancies from last week's discussion, so please recheck the meeting minutes.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "나중에 딴소리 못 하게 중요한 미팅은 꼭 회의록으로 남겨 둬야 해.",
+        "en": "You always have to document important meetings in the minutes so nobody can backtrack later.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-003",
+    "korean": "브리핑",
+    "pos": "Noun",
+    "english": "Briefing, concise executive update",
+    "nuance": "Concise, structured oral summary given to senior leaders or clients before a decision or pitch; frequently used with 받다 (receive) or 하다 (give)",
+    "sentences": [
+      {
+        "ko": "여의도 미팅 들어가기 전에 10분 정도 간단히 사전 브리핑을 받고 싶어요.",
+        "en": "I'd like a quick ten-minute pre-briefing before we walk into the Yeouido meeting.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "이번 분기 시장 동향에 대해 대표님께 직접 브리핑을 드렸습니다.",
+        "en": "I personally briefed the CEO on this quarter's market trends.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "아침부터 임원 브리핑을 두 건이나 소화했더니 목이 좀 잠기네.",
+        "en": "My voice is getting a bit hoarse after handling two executive briefings since this morning.",
+        "context": "Social / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-004",
+    "korean": "제안서",
+    "pos": "Noun",
+    "english": "Proposal (document)",
+    "nuance": "Formal pitch deck or written proposal sent to prospective clients or partners; commonly paired with 작성하다 (draft) or 제출하다 (submit)",
+    "sentences": [
+      {
+        "ko": "고객사 눈높이에 맞춰서 제안서 앞부분의 도입 배경을 좀 더 간결하게 다듬었어요.",
+        "en": "I tightened up the background section at the front of the proposal to match the client's perspective.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "요청하신 컨설팅 범위와 일정을 반영한 최종 제안서를 금일 중으로 발송하겠습니다.",
+        "en": "We will send over the final proposal reflecting your requested consulting scope and timeline today.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "밤새워 만든 제안서가 한 번에 통과돼서 오늘 저녁엔 와인 한잔하려 해.",
+        "en": "The proposal I stayed up working on got approved on the first try, so I'm planning to have a glass of wine tonight.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-005",
+    "korean": "견적서",
+    "pos": "Noun",
+    "english": "Price quote, cost estimate",
+    "nuance": "Itemized cost breakdown issued before formal contracting; standard practice in Seoul is to compare quotes from two or three vendors",
+    "sentences": [
+      {
+        "ko": "부가세 포함 여부가 애매하니까 수정된 견적서를 다시 받아 봐야겠어요.",
+        "en": "It's unclear whether VAT is included, so we'll need to request a revised quote.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "세 곳의 협력사로부터 받은 견적서를 비교해 본 결과 조건 차이가 꽤 큽니다.",
+        "en": "Comparing the quotes received from three vendors, the gap in terms is quite significant.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "사무실 인테리어 견적서를 받아 봤는데 강남 쪽이라 그런지 생각보다 비싸더라.",
+        "en": "I got the office renovation quote back, and maybe because it's in Gangnam, it's pricier than I expected.",
+        "context": "Social / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-006",
+    "korean": "계약서",
+    "pos": "Noun",
+    "english": "Contract, written agreement",
+    "nuance": "Legally binding document; Korean executives routinely have legal counsel review 독소 조항 (poison-pill/unfavorable clauses) before stamping or signing",
+    "sentences": [
+      {
+        "ko": "계약서 초안에 책임 한도 조항이 빠져 있어서 법무팀에 보완을 요청했어요.",
+        "en": "The liability cap clause was missing from the draft contract, so I asked legal to add it.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "양측 날인이 완료된 계약서 원본은 등기 우편으로 보내 드리겠습니다.",
+        "en": "We will send the original contract with both parties' seals affixed via registered mail.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "아무리 친한 사이여도 사업할 땐 계약서부터 깔끔하게 써야 탈이 없어.",
+        "en": "No matter how close you are, when doing business you have to draw up a clean contract first to avoid trouble.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-007",
+    "korean": "체결하다",
+    "pos": "Verb",
+    "english": "To conclude, execute, sign (a contract/agreement)",
+    "nuance": "Formal Sino-Korean verb used specifically for contracts, MOUs, and treaties—more formal and authoritative than 계약하다",
+    "sentences": [
+      {
+        "ko": "판교의 IT 기업과 내년부터 공동 개발 계약을 체결하기로 했어요.",
+        "en": "We agreed to execute a joint development contract with a Pangyo tech firm starting next year.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "본격적인 실사에 앞서 비밀유지협약부터 체결하고자 합니다.",
+        "en": "Prior to formal due diligence, we would like to sign a non-disclosure agreement first.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "석 달 넘게 끌던 독점 공급 계약을 드디어 어제 체결했어.",
+        "en": "We finally inked the exclusive supply contract yesterday after dragging it out for over three months.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-008",
+    "korean": "갱신하다",
+    "pos": "Verb",
+    "english": "To renew, extend (a contract, lease, license)",
+    "nuance": "Used both for renewing contracts/leases (계약을 갱신하다) and breaking records (기록을 갱신하다)",
+    "sentences": [
+      {
+        "ko": "오피스 임대차 계약을 갱신할 시기가 다가와서 건물주 측과 조건을 보고 있어요.",
+        "en": "The time to renew our office lease is coming up, so I'm reviewing the terms with the landlord's side.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "기존 자문 계약을 동일 조건으로 1년 더 갱신하고자 합니다.",
+        "en": "We would like to renew the existing advisory agreement for another year under the same terms.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "이번에 자동 갱신 조항을 놓쳐서 하마터면 비싼 요금으로 1년 더 묶일 뻔했어.",
+        "en": "I almost missed the auto-renewal clause and got locked into a pricey rate for another year.",
+        "context": "Social / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-009",
+    "korean": "해지하다",
+    "pos": "Verb",
+    "english": "To terminate, cancel (a contract/subscription)",
+    "nuance": "Ending an active ongoing contract going forward; distinct from 취소하다 (canceling an order/booking) or 해제하다 (rescinding ab initio)",
+    "sentences": [
+      {
+        "ko": "서비스 품질이 계속 개선되지 않으면 다음 달에 계약을 해지할 수밖에 없어요.",
+        "en": "If service quality keeps failing to improve, we'll have no choice but to terminate the contract next month.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "중도 해지 시 위약금이 발생하는지 약관을 면밀히 살펴보았습니다.",
+        "en": "I carefully reviewed the terms to check whether early termination triggers a penalty fee.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "안 쓰는 법인 멤버십들을 싹 정리해서 이번 주에 다 해지해 버렸어.",
+        "en": "I cleared out all the unused corporate memberships and canceled them all this week.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-010",
+    "korean": "협상하다",
+    "pos": "Verb",
+    "english": "To negotiate",
+    "nuance": "Implies give-and-take bargaining over price, terms, or stakes; heavier and more strategic than simply discussing (상의하다)",
+    "sentences": [
+      {
+        "ko": "상대방도 급한 사정이 있는 것 같으니 급하게 양보하지 말고 차분히 협상해요.",
+        "en": "It seems the other side is also under pressure, so let's not concede too quickly and negotiate calmly.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "단가 조정과 결제 조건을 두고 본사 측과 막바지 협상을 진행하고 있습니다.",
+        "en": "We are in final-stage negotiations with headquarters over unit price adjustments and payment terms.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "연봉이나 조건을 협상할 땐 감정 빼고 숫자로 말하는 게 제일 잘 먹혀.",
+        "en": "When negotiating compensation or terms, leaving emotion out and speaking with numbers works best.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-011",
+    "korean": "타결하다",
+    "pos": "Verb",
+    "english": "To reach a deal, settle negotiations",
+    "nuance": "Used when difficult, protracted negotiations finally reach a mutually acceptable agreement; common in M&A, labor, and high-stakes deals",
+    "sentences": [
+      {
+        "ko": "양측이 한 발씩 물러선 덕분에 마침내 인수 조건을 타결했어요.",
+        "en": "Thanks to both sides stepping back a bit, we finally settled the acquisition terms.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "금주 내로 협상을 원만하게 타결하여 다음 달부터 사업을 개시할 계획입니다.",
+        "en": "We plan to conclude the negotiations smoothly within this week and launch operations next month.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "몇 달째 평행선만 달리던 딜이 극적으로 타결돼서 다들 한숨 돌렸어.",
+        "en": "The deal that had been at a stalemate for months came through dramatically, so everyone breathed a sigh of relief.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-012",
+    "korean": "협의하다",
+    "pos": "Verb",
+    "english": "To consult, confer, align on terms",
+    "nuance": "Collaborative discussion aimed at reaching consensus between peers, departments, or partners—softer and more cooperative than 협상하다",
+    "sentences": [
+      {
+        "ko": "세부 일정은 마케팅 팀장님과 먼저 협의한 뒤에 확정할게요.",
+        "en": "I'll align on the detailed schedule with the marketing team lead first and then finalize it.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "유관 부서와 충분히 협의하여 현실적인 실행 방안을 마련하겠습니다.",
+        "en": "We will consult thoroughly with relevant departments to put together a realistic execution plan.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "혼자 결정하지 말고 파트너랑 미리 협의해 두는 게 뒷말이 없어.",
+        "en": "Don't decide alone—aligning with your partner beforehand prevents pushback later.",
+        "context": "Social / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-013",
+    "korean": "검토하다",
+    "pos": "Verb",
+    "english": "To review, examine carefully",
+    "nuance": "Ubiquitous Korean business verb; also serves as a polite diplomatic way to say 'we'll think about it' without promising a yes",
+    "sentences": [
+      {
+        "ko": "보내 주신 자료는 오늘 오후에 찬찬히 검토해 보고 의견 드릴게요.",
+        "en": "I'll carefully review the materials you sent this afternoon and get back to you with my thoughts.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "신규 사업의 타당성을 다각도로 검토한 끝에 보류하기로 결정했습니다.",
+        "en": "After reviewing the feasibility of the new venture from multiple angles, we decided to put it on hold.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "저쪽에서 긍정적으로 검토하겠다고 했는데, 경험상 반반이라고 봐야 해.",
+        "en": "They said they'd 'review it positively,' which in my experience means it's fifty-fifty at best.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-014",
+    "korean": "승인하다",
+    "pos": "Verb",
+    "english": "To approve, authorize",
+    "nuance": "Formal sign-off granting official permission for budgets, hiring, expenses, or launches",
+    "sentences": [
+      {
+        "ko": "추가 인력 채용 건은 방금 본부장님이 최종 승인해 주셨어요.",
+        "en": "The division head just gave final approval for hiring additional staff.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "예산 집행 계획이 이사회에서 원안대로 승인되었음을 알려 드립니다.",
+        "en": "Please be informed that the budget execution plan was approved as drafted by the board.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "대표가 출장 중이라 비용 승인이 늦어져서 실무진들이 발만 동동 구르고 있어.",
+        "en": "Because the CEO is on a business trip, expense approval is delayed and the team is getting anxious.",
+        "context": "Social / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-015",
+    "korean": "결재",
+    "pos": "Noun",
+    "english": "Executive sign-off, formal approval",
+    "nuance": "Distinct from 결제 (payment/settlement)! 결재 (재 with ㅐ) strictly means an authority figure approving an official document or proposal",
+    "sentences": [
+      {
+        "ko": "기안서 올려 둔 지 사흘째인데 아직 전무님 결재가 안 떨어졌어요.",
+        "en": "It's been three days since I submitted the draft, and the managing director's sign-off still hasn't come through.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "긴급한 사안이므로 구두 보고 후 전자 결재를 바로 올리도록 하겠습니다.",
+        "en": "Since this is urgent, I will submit the electronic approval request right after a verbal briefing.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "결재 라인만 다섯 단계라 간단한 일 하나 처리하는 데 일주일이 걸려.",
+        "en": "There are five levels in the approval chain, so getting one simple thing done takes a whole week.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-016",
+    "korean": "반려하다",
+    "pos": "Verb",
+    "english": "To reject, send back (a proposal/approval)",
+    "nuance": "Formal administrative/corporate term for returning a submitted document for lacking justification or needing rework",
+    "sentences": [
+      {
+        "ko": "근거 데이터가 부족해서 아쉽지만 이번 품의서는 일단 반려해야겠어요.",
+        "en": "Unfortunately, the supporting data is lacking, so I'll have to send this approval request back for now.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "내부 규정에 맞지 않는 비용 청구 건은 회계팀에서 즉시 반려하고 있습니다.",
+        "en": "The accounting team immediately rejects any expense claims that do not comply with internal policy.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "공들여 올린 기획안이 이유도 뚜렷이 없이 반려당해서 팀장 표정이 안 좋더라.",
+        "en": "The team lead looked pretty grim after the proposal he poured effort into got rejected without a clear reason.",
+        "context": "Social / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-017",
+    "korean": "보완하다",
+    "pos": "Verb",
+    "english": "To supplement, strengthen, patch gaps",
+    "nuance": "Constructive improvement focused on filling weak spots or missing elements—more tactful and targeted than 단순히 고치다 (fix)",
+    "sentences": [
+      {
+        "ko": "전반적인 논리는 좋은데, 리스크 대응 방안 부분만 조금 더 보완해 주세요.",
+        "en": "The overall logic is solid—just flesh out the risk mitigation section a bit more.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "고객사 피드백을 반영하여 취약했던 보안 절차를 전면 보완했습니다.",
+        "en": "Incorporating client feedback, we thoroughly shored up the vulnerable security procedures.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "서로 부족한 점을 보완해 줄 수 있는 파트너를 만나는 게 진짜 복이야.",
+        "en": "Finding a business partner who complements your blind spots is genuine good fortune.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-018",
+    "korean": "추진하다",
+    "pos": "Verb",
+    "english": "To drive forward, push ahead with, spearhead",
+    "nuance": "Conveys active momentum and leadership behind an initiative, reform, or business expansion; pairs with 추진력 (drive/execution power)",
+    "sentences": [
+      {
+        "ko": "올해 하반기에는 동남아 시장 진출 프로젝트를 본격적으로 추진하려고 해요.",
+        "en": "In the second half of this year, we're planning to actively push forward the Southeast Asia market entry project.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "내부 반발이 일부 있었으나 장기적인 경쟁력을 위해 조직 개편을 추진했습니다.",
+        "en": "Despite some internal pushback, we drove forward the organizational restructuring for long-term competitiveness.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "그 친구는 말만 앞서는 게 아니라 한 번 마음먹은 일은 끝까지 추진하더라고.",
+        "en": "He's not all talk—once he sets his mind on an initiative, he really drives it through to the end.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-019",
+    "korean": "진행 상황",
+    "pos": "Noun Phrase",
+    "english": "Progress status, current update",
+    "nuance": "Everyday status-check phrase across Korean offices; commonly paired with 공유하다 (share), 점검하다 (check), or 파악하다 (get a handle on)",
+    "sentences": [
+      {
+        "ko": "매주 월요일 아침마다 프로젝트별 진행 상황을 15분씩 점검하고 있어요.",
+        "en": "Every Monday morning, we spend fifteen minutes checking the progress status of each project.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "현재까지의 진행 상황과 향후 주요 마일스톤을 정리하여 보고드리겠습니다.",
+        "en": "I will summarize and report our progress to date along with the key upcoming milestones.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "잘 안 풀릴수록 숨기지 말고 진행 상황을 빨리 공유해야 해결이 돼.",
+        "en": "The worse things are going, the sooner you need to share the actual status instead of hiding it—that's the only way to fix it.",
+        "context": "Social / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-020",
+    "korean": "공유하다",
+    "pos": "Verb",
+    "english": "To share (information, context, files)",
+    "nuance": "Standard workplace verb for circulating files, updates, or insights across a team or between partners",
+    "sentences": [
+      {
+        "ko": "방금 고객사와 통화한 내용 중에 중요한 변동 사항이 있어서 바로 공유해 드려요.",
+        "en": "There was an important change from my call with the client just now, so I'm sharing it with you right away.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "미팅에 사용된 발표 자료는 보안 링크를 통해 참석자 전원에게 공유하겠습니다.",
+        "en": "The presentation deck used in the meeting will be shared with all attendees via a secure link.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "업계 동향은 혼자 알고 있기보다 믿을 만한 지인들끼리 공유할 때 더 시야가 넓어져.",
+        "en": "Rather than keeping industry trends to yourself, sharing them among trusted peers broadens everyone's perspective.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-021",
+    "korean": "보고하다",
+    "pos": "Verb",
+    "english": "To report (to a superior or board)",
+    "nuance": "Directional upward communication in Korean corporate hierarchy; use 보고드리다 when speaking directly to a senior executive or client",
+    "sentences": [
+      {
+        "ko": "현장에서 문제가 터졌을 때는 완벽한 해결책이 없더라도 일단 빠르게 보고해 주세요.",
+        "en": "When an issue breaks out on site, please report it quickly right away even if you don't have a complete solution yet.",
+        "context": "Mentoring / Polite (-해요)"
+      },
+      {
+        "ko": "이번 감사 결과와 시정 조치 계획을 대표이사님께 상세히 보고드렸습니다.",
+        "en": "I reported the audit findings and corrective action plan in detail to the CEO.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "작은 일까지 일일이 다 보고하라고 하니까 팀원들이 숨 막혀 하더라.",
+        "en": "Demanding reports on every tiny detail was suffocating the team.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-022",
+    "korean": "피드백",
+    "pos": "Noun",
+    "english": "Feedback",
+    "nuance": "Widely adopted loanword in Seoul business culture for constructive comments, reactions, or edits; paired with 주다, 받다, 반영하다",
+    "sentences": [
+      {
+        "ko": "초안 검토해 보시고 수정할 부분 있으면 편하게 피드백 주세요.",
+        "en": "Please review the draft and feel free to share any feedback on parts that need revision.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "시범 서비스 종료 후 고객사 실무진의 피드백을 취합하여 개선안을 도출했습니다.",
+        "en": "After the pilot service ended, we compiled feedback from client staff to draw up improvements.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "솔직한 피드백을 해 주는 사람이 옆에 있어야 경영 판단이 안 흐려져.",
+        "en": "You need people around you who give candid feedback so your management judgment doesn't get clouded.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-023",
+    "korean": "이슈",
+    "pos": "Noun",
+    "english": "Issue, problem, key sticking point",
+    "nuance": "In Korean business usage, 이슈 frequently means a specific snag, bottleneck, or urgent concern that needs attention (이슈가 생기다 / 터지다)",
+    "sentences": [
+      {
+        "ko": "통관 과정에서 예상치 못한 이슈가 생겨서 납품이 이틀 정도 밀릴 것 같아요.",
+        "en": "An unexpected issue came up during customs clearance, so delivery looks like it'll slip by about two days.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "현재까지 확인된 기술적 이슈는 모두 해결되었으며 정상 가동 중입니다.",
+        "en": "All technical issues identified so far have been resolved, and operations are running normally.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "금요일 저녁만 되면 꼭 어디선가 급한 이슈가 하나씩 터지네.",
+        "en": "Every Friday evening without fail, some urgent issue seems to blow up somewhere.",
+        "context": "Social / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-024",
+    "korean": "리스크",
+    "pos": "Noun",
+    "english": "Risk, potential downside",
+    "nuance": "Standard executive term for business, financial, or legal exposure; pairs naturally with 관리하다 (manage), 줄이다 (reduce), 감수하다 (take on)",
+    "sentences": [
+      {
+        "ko": "환율 변동 리스크를 줄이려면 결제 통화를 다변화하는 편이 안전해요.",
+        "en": "To cut down foreign exchange risk, it's safer to diversify our settlement currencies.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "법적 리스크를 사전에 차단하기 위해 외부 로펌의 자문을 받았습니다.",
+        "en": "We sought advice from an outside law firm to block legal risks in advance.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "나이 오십 넘어서 사업 확장할 땐 수익보다 리스크부터 따져 보게 돼.",
+        "en": "When expanding a business past fifty, you naturally weigh the risks before the upside.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-025",
+    "korean": "대안",
+    "pos": "Noun",
+    "english": "Alternative, Plan B",
+    "nuance": "Concrete backup option or counterproposal; in Korean meetings, criticizing a plan without offering a 대안 (대안 제시) is frowned upon",
+    "sentences": [
+      {
+        "ko": "기존 공급망이 막힐 경우를 대비해서 현실적인 대안을 두 가지 준비해 뒀어요.",
+        "en": "In case our current supply chain gets disrupted, I've prepared two realistic alternatives.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "예산 초과 문제가 발생하여 비용을 낮출 수 있는 대안을 검토 중입니다.",
+        "en": "Since a budget overrun occurred, we are reviewing alternatives that can bring costs down.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "안 된다고 반대만 하지 말고 최소한 대안 하나는 들고 와야 대화가 되지.",
+        "en": "Don't just shoot things down—you need to bring at least one alternative to the table to have a real conversation.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-026",
+    "korean": "해결책",
+    "pos": "Noun",
+    "english": "Solution, remedy, way forward",
+    "nuance": "Formal term for a structured resolution to a business or organizational problem; paired with 찾다 (find), 마련하다 (devise), 제시하다 (propose)",
+    "sentences": [
+      {
+        "ko": "임시방편으로 덮고 넘어가지 말고 이번 기회에 근본적인 해결책을 찾아봐요.",
+        "en": "Rather than papering over it with a quick fix, let's take this chance to find a root solution.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "양사가 모두 수용할 수 있는 합리적인 해결책을 금주 내로 제시하겠습니다.",
+        "en": "We will propose a reasonable solution acceptable to both companies within this week.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "복잡해 보이던 문제도 현장 사람들 얘기 들어 보니까 의외로 간단한 해결책이 나오더라.",
+        "en": "Even a problem that looked messy turned out to have a surprisingly simple solution once I listened to the people on the ground.",
+        "context": "Social / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-027",
+    "korean": "전략",
+    "pos": "Noun",
+    "english": "Strategy",
+    "nuance": "High-level game plan for competition, pricing, growth, or market entry; paired with 수립하다 (formulate), 짜다 (map out), 수정하다 (revise)",
+    "sentences": [
+      {
+        "ko": "내년 상반기에는 가격 경쟁보다 프리미엄 브랜드 전략으로 가는 게 맞다고 봐요.",
+        "en": "For the first half of next year, I believe going with a premium brand strategy beats competing on price.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "변화하는 소비 트렌드에 맞춰 유통 채널 전략을 전면 재수립했습니다.",
+        "en": "We completely reformulated our distribution channel strategy to match shifting consumer trends.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "전략은 그럴듯한데 현장에서 실행할 사람이 없으면 결국 공염불이야.",
+        "en": "A strategy can look great on paper, but without people on the ground to execute it, it's just empty words.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-028",
+    "korean": "방향성",
+    "pos": "Noun",
+    "english": "Strategic direction, overall thrust",
+    "nuance": "Executive buzzword denoting the big-picture trajectory and alignment of a team or product before diving into granular details",
+    "sentences": [
+      {
+        "ko": "세부 디자인을 고치기 전에 먼저 브랜드의 큰 방향성부터 합의를 봐야 해요.",
+        "en": "Before tweaking design details, we need to agree on the brand's overarching direction first.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "신임 대표 취임 이후 회사의 중장기 방향성이 훨씬 명확해졌습니다.",
+        "en": "Since the new CEO took office, the company's mid-to-long-term direction has become much clearer.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "요즘 조직 방향성이 자꾸 흔들리는 것 같아서 팀장들 사이에서도 걱정이 많아.",
+        "en": "The organization's direction seems to keep shifting lately, so even the team leads are worried.",
+        "context": "Social / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-029",
+    "korean": "핵심",
+    "pos": "Noun",
+    "english": "Core, crux, essence, key point",
+    "nuance": "Points straight to what truly matters in an argument, deal, or organization (핵심 인력, 핵심 역량, 핵심을 찌르다)",
+    "sentences": [
+      {
+        "ko": "배경 설명은 충분하니까 이번 제안의 핵심만 딱 세 줄로 말씀해 주세요.",
+        "en": "We have enough background—please give me just the core of this proposal in three bullet points.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "이번 구조조정의 핵심은 비주력 사업을 정리하고 본업에 집중하는 것입니다.",
+        "en": "The core of this restructuring is divesting non-core units and focusing on our main business.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "말이 길어지길래 핵심이 뭐냐고 물었더니 그제야 본론을 꺼내더라.",
+        "en": "He kept rambling, so when I asked what the crux was, he finally got to the point.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-030",
+    "korean": "요점",
+    "pos": "Noun",
+    "english": "Main point, gist, bottom line",
+    "nuance": "Refers specifically to the central takeaway of a speech, email, or discussion; often used as 요점만 말하다 (cut to the chase)",
+    "sentences": [
+      {
+        "ko": "시간이 10분밖에 없어서 죄송하지만 요점만 간추려서 말씀드릴게요.",
+        "en": "I'm sorry we only have ten minutes, so I'll stick strictly to the main points.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "장문의 계약 검토 의견서를 임원진이 바로 파악할 수 있도록 요점별로 정리했습니다.",
+        "en": "I organized the lengthy contract review memo by key points so executives can grasp it immediately.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "이메일을 왜 그렇게 구구절절 쓰는지, 요점을 한눈에 보기 어렵네.",
+        "en": "Why do they write such long-winded emails? It's hard to see the bottom line at a glance.",
+        "context": "Social / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-031",
+    "korean": "정리하다",
+    "pos": "Verb",
+    "english": "To summarize, organize, wrap up, wind down",
+    "nuance": "Highly versatile executive verb: summarizing meeting takeaways (내용을 정리하다), settling terms (조건을 정리하다), or shutting down an underperforming unit (사업을 정리하다)",
+    "sentences": [
+      {
+        "ko": "오늘 논의된 사항은 제가 깔끔하게 정리해서 내일 오전 중으로 메일 드릴게요.",
+        "en": "I'll neatly summarize what we discussed today and email it to you tomorrow morning.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "적자가 누적된 오프라인 매장은 연말까지 순차적으로 정리할 예정입니다.",
+        "en": "Offline stores with accumulated deficits will be wound down sequentially by year-end.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "머릿속이 복잡할 땐 종이에 항목별로 정리해 보면 답이 금방 보여.",
+        "en": "When your head is cluttered, writing things down item by item makes the answer obvious right away.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-032",
+    "korean": "확정 짓다",
+    "pos": "Verb Phrase",
+    "english": "To finalize, lock in, confirm definitively",
+    "nuance": "Stronger and more decisive than 정하다; signals that debate is over and the schedule, budget, or contract is locked in",
+    "sentences": [
+      {
+        "ko": "이번 주 금요일까지는 최종 투자 조건을 확정 지어야 다음 단계로 넘어갈 수 있어요.",
+        "en": "We have to lock in the final investment terms by this Friday to move on to the next stage.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "신제품 출시 일정은 품질 검증이 완료되는 대로 확정 짓겠습니다.",
+        "en": "We will finalize the new product launch schedule as soon as quality verification is complete.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "아직 구두 합의 단계라 도장 찍기 전까지는 확정 지었다고 말하기 일러.",
+        "en": "It's still only a verbal agreement, so it's too early to call it finalized before the seal hits the paper.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-033",
+    "korean": "예산",
+    "pos": "Noun",
+    "english": "Budget",
+    "nuance": "Allocated financial pool for a project, department, or fiscal year; pairs with 편성하다 (draft/allocate), 집행하다 (execute/spend), 초과하다 (exceed)",
+    "sentences": [
+      {
+        "ko": "내년도 마케팅 예산은 올해보다 15퍼센트 정도 보수적으로 편성했어요.",
+        "en": "We budgeted next year's marketing spend about fifteen percent more conservatively than this year.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "배정된 예산 범위 내에서 최대한의 효율을 낼 수 있도록 집행하겠습니다.",
+        "en": "We will execute the spend to achieve maximum efficiency within the allocated budget.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "가을만 되면 내년도 사업 계획이랑 예산 짜느라 사무실 불이 안 꺼져.",
+        "en": "Every autumn, the office lights never go out because we're putting together next year's business plan and budget.",
+        "context": "Social / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-034",
+    "korean": "비용",
+    "pos": "Noun",
+    "english": "Cost, expense",
+    "nuance": "Broad term covering operational overhead, project outlays, or service fees (고정 비용 fixed costs, 기회비용 opportunity cost)",
+    "sentences": [
+      {
+        "ko": "강남역 인근으로 이전하면 접근성은 좋지만 매달 고정 비용 부담이 꽤 커져요.",
+        "en": "Relocating near Gangnam Station improves accessibility, but our monthly fixed-cost burden rises significantly.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "출장 중 발생한 경비는 영수증을 첨부해 주시면 회사 비용으로 처리하겠습니다.",
+        "en": "Please attach receipts for expenses incurred during the business trip, and we will process them as company costs.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "초기 투자 비용이 생각보다 많이 들어서 회수하는 데 시간이 좀 걸릴 것 같아.",
+        "en": "Upfront costs ran higher than expected, so it'll probably take a while to recoup them.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-035",
+    "korean": "절감하다",
+    "pos": "Verb",
+    "english": "To cut down, reduce (costs, time, energy)",
+    "nuance": "Formal corporate verb almost always tied to efficiency gains—especially 원가 절감 (cost reduction) and 비용 절감 (expense cutting)",
+    "sentences": [
+      {
+        "ko": "물류 동선을 최적화해서 분기당 운영 비용을 10퍼센트 가까이 절감했어요.",
+        "en": "By optimizing logistics routes, we cut operating expenses by nearly ten percent per quarter.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "불필요한 외주 용역을 내부화하여 연간 관리비를 대폭 절감하고자 합니다.",
+        "en": "We aim to significantly reduce annual overhead by bringing unnecessary outsourced work in-house.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "비용을 절감하는 것도 좋지만 품질까지 떨어뜨리면 오히려 손해야.",
+        "en": "Cutting costs is fine, but if you let quality slip along with it, you end up losing out.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-036",
+    "korean": "매출",
+    "pos": "Noun",
+    "english": "Revenue, top-line sales",
+    "nuance": "Total sales volume before subtracting expenses; always distinguished from 순이익 (net profit) or 영업이익 (operating profit)",
+    "sentences": [
+      {
+        "ko": "이번 분기 매출은 전년 동기 대비 두 자릿수 성장을 기록했어요.",
+        "en": "This quarter's revenue posted double-digit growth compared to the same period last year.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "신규 B2B 고객사 확보에 힘입어 연 매출 300억 원 돌파가 유력합니다.",
+        "en": "Driven by new B2B client acquisitions, we are on track to surpass 30 billion won in annual revenue.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "매출 덩치만 커지면 뭐 해, 실제로 남는 이익이 탄탄해야지.",
+        "en": "What's the point of inflating top-line sales if the actual bottom-line profit isn't solid?",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-037",
+    "korean": "수익성",
+    "pos": "Noun",
+    "english": "Profitability",
+    "nuance": "Measures whether a business model, product line, or project actually generates healthy returns rather than just volume",
+    "sentences": [
+      {
+        "ko": "외형 성장에 집중하던 단계는 지났으니 이제는 수익성 개선에 초점을 맞춰야 해요.",
+        "en": "We're past the phase of chasing top-line expansion—now we need to focus on improving profitability.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "수익성이 현저히 낮은 저가 라인업은 단계적으로 축소할 계획입니다.",
+        "en": "We plan to gradually scale back low-end product lines with markedly weak profitability.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "요즘 투자자들도 성장 스토리보다 당장 수익성이 나는지부터 꼼꼼히 보더라.",
+        "en": "These days even investors look closely at immediate profitability before buying into a growth story.",
+        "context": "Social / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-038",
+    "korean": "단가",
+    "pos": "Noun",
+    "english": "Unit price, per-unit rate",
+    "nuance": "Crucial term in procurement, manufacturing, and consulting (객단가 average spend per customer, 납품 단가 supply unit price)",
+    "sentences": [
+      {
+        "ko": "발주 물량을 두 배로 늘리는 조건으로 단가를 조금 낮춰 달라고 요청했어요.",
+        "en": "I asked them to lower the unit price a bit on the condition that we double our order volume.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "원자재 가격이 급등하여 부득이하게 다음 달부터 공급 단가를 인상하게 되었습니다.",
+        "en": "Due to surging raw material costs, we regrettably have to raise our supply unit price starting next month.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "처음에 단가를 너무 낮게 후려쳐서 들어가면 나중에 올리기가 하늘의 별 따기야.",
+        "en": "If you lowball your unit rate just to get a foot in the door, raising it later is nearly impossible.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-039",
+    "korean": "마진",
+    "pos": "Noun",
+    "english": "Profit margin, markup",
+    "nuance": "Everyday commercial term for the spread between cost and selling price (마진이 남다 / 마진율 margin rate)",
+    "sentences": [
+      {
+        "ko": "플랫폼 수수료까지 떼고 나면 실질적으로 남는 마진이 생각보다 빠듯해요.",
+        "en": "Once platform fees are deducted, the net margin left over is tighter than expected.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "고부가가치 상품 비중을 높여 전체 영업 마진율을 5퍼센트포인트 끌어올렸습니다.",
+        "en": "By increasing the share of high-value-added products, we lifted our overall operating margin by five percentage points.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "마진도 안 남는 일에 인력만 쏟아붓느니 차라리 과감히 접는 게 나아.",
+        "en": "Rather than pouring staff into work with zero margin, it's better to decisively walk away.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-040",
+    "korean": "정산하다",
+    "pos": "Verb",
+    "english": "To settle accounts, reconcile payments",
+    "nuance": "Closing out receivables, commissions, project fees, or shared expenses to the exact won; used in both B2B accounting and casual splitting of a tab",
+    "sentences": [
+      {
+        "ko": "이번 프로젝트 잔금은 검수가 끝나는 대로 말일에 맞춰 정산해 드릴게요.",
+        "en": "We'll settle the remaining balance for this project at month-end as soon as inspection wraps up.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "협력사 대금은 매월 25일 기준으로 일괄 정산하여 지급하고 있습니다.",
+        "en": "Vendor payments are reconciled and disbursed in a batch based on the 25th of each month.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "지난주 골프 모임 비용 아직 안 보냈지? 오늘 저녁에 깔끔하게 정산하자.",
+        "en": "You haven't settled up from last week's golf outing yet, right? Let's square it away neatly tonight.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-041",
+    "korean": "세금계산서",
+    "pos": "Noun",
+    "english": "Tax invoice",
+    "nuance": "Mandatory Korean electronic VAT invoice issued via Hometax for B2B transactions; almost always paired with 발행하다 (issue) or 끊다 (cut/issue colloquially)",
+    "sentences": [
+      {
+        "ko": "사업자등록증 사본 보내 드렸으니 이번 달 말일자로 세금계산서 발행해 주세요.",
+        "en": "I sent over a copy of our business registration certificate, so please issue the tax invoice dated for the end of this month.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "자문료에 대한 전자 세금계산서를 금일 오전에 발행 완료하였습니다.",
+        "en": "We have completed issuing the electronic tax invoice for the advisory fee this morning.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "개인 컨설팅으로 일할 때는 월말마다 세금계산서 챙기는 게 은근히 번거롭네.",
+        "en": "When working as an independent consultant, keeping track of tax invoices every month-end is surprisingly tedious.",
+        "context": "Social / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-042",
+    "korean": "입금",
+    "pos": "Noun",
+    "english": "Bank deposit, wire payment receipt",
+    "nuance": "Refers to money arriving in a bank account; paired with 확인하다 (confirm), 처리하다 (process), or 되다 (be deposited)",
+    "sentences": [
+      {
+        "ko": "계약금 입금 확인되는 대로 바로 착수 미팅 일정을 잡을게요.",
+        "en": "As soon as we confirm the deposit for the down payment, I'll schedule the kickoff meeting.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "청구해 주신 대금은 금일 오후 3시경 귀사 지정 계좌로 입금될 예정입니다.",
+        "en": "The invoiced amount is scheduled to be deposited into your designated account around 3 p.m. today.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "말일까지 입금된다던 거래처가 또 늦어져서 경리팀에서 확인 전화 돌리고 있어.",
+        "en": "The client who promised payment by month-end is late again, so accounting is making follow-up calls.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-043",
+    "korean": "발주",
+    "pos": "Noun",
+    "english": "Placing an order, purchase order (PO)",
+    "nuance": "B2B term for commissioning work or ordering inventory/materials (발주를 넣다 / 발주서 purchase order); counterpart is 수주 (winning an order)",
+    "sentences": [
+      {
+        "ko": "연휴 전에는 물량이 몰리니까 이번 주 수요일까지 미리 발주를 넣어 두세요.",
+        "en": "Orders pile up before the holiday, so please place the purchase order in advance by this Wednesday.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "최종 시안이 승인됨에 따라 금일 인쇄 업체에 정식 발주를 완료했습니다.",
+        "en": "With the final proof approved, we have placed the formal purchase order with the printing vendor today.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "발주 수량 입력할 때 0 하나 잘못 찍을 뻔해서 식은땀 흘렸어.",
+        "en": "I almost added an extra zero when entering the order quantity—broke out in a cold sweat.",
+        "context": "Social / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-044",
+    "korean": "납품",
+    "pos": "Noun",
+    "english": "Delivery/supply of goods (B2B)",
+    "nuance": "Commercial delivery of ordered goods or hardware to a corporate buyer or warehouse—distinct from everyday consumer 배송 (parcel delivery)",
+    "sentences": [
+      {
+        "ko": "1차 납품 물량에서 불량품이 몇 개 나와서 업체에 즉시 교환을 요청했어요.",
+        "en": "A few defective units turned up in the first delivery batch, so I requested an immediate replacement from the supplier.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "대기업 계열사에 부품을 정기 납품하게 되어 안정적인 매출 기반을 확보했습니다.",
+        "en": "By securing regular component deliveries to a conglomerate affiliate, we established a stable revenue base.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "납품 단가 압박이 너무 심해서 요즘 중소 제조업체들이 버티기 쉽지 않대.",
+        "en": "They say price pressure on B2B supply rates is so intense these days that smaller manufacturers are struggling to hang on.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-045",
+    "korean": "납기",
+    "pos": "Noun",
+    "english": "Delivery deadline, contractual due date",
+    "nuance": "Strictly binding delivery/completion date in supply chains and project contracts (납기를 맞추다 / 준수하다 meet the deadline)",
+    "sentences": [
+      {
+        "ko": "품질도 중요하지만 이번 건은 행사 일정 때문에 납기를 지키는 게 최우선이에요.",
+        "en": "Quality matters, of course, but because of the event date, meeting the delivery deadline is our top priority on this one.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "선적 지연으로 인해 당초 약속드린 납기를 맞추기 어렵게 되어 송구스럽습니다.",
+        "en": "We deeply apologize that shipping delays have made it difficult to meet our originally promised delivery date.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "한 번 납기 어기면 거래처 신뢰가 확 떨어지니까 여유를 두고 일정을 잡아야 해.",
+        "en": "Miss a deadline once and client trust plummets, so you always have to build buffer into the schedule.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-046",
+    "korean": "거래처",
+    "pos": "Noun",
+    "english": "Client, business account, counterparty",
+    "nuance": "General Korean term for any company you buy from or sell to; carries a pragmatic, commercial nuance (주요 거래처 key accounts)",
+    "sentences": [
+      {
+        "ko": "오후에 을지로 쪽 거래처 두 군데 들렀다가 바로 사무실로 복귀할게요.",
+        "en": "I'll stop by two clients around Euljiro this afternoon and then head straight back to the office.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "오랜 기간 거래해 온 핵심 거래처들을 초청해 연말 감사 만찬을 열었습니다.",
+        "en": "We hosted a year-end appreciation dinner inviting our longtime key business accounts.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "갑자기 거래처 사장이 바뀌는 바람에 그동안 쌓아 둔 관계를 처음부터 다시 다져야 해.",
+        "en": "The client's CEO suddenly changed, so I have to rebuild the relationship we spent years cultivating from scratch.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-047",
+    "korean": "파트너사",
+    "pos": "Noun",
+    "english": "Partner company",
+    "nuance": "Conveys an equal, strategic business relationship (co-marketing, tech integration, distribution) rather than a strict buyer-seller hierarchy",
+    "sentences": [
+      {
+        "ko": "유럽 현지 파트너사와 공동으로 전시회 부스를 운영하기로 했어요.",
+        "en": "We decided to co-host the exhibition booth with our local European partner company.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "국내 주요 금융 플랫폼을 파트너사로 영입하여 서비스 생태계를 확장했습니다.",
+        "en": "We expanded our service ecosystem by onboarding major domestic financial platforms as partner companies.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "서로 윈윈할 수 있는 파트너사를 발굴하는 게 영업보다 훨씬 중요해.",
+        "en": "Finding partner companies where both sides genuinely win is far more important than cold sales.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-048",
+    "korean": "협력사",
+    "pos": "Noun",
+    "english": "Vendor, supplier, subcontractor",
+    "nuance": "Polite corporate term for external vendors or subcontractors supporting a larger firm—replaces the older, hierarchical word 하청업체",
+    "sentences": [
+      {
+        "ko": "보안 사고를 예방하기 위해 모든 외부 협력사 인력에게도 동일한 교육 과정을 적용해요.",
+        "en": "To prevent security incidents, we apply the same training curriculum to all external vendor personnel as well.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "우수 협력사와의 동반 성장을 위해 결제 주기를 기존 60일에서 30일로 단축했습니다.",
+        "en": "To foster shared growth with top vendors, we shortened the payment cycle from 60 days to 30 days.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "협력사를 동등하게 대우해 주는 회사가 결국 위기 때 도움을 받더라고.",
+        "en": "Companies that treat their vendors with respect are the ones that actually get backed up during a crisis.",
+        "context": "Social / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-049",
+    "korean": "담당자",
+    "pos": "Noun",
+    "english": "Person in charge, point of contact (POC)",
+    "nuance": "Essential term in Korean offices for locating the exact owner of an account, contract, or task (담당자가 누구세요?)",
+    "sentences": [
+      {
+        "ko": "해당 프로젝트 담당자분이 휴가 중이라 대리 근무자와 먼저 통화했어요.",
+        "en": "The person in charge of that project is on leave, so I spoke with their backup first.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "인사 발령으로 인해 내달부터 귀사 업무 담당자가 김 부장으로 변경됩니다.",
+        "en": "Due to a personnel transfer, Director Kim will take over as your company's point of contact starting next month.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "대기업은 담당자가 1년마다 바뀌어서 설명을 매번 처음부터 다시 해야 해.",
+        "en": "At big conglomerates, the point of contact rotates every year, so you have to explain everything from square one every time.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-050",
+    "korean": "실무자",
+    "pos": "Noun",
+    "english": "Working-level staff, hands-on practitioner",
+    "nuance": "The people actually executing the work on the ground, contrasted with 임원 (executives) or 결정권자 (decision-makers)",
+    "sentences": [
+      {
+        "ko": "임원들끼리 큰 틀만 합의하고 세부 조율은 실무자 선에서 진행하도록 하죠.",
+        "en": "Let's have the executives agree on the broad framework and let the working-level teams handle the finer details.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "현장 실무자들의 고충을 반영하여 불필요한 보고 절차를 과감히 폐지했습니다.",
+        "en": "Reflecting the pain points of working-level staff, we boldly abolished unnecessary reporting steps.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "윗선에서 아무리 멋있게 그림 그려 봐야 실무자가 납득 못 하면 일이 안 굴러가.",
+        "en": "No matter how grand a picture leadership paints, if the people doing the work don't buy in, nothing moves.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-051",
+    "korean": "의사결정",
+    "pos": "Noun",
+    "english": "Decision-making",
+    "nuance": "Formal organizational term describing how choices are vetted and finalized (빠른 의사결정 fast decision-making, 의사결정 구조 governance/structure)",
+    "sentences": [
+      {
+        "ko": "시장 변화가 워낙 빨라서 의사결정 속도를 높이지 않으면 기회를 놓쳐요.",
+        "en": "The market shifts so fast that if we don't speed up decision-making, we'll miss the window.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "데이터에 기반한 객관적인 의사결정이 이루어질 수 있도록 대시보드를 구축했습니다.",
+        "en": "We built a dashboard so that objective, data-driven decision-making can take place.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "스타트업이 좋은 건 대기업보다 의사결정이 군더더기 없이 빠르다는 점이야.",
+        "en": "What's great about startups is that decision-making is fast and streamlined compared to conglomerates.",
+        "context": "Social / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-052",
+    "korean": "결정권자",
+    "pos": "Noun",
+    "english": "Decision-maker, final authority",
+    "nuance": "Crucial B2B sales and consulting concept: identifying who actually holds budget and sign-off power before investing months in a pitch",
+    "sentences": [
+      {
+        "ko": "실무 미팅은 충분히 했으니 다음 자리는 최종 결정권자분과 직접 뵙고 싶어요.",
+        "en": "We've had plenty of working-level meetings, so for the next session I'd like to meet directly with the final decision-maker.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "고객사 내부의 실질적인 결정권자를 파악하는 것이 이번 수주의 관건입니다.",
+        "en": "Identifying the true decision-maker inside the client organization is the key to winning this contract.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "두 달 동안 발표만 세 번 했는데 알고 보니 거기 결정권자가 따로 있더라니까.",
+        "en": "I pitched three times over two months, only to find out the real decision-maker was someone else entirely.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-053",
+    "korean": "임원",
+    "pos": "Noun",
+    "english": "Executive, corporate officer (VP/MD/C-suite)",
+    "nuance": "Senior leadership above 부장 (general manager)—includes 상무, 전무, 부사장, and C-level officers in Korean corporate hierarchy",
+    "sentences": [
+      {
+        "ko": "다음 주 화요일에 전사 임원 워크숍이 있어서 하루 종일 자리 비울 예정이에요.",
+        "en": "There's a company-wide executive workshop next Tuesday, so I'll be out of the office all day.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "신규 사업 추진 여부는 금요일 정기 임원 회의에서 최종 논의될 예정입니다.",
+        "en": "Whether to proceed with the new business will be finalized at Friday's regular executive meeting.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "임원 달고 나니까 월급은 올랐는데 매년 연말마다 재계약 압박이 장난 아니야.",
+        "en": "Making executive bumped up my pay, sure, but the annual contract renewal pressure every year-end is no joke.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-054",
+    "korean": "대표",
+    "pos": "Noun",
+    "english": "CEO, managing director, head of a firm",
+    "nuance": "Everyday respectful title 대표님 used across Seoul for startup founders, agency heads, law/consulting firm partners, and SME CEOs—more modern than 사장님",
+    "sentences": [
+      {
+        "ko": "테헤란로에서 만난 스타트업 대표님이 생각보다 시장을 아주 날카롭게 보시더라고요.",
+        "en": "The startup CEO I met on Teheran-ro had a surprisingly sharp read on the market.",
+        "context": "Everyday / Polite (-네요)"
+      },
+      {
+        "ko": "양사 대표가 직접 참석한 가운데 전략적 업무협약 체결식을 진행했습니다.",
+        "en": "We held the strategic MOU signing ceremony with the CEOs of both companies attending in person.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "회사 차려서 대표 명함 파 보니까 직원일 땐 안 보이던 걱정거리가 백 가지는 넘더라.",
+        "en": "Once I started my own firm and printed CEO on my card, a hundred worries I never saw as an employee showed up.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-055",
+    "korean": "인수인계",
+    "pos": "Noun",
+    "english": "Handover, transition of duties",
+    "nuance": "Transferring responsibilities, files, and client relationships when someone changes roles or leaves; leaving cleanly (깔끔한 인수인계) defines one's reputation",
+    "sentences": [
+      {
+        "ko": "후임자가 자리 잡을 수 있도록 최소 2주 동안은 꼼꼼하게 인수인계를 해 주세요.",
+        "en": "Please do a thorough handover for at least two weeks so your successor can get firmly established.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "업무 공백이 발생하지 않도록 주요 거래처 이력을 포함한 인수인계서를 작성했습니다.",
+        "en": "I compiled a handover document including key client histories so there is no gap in operations.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "전임자가 인수인계도 제대로 안 해 놓고 나가서 한 달 내내 야근했어.",
+        "en": "My predecessor left without a proper handover, so I ended up working late every night for a whole month.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-056",
+    "korean": "협업",
+    "pos": "Noun",
+    "english": "Collaboration, cross-functional teamwork",
+    "nuance": "Working jointly across departments or companies toward a shared output; very common in tech, consulting, and brand partnerships (협업 프로젝트)",
+    "sentences": [
+      {
+        "ko": "개발팀과 영업팀의 협업이 원활해야 고객 요구사항을 제때 반영할 수 있어요.",
+        "en": "Collaboration between engineering and sales has to run smoothly for us to reflect client requirements on time.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "국내 유명 디자인 스튜디오와의 협업을 통해 한정판 패키지를 선보입니다.",
+        "en": "We are unveiling a limited-edition package in collaboration with a renowned Korean design studio.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "부서 이기주의가 심한 곳에서는 말로만 협업이지 실제로는 각자도생이야.",
+        "en": "In places with heavy departmental silos, collaboration is just lip service—everyone is really fending for themselves.",
+        "context": "Social / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-057",
+    "korean": "조력",
+    "pos": "Noun",
+    "english": "Support, backing, behind-the-scenes assistance",
+    "nuance": "Refined Sino-Korean noun for substantive help or counsel provided by an advisor, mentor, or key ally (든든한 조력자 a dependable ally)",
+    "sentences": [
+      {
+        "ko": "광화문 시절부터 인연을 맺은 선배님의 조력 덕분에 이번 건을 무사히 넘겼어요.",
+        "en": "Thanks to the backing of a senior mentor I've known since my Gwanghwamun days, we got through this deal safely.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "성공적인 프로젝트 완수를 위해 아낌없는 조력을 보내 주신 자문위원님께 감사드립니다.",
+        "en": "We thank our advisory board members for their unstinting support in seeing this project through to success.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "경영이라는 게 혼자 잘해서 되는 게 아니라 옆에서 균형 잡아 주는 조력자가 꼭 필요해.",
+        "en": "Management isn't something you pull off alone—you really need trusted allies beside you to keep your balance.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-058",
+    "korean": "위임하다",
+    "pos": "Verb",
+    "english": "To delegate (authority, decision rights, tasks)",
+    "nuance": "Formally entrusting authority or operational ownership to a subordinate or proxy (권한을 위임하다 / 위임장 power of attorney)",
+    "sentences": [
+      {
+        "ko": "일상적인 운영 판단은 팀장들에게 과감히 위임하고 저는 신규 제휴에 집중하려 해요.",
+        "en": "I'm planning to boldly delegate day-to-day operational calls to the team leads so I can focus on new partnerships.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "해외 출장 기간 중 결제 및 계약 관련 권한을 부사장님께 일시 위임하겠습니다.",
+        "en": "During my overseas business trip, I will temporarily delegate payment and contract authority to the vice president.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "믿고 위임할 줄 알아야 조직이 크지, 사장이 다 쥐고 있으면 금방 한계가 와.",
+        "en": "An organization only grows when you know how to trust and delegate—if the boss grips everything, you hit a ceiling fast.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-059",
+    "korean": "책임지다",
+    "pos": "Verb",
+    "english": "To take responsibility for, own, be accountable",
+    "nuance": "Carries strong moral and executive weight in Korea—owning outcomes (결과를 책임지다) rather than deflecting blame onto juniors",
+    "sentences": [
+      {
+        "ko": "소신껏 밀고 나가세요, 혹시 결과가 안 좋더라도 최종 판단은 제가 책임질게요.",
+        "en": "Push ahead with conviction—even if the outcome falls short, I'll take responsibility for the final call.",
+        "context": "Mentoring / Polite (-해요)"
+      },
+      {
+        "ko": "당사 과실로 인해 발생한 손실에 대해서는 전적으로 책임지고 보상하겠습니다.",
+        "en": "We will take full responsibility and compensate for any losses caused by our company's negligence.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "잘되면 자기 공이고 안 되면 팀 탓하는 상사 밑에선 아무도 오래 못 버텨, 책임질 줄 알아야지.",
+        "en": "Nobody lasts long under a boss who takes credit for wins and blames the team for losses—you have to own the outcome.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-060",
+    "korean": "성과",
+    "pos": "Noun",
+    "english": "Performance, tangible results, achievement",
+    "nuance": "Broader than raw sales numbers—captures qualitative and quantitative impact (성과급 performance bonus, 성과 관리 performance management)",
+    "sentences": [
+      {
+        "ko": "단기 성과에만 매달리다 보면 장기적으로 브랜드 가치가 훼손될 수 있어요.",
+        "en": "If we fixate only on short-term results, we risk eroding our brand value over the long run.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "팀원들의 헌신적인 노력 덕분에 예상을 뛰어넘는 의미 있는 성과를 거두었습니다.",
+        "en": "Thanks to the team's dedicated efforts, we achieved meaningful results beyond expectations.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "열심히 하는 것도 좋지만 결국 프로 세계에서는 눈에 보이는 성과로 증명해야 해.",
+        "en": "Working hard is great, but at the end of the day in the professional world, you have to prove it with visible results.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-061",
+    "korean": "실적",
+    "pos": "Noun",
+    "english": "Actual results, track record, earnings figures",
+    "nuance": "Hard, measurable numbers—quarterly revenue/profit (분기 실적), sales track record (영업 실적), or past credentials (수행 실적)",
+    "sentences": [
+      {
+        "ko": "올해 3분기 실적이 작년보다 꽤 좋아져서 다음 주 실적 발표 분위기가 밝아요.",
+        "en": "Our Q3 numbers are noticeably stronger than last year, so the mood heading into next week's earnings release is upbeat.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "최근 3년간 유사 프로젝트 수행 실적을 입찰 서류에 빠짐없이 기재했습니다.",
+        "en": "We listed our entire track record of comparable projects over the past three years in the bid package.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "연말만 다가오면 영업 실적 압박 때문에 주말에도 마음이 편치가 않아.",
+        "en": "Whenever year-end approaches, the pressure over sales numbers makes it hard to relax even on weekends.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-062",
+    "korean": "평가",
+    "pos": "Noun",
+    "english": "Evaluation, appraisal, assessment",
+    "nuance": "Covers HR reviews (인사 평가), market/analyst ratings (시장 평가), and corporate valuations (기업 가치 평가)",
+    "sentences": [
+      {
+        "ko": "연말 인사 평가 시즌이라 팀원들 면담 일정을 이번 주 내내 잡아 뒀어요.",
+        "en": "It's year-end performance review season, so I've booked one-on-one meetings with the team all week.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "외부 신용 평가 기관으로부터 전년 대비 한 단계 상향된 등급을 받았습니다.",
+        "en": "We received a rating one notch higher than last year from the external credit rating agency.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "사람을 평가하는 자리에 앉아 보니 공정하게 기준 세우는 게 제일 어렵더라.",
+        "en": "Sitting on the side that evaluates people, I realized setting fair standards is the hardest part of all.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-063",
+    "korean": "지표",
+    "pos": "Noun",
+    "english": "Metric, KPI, indicator",
+    "nuance": "Objective benchmark tracking health or performance (핵심 성과 지표 KPI, 선행 지표 leading indicator, 경기 지표 economic indicators)",
+    "sentences": [
+      {
+        "ko": "신규 가입자 수보다 재구매율과 유지율을 핵심 지표로 삼는 게 맞아요.",
+        "en": "It makes more sense to use repeat purchase rate and retention as our core metrics rather than raw sign-ups.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "주요 재무 지표가 안정권에 진입함에 따라 배당 확대를 검토하고 있습니다.",
+        "en": "As key financial indicators have entered a stable range, we are considering expanding dividends.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "요즘 거시 경제 지표가 워낙 들쭉날쭉해서 내년 사업 계획 잡기가 쉽지 않네.",
+        "en": "Macroeconomic indicators have been so choppy lately that setting next year's business plan isn't easy.",
+        "context": "Social / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-064",
+    "korean": "목표치",
+    "pos": "Noun",
+    "english": "Target figure, numerical goal",
+    "nuance": "Quantified target number rather than a vague aspiration (목표치에 도달하다 reach the target figure, 목표치를 상향 조정하다 raise the target)",
+    "sentences": [
+      {
+        "ko": "상반기 추세를 보니 연간 매출 목표치를 조금 상향 조정해도 무리가 없겠어요.",
+        "en": "Looking at first-half momentum, we can safely revise our annual revenue target upward a bit.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "부서별 목표치는 시장 규모와 인력 구성을 종합적으로 고려하여 배정했습니다.",
+        "en": "Departmental targets were assigned taking both market size and staffing into comprehensive account.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "본사에서 내려온 목표치가 너무 비현실적이라 다들 시작 전부터 김이 빠졌어.",
+        "en": "The target figure handed down from headquarters is so unrealistic that everyone lost steam before even starting.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-065",
+    "korean": "달성하다",
+    "pos": "Verb",
+    "english": "To achieve, hit, accomplish (a goal/target)",
+    "nuance": "Standard corporate verb for hitting quotas, milestones, or strategic goals (목표를 달성하다, 손익분기점을 달성하다 reach breakeven)",
+    "sentences": [
+      {
+        "ko": "4분기에 대형 계약을 두 건 수주하면서 올해 영업 목표를 조기에 달성했어요.",
+        "en": "By landing two major contracts in Q4, we hit this year's sales target ahead of schedule.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "신규 사업 부문이 출범 2년 만에 손익분기점을 달성하는 쾌거를 이루었습니다.",
+        "en": "Our new business division achieved the milestone of breaking even just two years after launch.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "이번 분기 목표 달성하면 팀원들 데리고 한남동에서 제대로 회식 한번 쏘려 해.",
+        "en": "If we hit this quarter's target, I'm planning to treat the whole team to a proper dinner in Hannam-dong.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-066",
+    "korean": "상회하다",
+    "pos": "Verb",
+    "english": "To exceed, surpass, beat (estimates/targets)",
+    "nuance": "Formal financial and executive verb used in earnings reports and briefings—exact counterpart to 하회하다 / 미달하다 (예상치를 상회하다 beat consensus)",
+    "sentences": [
+      {
+        "ko": "해외 수출 물량이 늘면서 이번 분기 영업이익이 당초 전망치를 크게 상회했어요.",
+        "en": "With overseas export volumes rising, this quarter's operating profit significantly exceeded initial forecasts.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "신규 펀드 모집 금액이 목표 한도를 20퍼센트 이상 상회하여 조기 마감되었습니다.",
+        "en": "The new fund closed early after capital commitments surpassed the target cap by more than twenty percent.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "시장 기대치를 상회하는 실적이 나왔는데도 주가는 잠잠하네.",
+        "en": "Even though earnings beat market expectations, the stock price barely budged.",
+        "context": "Social / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-067",
+    "korean": "미달하다",
+    "pos": "Verb",
+    "english": "To fall short of, fail to meet (a threshold/target)",
+    "nuance": "Formal verb indicating a shortfall against a quota, standard, or qualification benchmark (기준에 미달하다 / 목표치에 미달하다)",
+    "sentences": [
+      {
+        "ko": "안전 기준에 미달하는 자재는 단가가 아무리 싸도 절대 채택할 수 없어요.",
+        "en": "We can never adopt materials that fall short of safety standards, no matter how cheap the unit price is.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "상반기 실적이 목표치에 다소 미달하였으나 하반기 수주 잔고로 충분히 만회 가능합니다.",
+        "en": "First-half results fell slightly short of target, but our second-half order backlog can fully make up the gap.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "이번 입찰은 참여 업체 수가 정족수에 미달해서 유찰됐다고 하더라.",
+        "en": "I heard this bid fell through because the number of participating vendors fell short of the required quorum.",
+        "context": "Social / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-068",
+    "korean": "출장",
+    "pos": "Noun",
+    "english": "Business trip",
+    "nuance": "Covers both domestic trips (지방 출장, e.g., Busan/Daejeon) and international travel (해외 출장); pairs with 가다, 다녀오다, 잡히다",
+    "sentences": [
+      {
+        "ko": "다음 주 수요일부터 금요일까지 도쿄 출장이 잡혀 있어서 월요일에 미리 뵐게요.",
+        "en": "I have a Tokyo business trip scheduled from next Wednesday through Friday, so let's meet in advance on Monday.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "유럽 출장에서 귀국하는 대로 현지 법인 점검 결과를 보고드리겠습니다.",
+        "en": "As soon as I return from the Europe business trip, I will report the inspection findings from our local subsidiary.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "예전엔 해외 출장 가면 설레기라도 했는데 오십 넘으니 시차 적응이 제일 힘들어.",
+        "en": "Overseas business trips used to feel exciting, but past fifty, jet lag is the toughest part.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-069",
+    "korean": "화상 회의",
+    "pos": "Noun",
+    "english": "Video conference, virtual meeting",
+    "nuance": "Standard Korean term for Zoom/Teams/Webex calls—widely used alongside 콜 or 온라인 미팅 in cross-border Seoul offices",
+    "sentences": [
+      {
+        "ko": "싱가포르 지사와의 화상 회의는 시차를 고려해서 오전 10시로 맞췄어요.",
+        "en": "Taking the time difference into account, we set the video conference with the Singapore branch for 10 a.m.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "지방 이동 시간을 절약하기 위해 1차 실무 협의는 화상 회의로 진행하겠습니다.",
+        "en": "To save travel time to the provinces, we will conduct the initial working-level consultation via video conference.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "밤 10시에 미국 본사랑 화상 회의하고 나면 잠이 확 달아나 버려.",
+        "en": "After a 10 p.m. video call with U.S. headquarters, any chance of falling asleep goes right out the window.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-070",
+    "korean": "명함",
+    "pos": "Noun",
+    "english": "Business card",
+    "nuance": "Exchanging cards (명함을 교환하다) with both hands while reading the other person's title attentively remains essential business etiquette in Seoul",
+    "sentences": [
+      {
+        "ko": "처음 뵙겠습니다, 제 명함 먼저 드리겠습니다.",
+        "en": "Pleased to meet you—let me offer you my business card first.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "코엑스 포럼에서 받은 명함이 스무 장이 넘는데 오늘 중으로 팔로업 메일을 보내야겠어요.",
+        "en": "I collected over twenty business cards at the COEX forum—I should send follow-up emails today.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "명함 지갑에 새 직함 찍힌 카드 넣으니까 기분이 묘하게 새롭더라.",
+        "en": "Putting cards with my new title into my cardholder felt oddly refreshing.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-071",
+    "korean": "접대",
+    "pos": "Noun",
+    "english": "Client entertainment, corporate hospitality",
+    "nuance": "Hosting clients over fine dining, drinks, or golf (접대비 entertainment expenses, 접대 골프); increasingly regulated under Korea's anti-graft law (김영란법)",
+    "sentences": [
+      {
+        "ko": "해외 바이어 접대 자리라 조용한 룸이 있는 청담동 일식당으로 예약해 뒀어요.",
+        "en": "Since we're hosting overseas buyers, I reserved a quiet private room at a Japanese restaurant in Cheongdam-dong.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "거래처 접대 비용은 사내 컴플라이언스 규정에 맞춰 투명하게 집행하고 있습니다.",
+        "en": "Client hospitality expenses are executed transparently in line with internal compliance guidelines.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "요즘은 예전처럼 술 마시는 접대보다 깔끔하게 점심 한 끼 하는 걸 다들 선호해.",
+        "en": "These days everyone prefers a clean business lunch over the heavy drinking hospitality of the past.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-072",
+    "korean": "네트워킹",
+    "pos": "Noun",
+    "english": "Networking",
+    "nuance": "Building professional ties at industry forums, CEO summits, and alumni circles—lighter and more modern than traditional 인맥 쌓기",
+    "sentences": [
+      {
+        "ko": "발표 세션도 유익했지만 저녁 네트워킹 자리에서 좋은 투자사 파트너를 알게 됐어요.",
+        "en": "The presentations were insightful, too, but I met a great VC partner during the evening networking session.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "업계 리더 간 교류를 활성화하기 위해 분기별 네트워킹 만찬을 정례화했습니다.",
+        "en": "To foster exchange among industry leaders, we made our quarterly networking dinner a regular event.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "피곤해도 가끔 네트워킹 행사에 얼굴 비춰야 업계 돌아가는 소식을 놓치지 않아.",
+        "en": "Even when you're tired, showing your face at networking events now and then keeps you plugged into what's moving in the industry.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-073",
+    "korean": "제휴",
+    "pos": "Noun",
+    "english": "Strategic alliance, business tie-up, partnership",
+    "nuance": "Commercial collaboration linking two firms' products, channels, or perks (전략적 제휴 strategic alliance, 제휴 카드 co-branded card, 제휴를 맺다)",
+    "sentences": [
+      {
+        "ko": "카드사와 제휴를 맺고 나니까 프리미엄 고객 유입이 눈에 띄게 늘었어요.",
+        "en": "Once we partnered with the credit card company, our inflow of premium customers rose noticeably.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "상호 시너지를 극대화할 수 있는 분야를 중심으로 업무 제휴를 제안드립니다.",
+        "en": "We would like to propose a business tie-up centered on areas where we can maximize mutual synergy.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "제휴 제안을 받았는데 조건을 뜯어보니 우리한테 실익이 별로 없겠더라고.",
+        "en": "We got a partnership proposal, but once I picked apart the terms, there wasn't much real upside for us.",
+        "context": "Social / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-074",
+    "korean": "투자",
+    "pos": "Noun",
+    "english": "Investment",
+    "nuance": "Covers startup funding (시리즈 투자), capital expenditures (설비 투자), and personal asset allocation; pairs with 받다, 유치하다, 집행하다",
+    "sentences": [
+      {
+        "ko": "자동화 설비에 선제적으로 투자한 덕분에 인건비 상승 충격을 꽤 줄였어요.",
+        "en": "Thanks to investing proactively in automation equipment, we cushioned the blow of rising labor costs quite well.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "국내 대형 벤처캐피털로부터 50억 원 규모의 후속 투자를 성공적으로 완료했습니다.",
+        "en": "We successfully closed a 5 billion won follow-on investment from a major domestic venture capital firm.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "요즘 투자 심리가 얼어붙어서 웬만한 사업 모델로는 펀딩 받기가 만만치 않대.",
+        "en": "Investor sentiment is so frozen lately that unless your business model is airtight, raising funding isn't easy.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-075",
+    "korean": "유치하다",
+    "pos": "Verb",
+    "english": "To attract, bring in, secure (investment, clients, events)",
+    "nuance": "Active business development verb for winning over capital (투자 유치), marquee clients (고객 유치), or international conferences (행사 유치)",
+    "sentences": [
+      {
+        "ko": "올해 안에 해외 전략적 투자자를 유치하는 게 경영진의 가장 큰 과제예요.",
+        "en": "Bringing in an overseas strategic investor within the year is management's biggest task.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "차별화된 플랫폼 경쟁력을 바탕으로 주요 글로벌 브랜드를 다수 유치했습니다.",
+        "en": "Backed by our differentiated platform competitiveness, we attracted numerous major global brands.",
+        "context": "Business / Formal (-습니다)"
+      },
+      {
+        "ko": "신규 고객을 유치하는 데 드는 비용보다 기존 고객을 지키는 게 훨씬 남는 장사야.",
+        "en": "Retaining existing clients pays off far more than what it costs to acquire new ones.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-076",
+    "korean": "검토 결과",
+    "pos": "Noun Phrase",
+    "english": "Review findings, outcome of an assessment",
+    "nuance": "Polished corporate phrase used when delivering a verdict—whether greenlighting, requesting revisions, or politely declining a proposal",
+    "sentences": [
+      {
+        "ko": "법무팀 검토 결과가 나오는 대로 수정본을 공유해 드릴게요.",
+        "en": "As soon as the legal team's review findings come back, I'll share the revised version with you.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "제안해 주신 협업 건은 내부 검토 결과 현 시점에서는 진행이 어렵게 되었습니다.",
+        "en": "Following our internal review, we regret that we are unable to proceed with the proposed collaboration at this time.",
+        "context": "Email / Formal (-습니다)"
+      },
+      {
+        "ko": "일주일 넘게 기다렸는데 검토 결과가 긍정적으로 나와서 다행이야.",
+        "en": "I waited over a week, so it's a relief that the review came back positive.",
+        "context": "Social / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-077",
+    "korean": "양해",
+    "pos": "Noun",
+    "english": "Understanding, gracious forbearance",
+    "nuance": "Keystone of polite Korean business etiquette when apologizing for a change, delay, or limitation—almost always 양해를 구하다 (ask for understanding) or 양해 부탁드립니다",
+    "sentences": [
+      {
+        "ko": "일정이 급하게 변경되어 죄송하지만 너그러운 양해 부탁드려요.",
+        "en": "I apologize for the sudden schedule change and kindly ask for your understanding.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "부득이한 내부 사정으로 회신이 지연된 점 깊은 양해 부탁드립니다.",
+        "en": "We kindly ask for your deep understanding regarding the delayed response due to unavoidable internal circumstances.",
+        "context": "Email / Formal (-습니다)"
+      },
+      {
+        "ko": "미리 전화해서 정중하게 양해를 구했더니 다행히 대표님도 흔쾌히 이해해 주셨어.",
+        "en": "I called ahead and politely asked for his understanding, and thankfully the CEO took it graciously.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-078",
+    "korean": "협조",
+    "pos": "Noun",
+    "english": "Cooperation, assistance",
+    "nuance": "Formal request for active support from colleagues, departments, or external partners (적극적인 협조 active cooperation, 협조 요청 request for cooperation)",
+    "sentences": [
+      {
+        "ko": "감사 자료 취합이 금요일 마감이라 유관 부서 팀장님들의 빠른 협조가 필요해요.",
+        "en": "Audit data collection closes Friday, so we need quick cooperation from the relevant team leads.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "원활한 프로젝트 진행을 위해 바쁘시겠지만 적극적인 협조 부탁드립니다.",
+        "en": "Although we know you are busy, we kindly ask for your active cooperation to ensure the project runs smoothly.",
+        "context": "Email / Formal (-습니다)"
+      },
+      {
+        "ko": "평소에 다른 팀 일도 잘 도와놔야 급할 때 협조를 받을 수 있어.",
+        "en": "You have to help other teams out during normal times so you can count on their cooperation when things get urgent.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-079",
+    "korean": "회신하다",
+    "pos": "Verb",
+    "english": "To reply, send a formal response",
+    "nuance": "Standard written/email Korean for replying to a message, request, or inquiry—more formal and crisp than 답장하다 (회신 드리다 / 회신 부탁드립니다)",
+    "sentences": [
+      {
+        "ko": "내부 확인이 끝나는 대로 내일 오전 11시까지는 꼭 회신드릴게요.",
+        "en": "As soon as our internal check wraps up, I'll make sure to reply by 11 a.m. tomorrow.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "참석 가능 여부를 금주 목요일 오후 5시까지 메일로 회신해 주시기 바랍니다.",
+        "en": "Please reply by email regarding your availability to attend by 5 p.m. this Thursday.",
+        "context": "Email / Formal (-습니다)"
+      },
+      {
+        "ko": "메일 보낸 지 나흘이 지났는데 아직도 회신이 없어서 전화 한 통 해 봐야겠어.",
+        "en": "It's been four days since I emailed and still no reply, so I'd better give them a quick call.",
+        "context": "Social / Casual (-해)"
+      }
+    ]
+  },
+  {
+    "id": "business-080",
+    "korean": "첨부하다",
+    "pos": "Verb",
+    "english": "To attach (a file or document)",
+    "nuance": "Essential email verb in Korean offices (첨부 파일 attached file, 첨부해 드립니다 I have attached for you, 첨부 참조 see attachment)",
+    "sentences": [
+      {
+        "ko": "방금 통화에서 말씀드린 수정 견적서와 회사 소개서를 함께 첨부해 드려요.",
+        "en": "I'm attaching both the revised quote and our company profile that we just spoke about on the phone.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "다음 주 미팅에서 논의할 안건 자료를 첨부하오니 사전에 검토 부탁드립니다.",
+        "en": "Please find attached the agenda materials for next week's meeting for your advance review.",
+        "context": "Email / Formal (-습니다)"
+      },
+      {
+        "ko": "정성껏 메일 다 써서 보냈는데 정작 제일 중요한 제안서 파일을 깜빡하고 첨부 안 했어.",
+        "en": "I wrote out a super careful email and hit send—then realized I completely forgot to attach the actual proposal file.",
+        "context": "Friends / Casual (-해)"
+      }
+    ]
+  }
+]

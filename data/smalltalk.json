@@ -1,0 +1,1922 @@
+[
+  {
+    "id": "smalltalk-001",
+    "korean": "일교차",
+    "pos": "Noun",
+    "english": "daily temperature range, day-to-night temperature swing",
+    "nuance": "The ultimate Korean seasonal small-talk staple in spring and autumn, often paired with a warm reminder to dress in layers or watch out for colds.",
+    "sentences": [
+      {
+        "ko": "요즘 일교차가 꽤 커서 아침저녁으로 얇은 재킷 하나는 꼭 챙겨야겠어요.",
+        "en": "The daily temperature swing is quite big lately, so I definitely need to bring a light jacket for the mornings and evenings.",
+        "context": "Small Talk / Polite (-해요)"
+      },
+      {
+        "ko": "낮엔 반팔 입어도 될 정도인데 밤엔 춥네, 진짜 일교차가 심하다.",
+        "en": "During the day it's warm enough for short sleeves, then it's cold at night—the temperature swing is really drastic.",
+        "context": "Friends / Casual (-네)"
+      },
+      {
+        "ko": "환절기라 일교차가 매우 큽니다. 바쁘시겠지만 건강 관리에 각별히 유의하시기 바랍니다.",
+        "en": "The daily temperature range is very wide during this seasonal transition. I know you're busy, but please take extra care of your health.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-002",
+    "korean": "미세먼지",
+    "pos": "Noun",
+    "english": "fine dust, particulate air pollution",
+    "nuance": "A daily check-in topic in Seoul—people check the fine dust forecast before deciding whether to run along the Han River, sit on a terrace, or drive out of the city.",
+    "sentences": [
+      {
+        "ko": "오늘 미세먼지 수치가 '좋음'이라서 점심 먹고 청계천 좀 걸으려고요.",
+        "en": "The fine dust level is 'good' today, so I'm thinking of walking along Cheonggyecheon after lunch.",
+        "context": "Small Talk / Polite (-해요)"
+      },
+      {
+        "ko": "주말에 한강 가려 했는데 미세먼지가 너무 심해서 그냥 실내 전시로 바꿨어.",
+        "en": "I was planning to go to the Han River this weekend, but the fine dust was too bad, so I switched to an indoor exhibition.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "최근 미세먼지가 잦아지면서 야외 행사보다는 실내 라운지 미팅을 선호하는 추세입니다.",
+        "en": "With fine dust becoming frequent lately, the trend is toward indoor lounge meetings rather than outdoor events.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-003",
+    "korean": "장마",
+    "pos": "Noun",
+    "english": "summer monsoon, rainy season",
+    "nuance": "Refers to Korea's humid late-June to July rainy spell; frequently comes up when talking about humidity, golf cancellations, or craving warm soup and makgeolli.",
+    "sentences": [
+      {
+        "ko": "장마가 시작되니까 습도가 확 올라가서 실내에서도 제습기를 계속 틀어놔요.",
+        "en": "Once the rainy season starts, the humidity spikes so much that I keep the dehumidifier running indoors.",
+        "context": "Small Talk / Polite (-해요)"
+      },
+      {
+        "ko": "장마 끝나고 하늘 맑아지면 바로 양평 쪽으로 드라이브나 가자.",
+        "en": "Once the monsoon ends and the skies clear up, let's head straight out to Yangpyeong for a drive.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "장마 기간에는 도로 정체가 심하니 외근 일정을 조금 여유 있게 잡으시는 편이 좋습니다.",
+        "en": "Traffic congestion gets heavy during the rainy season, so it's best to leave a bit of extra buffer for outside meetings.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-004",
+    "korean": "무더위",
+    "pos": "Noun",
+    "english": "sweltering heat, muggy summer heat",
+    "nuance": "Describes oppressive, humid Korean midsummer heat (July–August), stronger and more vivid than just 더위.",
+    "sentences": [
+      {
+        "ko": "이런 무더위에는 시원한 미술관에 들어가서 조용히 작품 보는 게 최고예요.",
+        "en": "In this kind of sweltering heat, slipping into a cool art museum and quietly viewing the works is the best.",
+        "context": "Culture / Polite (-해요)"
+      },
+      {
+        "ko": "올여름 무더위가 장난 아니네, 저녁에 시원한 생맥주 한잔할까?",
+        "en": "This summer's sweltering heat is no joke—want to grab a cold draft beer tonight?",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "연일 이어지는 무더위 속에서도 먼 길 찾아와 주셔서 진심으로 감사드립니다.",
+        "en": "Thank you sincerely for making the trip here despite the relentless sweltering heat.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-005",
+    "korean": "선선하다",
+    "pos": "Adjective",
+    "english": "pleasantly cool, crisp and breezy",
+    "nuance": "Carries a distinctly positive, refreshing feeling—the ideal early-autumn or late-spring breeze that makes Seoul evenings feel effortless.",
+    "sentences": [
+      {
+        "ko": "해 지고 나니 바람이 꽤 선선해서 테라스 자리에 앉기 딱 좋네요.",
+        "en": "Now that the sun has set, the breeze is pleasantly cool—perfect for sitting out on the terrace.",
+        "context": "Small Talk / Polite (-네요)"
+      },
+      {
+        "ko": "날씨도 선선한데 차 두고 남산 둘레길 천천히 걸어볼래?",
+        "en": "Since the weather is so pleasantly cool, want to leave the car and take a slow walk along the Namsan trail?",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "어느덧 아침 공기가 한결 선선해졌습니다. 다가오는 가을 일정도 잘 준비하겠습니다.",
+        "en": "Before we knew it, the morning air has turned noticeably cooler. We will also prepare well for the upcoming autumn schedule.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-006",
+    "korean": "쌀쌀하다",
+    "pos": "Adjective",
+    "english": "chilly, nippy, brisk",
+    "nuance": "Cooler than 선선하다 and milder than 춥다; describes that sharp late-autumn or early-spring chill that makes you button up your coat and crave warm tea.",
+    "sentences": [
+      {
+        "ko": "비가 그치고 나니까 공기가 부쩍 쌀쌀해졌어요, 따뜻한 차 한잔 드시겠어요?",
+        "en": "After the rain stopped, the air turned noticeably chilly—would you like a cup of warm tea?",
+        "context": "Small Talk / Polite (-해요)"
+      },
+      {
+        "ko": "저녁엔 제법 쌀쌀할 테니까 머플러 하나 챙겨 나와.",
+        "en": "It's going to be fairly chilly this evening, so bring a scarf with you.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "날씨가 갑자기 쌀쌀해졌습니다. 내일 아침 출장길에는 따뜻한 외투를 준비하시는 게 좋겠습니다.",
+        "en": "The weather has suddenly turned chilly. You may want to pack a warm coat for tomorrow morning's business trip.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-007",
+    "korean": "쾌청하다",
+    "pos": "Adjective",
+    "english": "clear, bright, and crisp (sky/weather)",
+    "nuance": "An elevated, refined word for bright blue skies with low humidity and clean air—very common in polished adult conversation and autumn small talk.",
+    "sentences": [
+      {
+        "ko": "오랜만에 하늘이 이렇게 쾌청하니까 사무실에만 있기 아깝네요.",
+        "en": "With the sky this clear and crisp for the first time in a while, it feels like a waste to stay inside the office.",
+        "context": "Small Talk / Polite (-네요)"
+      },
+      {
+        "ko": "오늘처럼 쾌청한 날엔 북한산 능선까지 아주 선명하게 보여.",
+        "en": "On a crystal-clear day like today, you can see all the way to the Bukhansan ridge super clearly.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "쾌청한 가을 날씨 덕분에 주말 야외 워크숍이 매우 순조롭게 진행되었습니다.",
+        "en": "Thanks to the crisp, clear autumn weather, the weekend outdoor workshop went very smoothly.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-008",
+    "korean": "단풍",
+    "pos": "Noun",
+    "english": "autumn foliage, fall leaves",
+    "nuance": "A beloved seasonal benchmark in Korea; people track when foliage peaks (절정) at places like Seoraksan, Naejangsan, or right in Seoul's palaces and Namsan.",
+    "sentences": [
+      {
+        "ko": "이번 주가 덕수궁 돌담길 단풍 절정이라던데 잠깐이라도 다녀오려고요.",
+        "en": "I heard this week is peak foliage along Deoksugung Stone Wall Road, so I'm planning to drop by even briefly.",
+        "context": "Culture / Polite (-해요)"
+      },
+      {
+        "ko": "단풍 지기 전에 다음 주말에 강원도 쪽으로 바람 쐬러 갈래?",
+        "en": "Before the autumn leaves fall, want to head out to Gangwon-do next weekend for some fresh air?",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "단풍 시즌이라 주말 고속도로 정체가 예상되오니 오전 일찍 출발하시기 바랍니다.",
+        "en": "Heavy weekend highway traffic is expected for foliage season, so please depart early in the morning.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-009",
+    "korean": "벚꽃",
+    "pos": "Noun",
+    "english": "cherry blossoms",
+    "nuance": "Fleeting spring blooms (usually lasting only a week or two in early April) that dominate Seoul small talk around Yeouido, Seokchon Lake, and Namsan.",
+    "sentences": [
+      {
+        "ko": "이번 주말에 비 온다던데 그전에 여의도 벚꽃 구경이라도 해야겠어요.",
+        "en": "They say it's going to rain this weekend, so I should at least catch the cherry blossoms in Yeouido before then.",
+        "context": "Small Talk / Polite (-해요)"
+      },
+      {
+        "ko": "석촌호수는 사람 너무 많으니까 우리 집 근처 한적한 벚꽃길 걸을까?",
+        "en": "Seokchon Lake will be way too crowded—want to walk the quiet cherry-blossom lane near my place instead?",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "창밖으로 벚꽃이 만개한 걸 보니 이제 정말 봄이 온 것 같습니다.",
+        "en": "Seeing the cherry blossoms in full bloom outside the window, it really feels like spring has arrived.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-010",
+    "korean": "전시회",
+    "pos": "Noun",
+    "english": "exhibition, art show",
+    "nuance": "Used for art, photography, architecture, and design exhibitions (also shortened to 전시 in casual speech); a staple weekend cultural plan in Seoul.",
+    "sentences": [
+      {
+        "ko": "이번에 리움에서 새로 시작한 전시회 다녀오셨어요? 평이 아주 좋더라고요.",
+        "en": "Have you been to the new exhibition that just opened at Leeum? The reviews have been great.",
+        "context": "Culture / Polite (-해요)"
+      },
+      {
+        "ko": "토요일 오전에 서촌에서 사진 전시회 보고 근처에서 점심 먹자.",
+        "en": "Let's check out the photography exhibition in Seochon on Saturday morning and grab lunch nearby.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "다음 달 예술의전당에서 열리는 회고전 전시회 초대권을 몇 장 확보했습니다.",
+        "en": "We have secured several invitation passes to the retrospective exhibition opening next month at the Seoul Arts Center.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-011",
+    "korean": "미술관",
+    "pos": "Noun",
+    "english": "art museum",
+    "nuance": "Refers to major public or private art museums (e.g., 국립현대미술관 MMCA, 서울시립미술관, 리움미술관), distinct from smaller commercial galleries (갤러리).",
+    "sentences": [
+      {
+        "ko": "주말에는 너무 붐벼서 평일 오후에 연차 내고 국립현대미술관에 가곤 해요.",
+        "en": "It gets too crowded on weekends, so I sometimes take a weekday afternoon off to visit the MMCA.",
+        "context": "Culture / Polite (-해요)"
+      },
+      {
+        "ko": "한남동 미술관 구경하고 이태원 쪽으로 내려와서 와인 한잔할까?",
+        "en": "Want to browse the museum in Hannam-dong and then head down toward Itaewon for a glass of wine?",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "해외 파트너분께서 현대미술에 관심이 많으셔서 삼청동 미술관 투어를 일정에 넣었습니다.",
+        "en": "Since our overseas partner is very interested in contemporary art, we included a Samcheong-dong museum tour in the itinerary.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-012",
+    "korean": "공연",
+    "pos": "Noun",
+    "english": "performance, live show, concert",
+    "nuance": "Broad term covering classical concerts, plays, recitals, jazz sets, and musicals; paired naturally with 보다 (to watch) or 관람하다 (to attend, formal).",
+    "sentences": [
+      {
+        "ko": "오랜만에 라이브 공연을 보니까 확실히 에너지가 다르게 느껴지네요.",
+        "en": "Seeing a live performance after a long time, the energy definitely feels completely different.",
+        "context": "Culture / Polite (-네요)"
+      },
+      {
+        "ko": "금요일 저녁에 한남동 클럽에서 재즈 공연 있는데 같이 갈래?",
+        "en": "There's a live jazz show at a club in Hannam-dong on Friday evening—want to go together?",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "연말 고객 초청 행사는 예술의전당 클래식 공연 관람으로 준비하고 있습니다.",
+        "en": "We are organizing our year-end client appreciation event around attending a classical performance at the Seoul Arts Center.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-013",
+    "korean": "뮤지컬",
+    "pos": "Noun",
+    "english": "musical theater",
+    "nuance": "Korea has one of the world's most vibrant musical theater scenes (Blue Square, Charlotte Theater, LG Arts Center), making musicals a frequent topic of adult conversation.",
+    "sentences": [
+      {
+        "ko": "블루스퀘어에서 하는 뮤지컬 보고 왔는데 무대 연출이 정말 압도적이었어요.",
+        "en": "I went to see the musical at Blue Square, and the stage production was truly breathtaking.",
+        "context": "Culture / Polite (-해요)"
+      },
+      {
+        "ko": "이번 캐스팅 워낙 탄탄해서 그 뮤지컬은 꼭 한번 보고 싶어.",
+        "en": "This cast is so strong that I definitely want to see that musical at least once.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "최근에는 중장년층 관객들도 뮤지컬을 즐겨 찾는 문화가 자리 잡았습니다.",
+        "en": "Recently, a culture of middle-aged and older audiences regularly attending musicals has firmly taken root.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-014",
+    "korean": "클래식",
+    "pos": "Noun",
+    "english": "classical music",
+    "nuance": "Used both for the musical genre and for timeless style; in cultural small talk, almost always refers to orchestral concerts, chamber music, or piano recitals.",
+    "sentences": [
+      {
+        "ko": "운전할 때 클래식 라디오 채널을 틀어놓으면 마음이 한결 차분해져요.",
+        "en": "When I put on a classical radio station while driving, my mind feels much calmer.",
+        "context": "Culture / Polite (-해요)"
+      },
+      {
+        "ko": "롯데콘서트홀 음향이 좋아서 클래식 연주 들으러 가기 괜찮더라.",
+        "en": "The acoustics at Lotte Concert Hall are great, so it's a solid venue for listening to classical concerts.",
+        "context": "Friends / Casual (-더라)"
+      },
+      {
+        "ko": "다음 주에 해외 유명 지휘자가 내한해 클래식 협연을 선보일 예정입니다.",
+        "en": "Next week, a renowned international conductor is visiting Korea to present a classical concerto performance.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-015",
+    "korean": "재즈",
+    "pos": "Noun",
+    "english": "jazz",
+    "nuance": "Evokes relaxed sophistication in Seoul—intimate live jazz bars in Itaewon, Hannam-dong, or Cheongdam, or slow Sunday morning playlists with drip coffee.",
+    "sentences": [
+      {
+        "ko": "이태원에 라이브 재즈 들으면서 위스키 한잔하기 좋은 바를 알게 됐어요.",
+        "en": "I discovered a great bar in Itaewon where you can have a glass of whisky while listening to live jazz.",
+        "context": "Culture / Polite (-해요)"
+      },
+      {
+        "ko": "비 오는 날엔 역시 조용한 카페에서 재즈 틀어놓고 책 읽는 게 최고지.",
+        "en": "On a rainy day, nothing beats reading a book in a quiet cafe with jazz playing.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "만찬 분위기를 부드럽게 만들기 위해 소규모 재즈 트리오를 섭외했습니다.",
+        "en": "To create a warm, relaxed atmosphere for the dinner, we booked a small jazz trio.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-016",
+    "korean": "예매하다",
+    "pos": "Verb",
+    "english": "to book / reserve tickets in advance",
+    "nuance": "Specifically used for reserving tickets (concerts, exhibitions, trains, flights, films)—distinct from 예약하다, which is used for restaurants, hotels, or appointments.",
+    "sentences": [
+      {
+        "ko": "인기 많은 전시라 미리 온라인으로 예매하지 않으면 입장하기 어렵대요.",
+        "en": "It's such a popular exhibition that they say it's hard to get in unless you book tickets online in advance.",
+        "context": "Culture / Polite (-해요)"
+      },
+      {
+        "ko": "강릉 가는 KTX 표 벌써 예매했어? 주말엔 금방 빠져.",
+        "en": "Did you book your KTX tickets to Gangneung yet? They sell out fast on weekends.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "요청하신 다음 달 피아노 리사이틀 티켓은 VIP 구역으로 예매해 두었습니다.",
+        "en": "I have reserved tickets in the VIP section for next month's piano recital as you requested.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-017",
+    "korean": "매진",
+    "pos": "Noun",
+    "english": "sold out, sellout",
+    "nuance": "Used for tickets, limited-run exhibitions, or popular wine tastings; 전석 매진 means 'completely sold out (every seat)'.",
+    "sentences": [
+      {
+        "ko": "티켓 오픈하자마자 들어갔는데도 5분 만에 전석 매진이더라고요.",
+        "en": "I logged in the second tickets opened, and every seat was sold out within five minutes.",
+        "context": "Culture / Polite (-해요)"
+      },
+      {
+        "ko": "그 공연 벌써 매진이라니까 취소표 나오는지 틈틈이 확인해 봐.",
+        "en": "That show is already sold out, so keep an eye out occasionally for any canceled tickets.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "이번 초청 강연은 예상보다 관심이 뜨거워 접수 이틀 만에 매진되었습니다.",
+        "en": "Interest in this guest lecture was higher than expected, and it sold out within two days of registration opening.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-018",
+    "korean": "좌석",
+    "pos": "Noun",
+    "english": "seat, seating",
+    "nuance": "More refined and specific than 자리; commonly used for concert halls, theaters, flights, and KTX trains.",
+    "sentences": [
+      {
+        "ko": "무대 전체가 한눈에 들어오는 2층 중앙 좌석이 의외로 보기가 편해요.",
+        "en": "The center seats on the second tier, where you can take in the whole stage at once, are surprisingly comfortable to watch from.",
+        "context": "Culture / Polite (-해요)"
+      },
+      {
+        "ko": "음향은 1층 가운데 좌석이 제일 좋대, 거기로 알아보자.",
+        "en": "They say the acoustics are best in the center seats on the first floor—let's look for those.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "귀빈 여러분을 위해 앞쪽 중앙 구역에 별도 좌석을 마련해 두었습니다.",
+        "en": "We have arranged dedicated seating in the front center section for our honored guests.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-019",
+    "korean": "앙코르",
+    "pos": "Noun",
+    "english": "encore",
+    "nuance": "Used both for live concert curtain-call performances and for encore runs of hit exhibitions or lectures.",
+    "sentences": [
+      {
+        "ko": "박수가 워낙 오래 이어져서 연주자가 앙코르를 세 곡이나 들려줬어요.",
+        "en": "The applause went on for so long that the soloist played three encores.",
+        "context": "Culture / Polite (-해요)"
+      },
+      {
+        "ko": "본 공연도 좋았는데 마지막 앙코르 무대가 진짜 압권이었어.",
+        "en": "The main set was great too, but the final encore was honestly the highlight.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "지난 전시가 큰 호응을 얻어 다음 달 앙코르 전시를 진행하게 되었습니다.",
+        "en": "Thanks to the enthusiastic response to the previous exhibition, we will be holding an encore run next month.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-020",
+    "korean": "여운",
+    "pos": "Noun",
+    "english": "lingering resonance, lasting impression, afterglow",
+    "nuance": "A poetic yet everyday Korean word for the deep emotional echo left behind by a film, novel, concert, or great wine (여운이 남다 / 여운이 길다).",
+    "sentences": [
+      {
+        "ko": "엔딩 크레딧이 다 올라갈 때까지 못 일어날 만큼 여운이 깊게 남더라고요.",
+        "en": "It left such a deep, lingering impression that I couldn't get up until the end credits finished rolling.",
+        "context": "Culture / Polite (-해요)"
+      },
+      {
+        "ko": "어제 본 영화 여운이 아직도 가시질 않네, 밤새 계속 생각났어.",
+        "en": "The afterglow of the movie we saw yesterday still hasn't faded—I kept thinking about it all night.",
+        "context": "Friends / Casual (-네)"
+      },
+      {
+        "ko": "화려한 효과는 없었지만 마지막 대사가 오랫동안 잔잔한 여운을 남겼습니다.",
+        "en": "There were no flashy effects, yet the closing line left a quiet, lasting resonance.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-021",
+    "korean": "몰입감",
+    "pos": "Noun",
+    "english": "sense of immersion, engrossing quality",
+    "nuance": "Used to praise films, dramas, novels, or spatial exhibitions that draw you in completely so you lose track of time (몰입감이 뛰어나다 / 엄청나다).",
+    "sentences": [
+      {
+        "ko": "사운드가 워낙 섬세해서 극장에서 보니까 몰입감이 확실히 다르네요.",
+        "en": "The sound design is so detailed that watching it in a theater gives a completely different level of immersion.",
+        "context": "Culture / Polite (-네요)"
+      },
+      {
+        "ko": "그 소설 초반엔 좀 느린데 중반부터 몰입감이 장난 아니야.",
+        "en": "That novel starts a bit slow, but from the middle on it's insanely engrossing.",
+        "context": "Friends / Casual (-야)"
+      },
+      {
+        "ko": "관객의 몰입감을 높이기 위해 전시장 조명과 동선을 세심하게 설계했습니다.",
+        "en": "To heighten the audience's sense of immersion, we carefully designed the exhibition lighting and visitor flow.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-022",
+    "korean": "연출",
+    "pos": "Noun",
+    "english": "directing, staging, visual direction",
+    "nuance": "Covers film/stage direction as well as how an atmosphere or space is styled (e.g., lighting, framing, pacing); a core word for thoughtful cultural critique.",
+    "sentences": [
+      {
+        "ko": "대사를 아끼면서도 인물 감정을 그대로 전달하는 연출이 인상적이었어요.",
+        "en": "The directing was impressive—it conveyed the characters' emotions straight through while keeping dialogue sparse.",
+        "context": "Culture / Polite (-해요)"
+      },
+      {
+        "ko": "그 감독 특유의 담백하고 절제된 연출 스타일이 난 참 좋더라.",
+        "en": "I really like that director's signature clean, restrained directing style.",
+        "context": "Friends / Casual (-더라)"
+      },
+      {
+        "ko": "이번 브랜드 행사는 과하지 않으면서도 품격 있는 공간 연출에 중점을 두었습니다.",
+        "en": "For this brand event, we focused on creating a refined, understated spatial presentation.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-023",
+    "korean": "연기력",
+    "pos": "Noun",
+    "english": "acting skill, acting chops",
+    "nuance": "Literally 'acting power'; used when praising veteran or standout actors who anchor a film or series (연기력이 탄탄하다 / 출중하다).",
+    "sentences": [
+      {
+        "ko": "주연 배우들 연기력이 워낙 탄탄해서 두 시간 반이 금방 지나갔어요.",
+        "en": "The lead actors' acting chops were so solid that two and a half hours flew right by.",
+        "context": "Culture / Polite (-해요)"
+      },
+      {
+        "ko": "스토리는 조금 뻔한데 배우들 연기력 덕분에 끝까지 재밌게 봤어.",
+        "en": "The plot was a bit predictable, but thanks to the cast's acting, I enjoyed it all the way through.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "탄탄한 연기력을 갖춘 중견 배우들이 대거 참여해 작품의 완성도를 높였습니다.",
+        "en": "A strong lineup of seasoned actors with proven acting skill elevated the overall caliber of the production.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-024",
+    "korean": "작품성",
+    "pos": "Noun",
+    "english": "artistic merit, cinematic/literary quality",
+    "nuance": "Often contrasted with 대중성 (mass appeal) or 흥행성 (box-office appeal) when adults discuss award-winning films, novels, or plays.",
+    "sentences": [
+      {
+        "ko": "흥행은 크게 안 됐지만 작품성 면에서는 올해 본 영화 중 손꼽혀요.",
+        "en": "It didn't do huge box office numbers, but in terms of artistic merit, it's among the best films I've seen this year.",
+        "context": "Culture / Polite (-해요)"
+      },
+      {
+        "ko": "독립영화관 가면 확실히 작품성 좋은 영화들을 많이 건질 수 있어.",
+        "en": "When you go to an indie cinema, you can definitely discover a lot of films with real artistic quality.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "대중성과 작품성을 고루 갖춘 콘텐츠가 장기적으로 더 큰 가치를 인정받습니다.",
+        "en": "Content that balances mass appeal with artistic merit earns greater recognition over the long run.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-025",
+    "korean": "결말",
+    "pos": "Noun",
+    "english": "ending, finale, resolution",
+    "nuance": "Used for the closing turn of a movie, book, or series—especially open endings (열린 결말) or twist endings (반전 결말) that spark lively post-dinner debate.",
+    "sentences": [
+      {
+        "ko": "열린 결말이라서 보고 나서도 여러 가지로 해석해 보는 재미가 있더라고요.",
+        "en": "Because it has an open ending, it's fun to interpret it in different ways even after watching.",
+        "context": "Culture / Polite (-해요)"
+      },
+      {
+        "ko": "마지막 회 결말이 좀 급하게 끝난 느낌이라 살짝 아쉬웠어.",
+        "en": "The finale's ending felt a bit rushed, so I was slightly disappointed.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "예측을 벗어난 결말 덕분에 언론과 평단에서도 다양한 해석이 쏟아졌습니다.",
+        "en": "Thanks to the unexpected ending, a wide range of interpretations poured in from both press and critics.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-026",
+    "korean": "스포일러",
+    "pos": "Noun",
+    "english": "spoiler",
+    "nuance": "Often shortened to 스포 in casual speech (스포하지 마 / 스포 주의); a playful social rule whenever colleagues or friends discuss trending OTT series.",
+    "sentences": [
+      {
+        "ko": "아직 마지막 두 편을 못 봐서 스포일러는 절대 안 돼요.",
+        "en": "I still haven't seen the last two episodes, so absolutely no spoilers, please.",
+        "context": "Small Talk / Polite (-해요)"
+      },
+      {
+        "ko": "야, 나 주말에 볼 거니까 스포일러 하지 말고 딱 재밌는지만 말해.",
+        "en": "Hey, I'm watching it this weekend, so no spoilers—just tell me if it's good.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "아직 관람하지 않으신 분들을 위해 스포일러가 될 만한 내용은 피해서 말씀드리겠습니다.",
+        "en": "For those who have not seen it yet, I will avoid mentioning anything that could be a spoiler.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-027",
+    "korean": "정주행하다",
+    "pos": "Verb",
+    "english": "to binge-watch, watch/read from episode one straight through",
+    "nuance": "Originally meaning 'to run a course in order', now the everyday Korean term for binge-watching a completed drama series or rereading a full book series.",
+    "sentences": [
+      {
+        "ko": "비 오는 일요일에 집에서 그 영국 드라마 시즌 1을 하루 만에 정주행했어요.",
+        "en": "On a rainy Sunday at home, I binge-watched the entire first season of that British drama in one day.",
+        "context": "Weekend / Polite (-해요)"
+      },
+      {
+        "ko": "매주 기다리기 싫어서 완결 날 때까지 참았다가 한 번에 정주행했어.",
+        "en": "I hate waiting every week, so I held out until it finished and binge-watched it all at once.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "연휴 기간에 화제가 된 시리즈를 처음부터 끝까지 정주행했습니다.",
+        "en": "Over the holiday break, I watched the much-talked-about series straight through from start to finish.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-028",
+    "korean": "추천작",
+    "pos": "Noun",
+    "english": "recommended work / title / pick",
+    "nuance": "Refined way to ask for or share book, film, podcast, or streaming picks in adult conversation.",
+    "sentences": [
+      {
+        "ko": "요즘 넷플릭스에서 가볍게 볼 만한 추천작 있으세요?",
+        "en": "Do you have any recommended picks on Netflix lately that are an easy watch?",
+        "context": "Small Talk / Polite (-해요)"
+      },
+      {
+        "ko": "네가 전에 알려준 추천작 어제 밤에 봤는데 내 스타일이더라.",
+        "en": "I watched that recommendation you gave me last night, and it was totally my style.",
+        "context": "Friends / Casual (-더라)"
+      },
+      {
+        "ko": "이번 분기 사내 북클럽 추천작으로 경제사 관련 신간이 선정되었습니다.",
+        "en": "A new book on economic history has been selected as this quarter's company book club pick.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-029",
+    "korean": "다큐멘터리",
+    "pos": "Noun",
+    "english": "documentary",
+    "nuance": "Frequently shortened to 다큐 in relaxed speech; hugely popular among adults who enjoy culinary, nature, architecture, music, or history storytelling.",
+    "sentences": [
+      {
+        "ko": "요즘은 자극적인 드라마보다 건축이나 음식 다큐멘터리가 훨씬 편하게 봐지네요.",
+        "en": "Lately I find architecture or food documentaries much easier to relax with than sensational dramas.",
+        "context": "Culture / Polite (-네요)"
+      },
+      {
+        "ko": "어제 와인 산지 다큐멘터리 보다가 갑자기 프랑스 여행 가고 싶어졌어.",
+        "en": "I was watching a wine-region documentary yesterday and suddenly got the urge to travel to France.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "해당 산업의 변천사를 다룬 해외 다큐멘터리가 업계 관계자들 사이에서 주목받고 있습니다.",
+        "en": "An overseas documentary tracing the evolution of the industry is drawing attention among professionals.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-030",
+    "korean": "팟캐스트",
+    "pos": "Noun",
+    "english": "podcast",
+    "nuance": "Common companion for Seoul commuters, morning runners, and weekend drivers—especially economics, film review, history, and global news shows.",
+    "sentences": [
+      {
+        "ko": "아침에 강변북로 막힐 때 경제 팟캐스트 들으면 출근길이 덜 지루해요.",
+        "en": "Listening to an economics podcast when Gangbyeonbuk-ro is backed up makes the morning commute much less tedious.",
+        "context": "Small Talk / Polite (-해요)"
+      },
+      {
+        "ko": "운전하면서 듣기 좋은 영화 비평 팟캐스트 하나 추천해 줄게.",
+        "en": "Let me recommend a great film-criticism podcast to listen to while driving.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "최근에는 출퇴근 시간을 활용해 글로벌 시사 팟캐스트를 청취하는 임원분들이 많습니다.",
+        "en": "Lately, many executives use their commute time to listen to global current-affairs podcasts.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-031",
+    "korean": "칼럼",
+    "pos": "Noun",
+    "english": "column, op-ed essay",
+    "nuance": "Refers to regular newspaper, magazine, or newsletter opinion pieces—referencing an insightful column is a classic, polished icebreaker before business meetings.",
+    "sentences": [
+      {
+        "ko": "오늘 아침 신문에 실린 문화 칼럼 읽어보셨어요? 시각이 참 흥미롭더라고요.",
+        "en": "Did you read the culture column in this morning's paper? The perspective was really interesting.",
+        "context": "Small Talk / Polite (-해요)"
+      },
+      {
+        "ko": "그 작가 글은 짧아도 여운이 있어서 주말마다 칼럼 챙겨 읽어.",
+        "en": "That writer's pieces are short but resonant, so I make sure to read their column every weekend.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "대표님께서 지난달 경제지에 기고하신 칼럼을 매우 인상 깊게 읽었습니다.",
+        "en": "I read the column you contributed to the business daily last month with great interest.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-032",
+    "korean": "에세이",
+    "pos": "Noun",
+    "english": "essay, personal nonfiction book",
+    "nuance": "In Korea, 에세이 almost always refers to reflective personal-essay books (travel, food, life philosophy) rather than academic papers.",
+    "sentences": [
+      {
+        "ko": "요즘은 머리 아픈 책보다 가볍게 넘길 수 있는 여행 에세이가 손에 잘 잡혀요.",
+        "en": "Lately I reach for travel essays I can flip through easily rather than heavy books.",
+        "context": "Culture / Polite (-해요)"
+      },
+      {
+        "ko": "강릉 가는 기차 안에서 읽으려고 짧은 에세이집 하나 사 왔어.",
+        "en": "I picked up a short collection of essays to read on the train to Gangneung.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "바쁜 업무 틈틈이 부담 없이 읽을 수 있는 에세이 한 권을 선물로 준비했습니다.",
+        "en": "I brought along an essay collection as a small gift that you can read effortlessly between busy schedules.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-033",
+    "korean": "베스트셀러",
+    "pos": "Noun",
+    "english": "bestseller",
+    "nuance": "Used for top-selling books at Kyobo or Yes24; adults often remark on whether a buzzworthy bestseller lives up to its reputation.",
+    "sentences": [
+      {
+        "ko": "교보문고 들렀다가 요즘 베스트셀러 1위라는 소설을 한 권 사 왔어요.",
+        "en": "I stopped by Kyobo Bookstore and picked up the novel that's currently the number-one bestseller.",
+        "context": "Culture / Polite (-해요)"
+      },
+      {
+        "ko": "베스트셀러라고 다 내 취향은 아니더라, 직접 몇 페이지 읽어보고 고르는 게 나아.",
+        "en": "Just because it's a bestseller doesn't mean it's my taste—it's better to read a few pages yourself before choosing.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "해당 경영서는 출간 직후부터 수개월째 경제 분야 베스트셀러 자리를 지키고 있습니다.",
+        "en": "Since publication, that management book has held its spot on the business bestseller list for several months.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-034",
+    "korean": "독서",
+    "pos": "Noun",
+    "english": "reading (books)",
+    "nuance": "More refined than 책 읽기; evokes intentional leisure reading—at a quiet cafe, before bed, or on a long flight (독서 습관 / 독서 모임).",
+    "sentences": [
+      {
+        "ko": "잠들기 전에 휴대폰 내려놓고 30분 정도 독서하는 습관을 들이고 있어요.",
+        "en": "I'm building a habit of putting my phone down and reading for about 30 minutes before bed.",
+        "context": "Small Talk / Polite (-해요)"
+      },
+      {
+        "ko": "주말 아침에 커피 내려서 소파에 앉아 독서하는 시간이 제일 좋아.",
+        "en": "Brewing coffee on a weekend morning and sitting on the sofa to read is my favorite time.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "꾸준한 독서를 통해 다양한 분야의 시야를 넓히고자 노력하고 있습니다.",
+        "en": "I try to broaden my perspective across different fields through consistent reading.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-035",
+    "korean": "취향 저격",
+    "pos": "Expression",
+    "english": "right up one's alley, spot-on for one's taste",
+    "nuance": "Literally 'sniping one's taste'; originally slang but now widely used by adults across generations to compliment a restaurant, wine, playlist, or gift.",
+    "sentences": [
+      {
+        "ko": "이 카페 음악 선곡이랑 원두 산미가 완전 제 취향 저격이네요.",
+        "en": "This cafe's music selection and the acidity of its coffee beans are completely right up my alley.",
+        "context": "Culture / Polite (-네요)"
+      },
+      {
+        "ko": "네가 골라준 싱글몰트 진짜 취향 저격이야, 어디서 구했어?",
+        "en": "That single malt you picked out totally nailed my taste—where did you find it?",
+        "context": "Friends / Casual (-야)"
+      },
+      {
+        "ko": "보내주신 와인이 평소 즐겨 마시는 스타일이라 그야말로 취향 저격이었습니다.",
+        "en": "The wine you sent is exactly the style I normally enjoy—it was completely spot-on for my taste.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-036",
+    "korean": "힐링",
+    "pos": "Noun",
+    "english": "healing, restorative relaxation, unwinding",
+    "nuance": "Hugely idiomatic in Korean—used for anything peacefully restorative, from ocean views and forest walks to quiet dinners with close friends (힐링되다 / 힐링하다).",
+    "sentences": [
+      {
+        "ko": "강릉 바다 보면서 아무 생각 없이 앉아 있으니까 제대로 힐링되더라고요.",
+        "en": "Sitting by the Gangneung ocean without thinking about anything felt genuinely restorative.",
+        "context": "Travel / Polite (-해요)"
+      },
+      {
+        "ko": "이번 주 너무 정신없었는데 너랑 이렇게 수다 떠니까 힐링된다.",
+        "en": "This week was so hectic, and just chatting with you like this is really healing.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "자연 속에서 잠시 업무를 내려놓고 힐링할 수 있는 뜻깊은 시간이었습니다.",
+        "en": "It was a meaningful time to step away from work for a moment and unwind in nature.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-037",
+    "korean": "기분 전환",
+    "pos": "Noun",
+    "english": "change of pace, refreshing one's mood",
+    "nuance": "Practical, everyday phrase for breaking out of a rut or work fatigue—through a drive, haircut, new cafe, or short getaway (기분 전환하다 / 기분 전환이 되다).",
+    "sentences": [
+      {
+        "ko": "오후에 사무실이 좀 답답해서 잠깐 밖에서 커피 마시며 기분 전환하고 왔어요.",
+        "en": "The office felt a bit stuffy this afternoon, so I stepped out for coffee for a quick change of pace.",
+        "context": "Small Talk / Polite (-해요)"
+      },
+      {
+        "ko": "계속 집에만 있지 말고 기분 전환 겸 양평 쪽으로 밥 먹으러 갈래?",
+        "en": "Don't stay cooped up at home—want to drive out to Yangpyeong for a meal as a change of pace?",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "큰 프로젝트를 마친 만큼 며칠 휴가를 내어 기분 전환을 하시는 것도 좋겠습니다.",
+        "en": "Now that you've wrapped up a major project, taking a few days off for a change of pace would be great.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-038",
+    "korean": "리프레시",
+    "pos": "Noun",
+    "english": "refresh, mental reset",
+    "nuance": "Very common in Korean corporate and urban adult life—used for brief mental resets, sabbaticals (리프레시 휴가), or weekend breaks.",
+    "sentences": [
+      {
+        "ko": "주말에 제주도 다녀왔더니 머리가 맑아져서 확실히 리프레시가 됐어요.",
+        "en": "After going to Jeju for the weekend, my head feels clear—it was definitely a great reset.",
+        "context": "Travel / Polite (-해요)"
+      },
+      {
+        "ko": "저녁에 한강 뛰고 샤워하면 하루 피로가 싹 리프레시되는 기분이야.",
+        "en": "Going for a run by the Han River in the evening and taking a shower feels like it completely resets the day's fatigue.",
+        "context": "Friends / Casual (-야)"
+      },
+      {
+        "ko": "분기 마감 후 팀원들이 충분히 리프레시할 수 있도록 연차 사용을 적극 권장하고 있습니다.",
+        "en": "We actively encourage team members to use their annual leave after quarterly close so they can fully reset.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-039",
+    "korean": "여유를 즐기다",
+    "pos": "Expression",
+    "english": "to savor one's leisure, enjoy unhurried time",
+    "nuance": "Captures the mature luxury of moving without rushing—lingering over Sunday brunch, a quiet hotel breakfast, or an empty weekday afternoon.",
+    "sentences": [
+      {
+        "ko": "일요일 오전에는 알람 없이 일어나서 브런치 먹으며 모처럼 여유를 즐겼어요.",
+        "en": "On Sunday morning I woke up without an alarm, had brunch, and savored some rare unhurried time.",
+        "context": "Weekend / Polite (-해요)"
+      },
+      {
+        "ko": "여행 와서 빡빡하게 돌아다니지 말고 카페에 앉아 여유를 즐기자.",
+        "en": "Let's not rush around on a tight itinerary while traveling—let's sit at a cafe and enjoy the unhurried pace.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "다가오는 연휴에는 바쁜 일상에서 벗어나 편안하게 여유를 즐기시길 바랍니다.",
+        "en": "I hope you can step away from the busy routine and comfortably enjoy some unhurried leisure over the upcoming holiday.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-040",
+    "korean": "재충전하다",
+    "pos": "Verb",
+    "english": "to recharge (one's energy/batteries)",
+    "nuance": "Slightly more polished than 쉬다; conveys intentionally restoring energy and focus over a weekend or vacation before diving back into work.",
+    "sentences": [
+      {
+        "ko": "이번 주말엔 약속을 다 비우고 푹 자면서 에너지를 좀 재충전하려고요.",
+        "en": "This weekend I'm keeping my schedule completely clear so I can sleep in and recharge my batteries.",
+        "context": "Weekend / Polite (-해요)"
+      },
+      {
+        "ko": "온천 다녀와서 푹 쉬었더니 몸이 가볍네, 제대로 재충전했어.",
+        "en": "After going to the hot springs and resting well, my body feels light—I really recharged.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "짧은 휴가였지만 충분히 재충전하고 복귀했습니다. 이번 주 안건부터 바로 살펴보겠습니다.",
+        "en": "It was a short break, but I've returned well recharged. Let's look into this week's agenda right away.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-041",
+    "korean": "호캉스",
+    "pos": "Noun",
+    "english": "hotel staycation",
+    "nuance": "A blend of 호텔 (hotel) and 바캉스 (vacance); wildly popular in Seoul for enjoying a luxury hotel pool, sauna, room service, and breakfast buffet without leaving the city.",
+    "sentences": [
+      {
+        "ko": "멀리 가기 귀찮아서 이번 연휴에는 남산 쪽 호텔에서 조용히 호캉스 하려고요.",
+        "en": "I didn't feel like traveling far, so for this holiday I'm doing a quiet hotel staycation near Namsan.",
+        "context": "Weekend / Polite (-해요)"
+      },
+      {
+        "ko": "수영장이랑 사우나 잘 돼 있는 데로 잡아서 1박만 호캉스 할까?",
+        "en": "Want to book a place with a nice pool and sauna for just a one-night staycation?",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "최근에는 장거리 이동 부담을 줄이고 도심 속 호캉스를 선택하는 분들이 늘고 있습니다.",
+        "en": "Lately, more people are choosing urban hotel staycations to avoid the hassle of long-distance travel.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-042",
+    "korean": "당일치기",
+    "pos": "Noun",
+    "english": "day trip",
+    "nuance": "Describes leaving in the morning and returning the same evening—very common for quick trips from Seoul to Chuncheon, Gangneung (via KTX), Suwon, or Yangpyeong.",
+    "sentences": [
+      {
+        "ko": "KTX 타면 두 시간도 안 걸려서 강릉은 당일치기로도 충분하더라고요.",
+        "en": "On the KTX it takes under two hours, so Gangneung is totally doable as a day trip.",
+        "context": "Travel / Polite (-해요)"
+      },
+      {
+        "ko": "토요일 아침 일찍 출발해서 춘천 닭갈비 먹고 오는 당일치기 어때?",
+        "en": "How about leaving early Saturday morning for a day trip to Chuncheon for dakgalbi?",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "이번 지방 현장 방문은 일정을 조율해 당일치기로 다녀올 예정입니다.",
+        "en": "We have adjusted the schedule to complete this regional site visit as a day trip.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-043",
+    "korean": "1박 2일",
+    "pos": "Noun",
+    "english": "one night, two days (overnight trip)",
+    "nuance": "The gold-standard Korean weekend trip length (Saturday morning to Sunday afternoon); spoken as 일박 이일.",
+    "sentences": [
+      {
+        "ko": "다음 주말에 친구들이랑 경주로 1박 2일 골프 여행 다녀오기로 했어요.",
+        "en": "I decided to go on a one-night, two-day golf trip to Gyeongju with friends next weekend.",
+        "context": "Travel / Polite (-해요)"
+      },
+      {
+        "ko": "제주도도 금요일 저녁 비행기 타면 1박 2일로 알차게 쉬고 올 수 있어.",
+        "en": "Even Jeju works well as an overnight trip if you catch a Friday evening flight—you can really rest and recharge.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "임원진 전략 워크숍은 강원도 리조트에서 1박 2일 일정으로 진행됩니다.",
+        "en": "The executive strategy workshop will be held as a one-night, two-day itinerary at a resort in Gangwon-do.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-044",
+    "korean": "근교",
+    "pos": "Noun",
+    "english": "suburbs, outskirts (just outside the city)",
+    "nuance": "Used almost exclusively in 서울 근교 to describe scenic getaway towns within an hour's drive—like Yangpyeong, Namyangju, Paju, or Gapyeong.",
+    "sentences": [
+      {
+        "ko": "날씨 좋은 날엔 서울 근교 한옥 카페만 다녀와도 꽤 멀리 떠난 기분이 들어요.",
+        "en": "On a nice day, even just visiting a hanok cafe on the outskirts of Seoul feels like getting far away.",
+        "context": "Travel / Polite (-해요)"
+      },
+      {
+        "ko": "요즘 파주나 양평 같은 근교에 분위기 좋은 레스토랑이 많이 생겼더라.",
+        "en": "A lot of great-atmosphere restaurants have popped up in nearby areas like Paju and Yangpyeong lately.",
+        "context": "Friends / Casual (-더라)"
+      },
+      {
+        "ko": "차량 이동이 편리한 서울 근교로 주말 세미나 장소를 물색 중입니다.",
+        "en": "We are scouting a weekend seminar venue on the outskirts of Seoul with convenient road access.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-045",
+    "korean": "드라이브",
+    "pos": "Noun",
+    "english": "scenic drive, going for a drive",
+    "nuance": "Refers to driving purely for pleasure—cruising along the Bukhangang River, Bugak Skyway, or Yeongjongdo coast (드라이브하다 / 드라이브 코스).",
+    "sentences": [
+      {
+        "ko": "밤에 북악스카이웨이 쪽으로 잠깐 드라이브하고 오면 생각이 잘 정리돼요.",
+        "en": "Going for a quick drive along Bugak Skyway at night really helps clear my head.",
+        "context": "Weekend / Polite (-해요)"
+      },
+      {
+        "ko": "차도 안 막히는데 팔당댐 쪽으로 천천히 드라이브나 다녀올까?",
+        "en": "Traffic's clear—want to take a leisurely drive out toward Paldang Dam?",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "해안 도로가 잘 정비되어 있어 주말 드라이브 코스로 인기가 높습니다.",
+        "en": "The coastal road is well maintained, making it a popular weekend scenic driving route.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-046",
+    "korean": "산책",
+    "pos": "Noun",
+    "english": "stroll, leisurely walk",
+    "nuance": "Connotes a relaxed, unhurried walk (not strenuous hiking)—popular after dinner along Seoul Forest, Seokchon Lake, or Yangjaecheon.",
+    "sentences": [
+      {
+        "ko": "저녁 식사 후에 양재천 따라 40분 정도 산책하는 게 요즘 제 낙이에요.",
+        "en": "Taking a 40-minute stroll along Yangjaecheon after dinner is my simple joy these days.",
+        "context": "Small Talk / Polite (-해요)"
+      },
+      {
+        "ko": "밥 많이 먹었으니까 소화도 시킬 겸 서울숲 한 바퀴 산책하자.",
+        "en": "We ate a lot, so let's take a stroll around Seoul Forest to help digest.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "점심시간에 잠시 산책을 하며 머리를 식히면 오후 업무 집중도가 높아집니다.",
+        "en": "Taking a brief stroll during lunch to clear your head improves afternoon focus at work.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-047",
+    "korean": "둘레길",
+    "pos": "Noun",
+    "english": "perimeter trail, scenic loop walking path",
+    "nuance": "Iconic in Korean outdoor culture—gentle, well-kept forest trails circling mountains or islands (남산 둘레길, 북한산 둘레길, 제주 올레길) rather than steep summit climbs.",
+    "sentences": [
+      {
+        "ko": "정상까지 오르긴 부담스러워서 주말엔 주로 북한산 둘레길을 걸어요.",
+        "en": "Hiking all the way to the summit feels heavy, so on weekends I mostly walk the Bukhansan perimeter trail.",
+        "context": "Weekend / Polite (-해요)"
+      },
+      {
+        "ko": "남산 둘레길은 경사가 완만해서 얘기하면서 걷기 딱 좋아.",
+        "en": "The Namsan loop trail has a gentle slope, so it's perfect for walking and talking.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "가을철에는 사내 동호회 회원들과 함께 인왕산 둘레길 트레킹을 진행합니다.",
+        "en": "In autumn, we organize a trekking outing along the Inwangsan trail with members of the company club.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-048",
+    "korean": "한강 공원",
+    "pos": "Noun",
+    "english": "Hangang Park (Han River park)",
+    "nuance": "Seoul's living room—each section has its own vibe (Banpo for night views, Yeouido for cherry blossoms, Ttukseom and Jamsil for cycling and sunset walks).",
+    "sentences": [
+      {
+        "ko": "해 질 무렵 반포 한강 공원에 나가면 노을이 정말 멋지더라고요.",
+        "en": "When you head out to Banpo Hangang Park around sunset, the evening glow is truly gorgeous.",
+        "context": "Small Talk / Polite (-해요)"
+      },
+      {
+        "ko": "날도 좋은데 자전거 끌고 잠원 한강 공원 쪽으로 나갈래?",
+        "en": "The weather's so nice—want to take our bikes out toward Jamwon Hangang Park?",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "이번 주말 여의도 한강 공원 일대에 대규모 행사가 예정되어 있어 교통 혼잡이 예상됩니다.",
+        "en": "Traffic congestion is expected around Yeouido Hangang Park this weekend due to a major scheduled event.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-049",
+    "korean": "피크닉",
+    "pos": "Noun",
+    "english": "picnic",
+    "nuance": "Used for relaxed outdoor gatherings with sandwiches, fruit, coffee, or wine on a mat at Olympic Park, Seoul Forest, or the Han River—distinct from childhood 소풍.",
+    "sentences": [
+      {
+        "ko": "돗자리랑 와인 한 병 챙겨서 올림픽공원에서 가볍게 피크닉 했어요.",
+        "en": "We packed a picnic mat and a bottle of wine and had a relaxed picnic at Olympic Park.",
+        "context": "Weekend / Polite (-해요)"
+      },
+      {
+        "ko": "이번 토요일에 서울숲 잔디밭에서 샌드위치 사다 놓고 피크닉 어때?",
+        "en": "How about grabbing sandwiches and having a picnic on the lawn at Seoul Forest this Saturday?",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "봄 시즌을 맞아 호텔 베이커리에서 테이크아웃용 피크닉 세트를 새롭게 선보였습니다.",
+        "en": "For the spring season, the hotel bakery has launched a new takeaway picnic set.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-050",
+    "korean": "캠핑",
+    "pos": "Noun",
+    "english": "camping",
+    "nuance": "Huge adult hobby in Korea with a strong gear culture (캠핑 장비), campfire gazing (불멍), and scenic riverside or mountain campsites.",
+    "sentences": [
+      {
+        "ko": "캠핑 가서 밤에 장작불 보며 조용히 위스키 한잔하는 맛이 있더라고요.",
+        "en": "There's something special about going camping and sipping whisky quietly by the campfire at night.",
+        "context": "Weekend / Polite (-해요)"
+      },
+      {
+        "ko": "장비 챙기는 게 좀 귀찮긴 해도 막상 캠핑장 도착하면 스트레스가 다 풀려.",
+        "en": "Packing the gear is a bit of a hassle, sure, but once you actually get to the campsite, all the stress melts away.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "최근 몇 년 사이 국내 프리미엄 캠핑 시장이 꾸준히 성장하고 있습니다.",
+        "en": "Over the past few years, the domestic premium camping market has been growing steadily.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-051",
+    "korean": "글램핑",
+    "pos": "Noun",
+    "english": "glamping (glamorous camping)",
+    "nuance": "Beloved by busy Seoul professionals who want the forest air and barbecue without pitching a tent or hauling equipment.",
+    "sentences": [
+      {
+        "ko": "텐트 칠 자신이 없어서 가평에 시설 깔끔한 글램핑장으로 예약했어요.",
+        "en": "I wasn't up for pitching a tent, so I booked a clean, well-equipped glamping spot in Gapyeong.",
+        "context": "Travel / Polite (-해요)"
+      },
+      {
+        "ko": "몸만 가면 다 준비돼 있으니까 우리 나이엔 캠핑보다 글램핑이 편하지.",
+        "en": "Everything's set up so you just show up—at our age, glamping is way more comfortable than regular camping.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "프라이빗한 휴식을 원하는 고객층을 겨냥한 고급 글램핑 리조트가 인기를 끌고 있습니다.",
+        "en": "Upscale glamping resorts targeting guests seeking private relaxation are gaining popularity.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-052",
+    "korean": "온천",
+    "pos": "Noun",
+    "english": "hot spring, thermal spa",
+    "nuance": "Refers both to domestic mineral hot springs (Icheon, Chungju, Sokcho, Busan Dongnae) and popular short flights to Japanese onsen towns (Kyushu, Hakone).",
+    "sentences": [
+      {
+        "ko": "날씨가 추워지니까 노천탕 있는 온천에 가서 몸 좀 녹이고 싶네요.",
+        "en": "As the weather gets cold, I really want to visit a hot spring with an outdoor bath and warm up.",
+        "context": "Travel / Polite (-네요)"
+      },
+      {
+        "ko": "올겨울엔 규슈 쪽으로 짧게 온천 여행이나 다녀올까 생각 중이야.",
+        "en": "This winter I'm thinking about taking a short hot-spring trip over to Kyushu.",
+        "context": "Friends / Casual (-야)"
+      },
+      {
+        "ko": "출장 일정이 끝나고 근처 온천 호텔에서 하루 묵으며 피로를 풀었습니다.",
+        "en": "After wrapping up the business trip, I stayed a night at a nearby hot-spring hotel to unwind.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-053",
+    "korean": "여행지",
+    "pos": "Noun",
+    "english": "travel destination",
+    "nuance": "Standard, natural word when exchanging travel recommendations or asking where someone went over a long weekend.",
+    "sentences": [
+      {
+        "ko": "요즘 3박 4일로 부담 없이 다녀올 만한 해외 여행지 어디가 좋을까요?",
+        "en": "Where's a good overseas travel destination for an easy three-night, four-day getaway these days?",
+        "context": "Travel / Polite (-해요)"
+      },
+      {
+        "ko": "가을에 가기 좋은 국내 여행지 중에 사람 덜 붐비는 데 알고 있어?",
+        "en": "Do you know any great domestic autumn travel destinations that aren't too crowded?",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "올해 연휴 기간에는 소도시 중심의 한적한 여행지가 특히 높은 선호도를 보였습니다.",
+        "en": "During this year's holiday period, quiet small-town travel destinations saw particularly high preference.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-054",
+    "korean": "숨은 명소",
+    "pos": "Noun",
+    "english": "hidden gem, lesser-known spot",
+    "nuance": "High praise among seasoned Seoulites who prefer authentic, uncrowded spots over tourist traps—used for views, quiet temples, back-alley cafes, or coastal towns.",
+    "sentences": [
+      {
+        "ko": "부암동 골목 안쪽에 관광객들이 잘 모르는 숨은 명소가 하나 있어요.",
+        "en": "Tucked inside a Buam-dong alley, there's a hidden gem that most tourists don't know about.",
+        "context": "Travel / Polite (-해요)"
+      },
+      {
+        "ko": "유명한 데는 다 줄 서야 하니까 이번엔 현지인들만 아는 숨은 명소로 가자.",
+        "en": "All the famous spots have lines, so this time let's hit a hidden gem only locals know.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "이번 매거진 특집에서는 서울 도심 속 조용한 건축 숨은 명소들을 소개합니다.",
+        "en": "This magazine feature introduces quiet architectural hidden gems right inside downtown Seoul.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-055",
+    "korean": "핫플레이스",
+    "pos": "Noun",
+    "english": "trendy hotspot, buzzworthy venue",
+    "nuance": "Often shortened to 핫플 in casual speech; describes neighborhoods or venues drawing major buzz (Seongsu-dong, Yongnidan-gil, Hannam-dong, Euljiro).",
+    "sentences": [
+      {
+        "ko": "성수동은 워낙 핫플레이스가 빨리 바뀌어서 몇 달 만에 가도 낯설더라고요.",
+        "en": "The trendy hotspots in Seongsu-dong turn over so fast that even going back after a few months feels unfamiliar.",
+        "context": "Small Talk / Polite (-해요)"
+      },
+      {
+        "ko": "요즘 용리단길이 핫플레이스라는데 평일 저녁에 한번 가볼래?",
+        "en": "I heard Yongnidan-gil is the hotspot lately—want to check it out on a weeknight?",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "젊은 소비자층이 몰리는 도심 핫플레이스에 플래그십 매장을 열 계획입니다.",
+        "en": "We plan to open a flagship store in a downtown hotspot that attracts younger consumers.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-056",
+    "korean": "팝업스토어",
+    "pos": "Noun",
+    "english": "pop-up store",
+    "nuance": "Seoul (especially Seongsu, The Hyundai Seoul, and Hannam-dong) is the global capital of pop-up culture—spanning whisky brands, luxury watches, art books, and design labels.",
+    "sentences": [
+      {
+        "ko": "더현대 서울에서 위스키 브랜드 팝업스토어 열린다길래 잠깐 들렀어요.",
+        "en": "I heard a whisky brand was hosting a pop-up store at The Hyundai Seoul, so I stopped by briefly.",
+        "context": "Culture / Polite (-해요)"
+      },
+      {
+        "ko": "성수동 팝업스토어는 주말에 대기 줄이 너무 길어서 평일에 가는 게 나아.",
+        "en": "The lines at Seongsu-dong pop-up stores are way too long on weekends, so it's better to go on a weekday.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "신제품 출시를 기념해 한남동에서 2주간 체험형 팝업스토어를 운영합니다.",
+        "en": "To mark the new product launch, we will operate an experiential pop-up store in Hannam-dong for two weeks.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-057",
+    "korean": "플리마켓",
+    "pos": "Noun",
+    "english": "flea market, artisan weekend market",
+    "nuance": "In Seoul, usually refers to curated weekend markets selling vintage vinyl, ceramics, leather goods, or handmade crafts in areas like Seongsu, Bukchon, or Hannam.",
+    "sentences": [
+      {
+        "ko": "주말에 북촌에서 열린 플리마켓 구경하다가 마음에 드는 도자기 찻잔을 샀어요.",
+        "en": "While browsing a weekend artisan market in Bukchon, I picked up a ceramic teacup I really liked.",
+        "context": "Culture / Polite (-해요)"
+      },
+      {
+        "ko": "날씨도 선선한데 일요일 오후에 한남동 플리마켓 슬쩍 둘러볼까?",
+        "en": "Since the weather's cool, want to casually browse the flea market in Hannam-dong Sunday afternoon?",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "지역 공예가들과 협업해 사옥 앞 광장에서 주말 플리마켓을 개최했습니다.",
+        "en": "In collaboration with local artisans, we hosted a weekend flea market in the plaza in front of headquarters.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-058",
+    "korean": "브런치",
+    "pos": "Noun",
+    "english": "brunch",
+    "nuance": "A classic relaxed Seoul weekend ritual—slow late-morning meals at airy cafes in Cheongdam, Hannam-dong, Seorae Village, or Seochon.",
+    "sentences": [
+      {
+        "ko": "서래마을에 사워도우랑 에그 베네딕트가 괜찮은 브런치 집이 있어요.",
+        "en": "There's a nice brunch spot in Seorae Village with great sourdough and eggs Benedict.",
+        "context": "Weekend / Polite (-해요)"
+      },
+      {
+        "ko": "토요일에 좀 늦잠 자고 11시쯤 한남동에서 브런치 먹을래?",
+        "en": "Want to sleep in a bit on Saturday and grab brunch in Hannam-dong around 11?",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "주말 오전이라 격식을 차린 식사보다는 가벼운 호텔 브런치 미팅으로 잡았습니다.",
+        "en": "Since it's a weekend morning, we arranged a relaxed hotel brunch meeting instead of a formal sit-down meal.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-059",
+    "korean": "로스터리",
+    "pos": "Noun",
+    "english": "coffee roastery, specialty roaster cafe",
+    "nuance": "Seoul has an extraordinary specialty coffee scene; mentioning a neighborhood roastery signals genuine appreciation for craft coffee.",
+    "sentences": [
+      {
+        "ko": "서촌에 직접 원두를 볶는 작은 로스터리가 있는데 향이 정말 남달라요.",
+        "en": "There's a small roastery in Seochon that roasts its own beans, and the aroma is truly something else.",
+        "context": "Culture / Polite (-해요)"
+      },
+      {
+        "ko": "여기 근처에 괜찮은 로스터리 알아, 식사 끝나고 거기서 커피 한잔하자.",
+        "en": "I know a solid roastery near here—let's grab a coffee there after we eat.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "사내 라운지 커피 품질을 높이기 위해 국내 유명 로스터리와 공급 계약을 체결했습니다.",
+        "en": "To elevate the coffee quality in our office lounge, we signed a supply partnership with a well-known local roastery.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-060",
+    "korean": "원두",
+    "pos": "Noun",
+    "english": "coffee beans (roasted / single-origin)",
+    "nuance": "Essential vocabulary in Seoul's cafe culture—baristas routinely ask which 원두 you prefer (고소한 맛 nutty/dark vs. 산미 있는 맛 bright/fruity).",
+    "sentences": [
+      {
+        "ko": "저는 산미가 적당히 살아 있는 에티오피아 원두를 제일 좋아해요.",
+        "en": "I like Ethiopian coffee beans best, with a nice lively acidity.",
+        "context": "Small Talk / Polite (-해요)"
+      },
+      {
+        "ko": "집에서 내려 마시려고 단골 카페에서 갓 볶은 원두 한 봉지 사 왔어.",
+        "en": "I picked up a bag of freshly roasted beans from my regular cafe to brew at home.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "취향에 맞게 선택하실 수 있도록 두 가지 종류의 스페셜티 원두를 준비했습니다.",
+        "en": "We have prepared two types of specialty coffee beans so you can choose according to your preference.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-061",
+    "korean": "드립 커피",
+    "pos": "Noun",
+    "english": "pour-over coffee, hand-drip coffee",
+    "nuance": "Also called 핸드드립 or 필터 커피; associated with unhurried mornings, craft cafes, and savoring nuanced floral or nutty notes rather than quick iced americanos.",
+    "sentences": [
+      {
+        "ko": "주말 아침에는 에스프레소 대신 천천히 드립 커피를 내려 마셔요.",
+        "en": "On weekend mornings, I slowly brew pour-over coffee instead of espresso.",
+        "context": "Weekend / Polite (-해요)"
+      },
+      {
+        "ko": "여기 바리스타가 내려주는 드립 커피가 깔끔하고 향이 진짜 좋아.",
+        "en": "The hand-drip coffee the barista brews here is super clean and fragrant.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "식사 후에는 소화가 잘되도록 따뜻한 드립 커피로 마무리하시는 편이 좋습니다.",
+        "en": "After a meal, it's nice to finish with a warm cup of pour-over coffee.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-062",
+    "korean": "와인 바",
+    "pos": "Noun",
+    "english": "wine bar",
+    "nuance": "A staple of adult evening socializing in Seoul (Hannam, Cheongdam, Seochon, Euljiro)—intimate, quieter than noisy pubs, ideal for lingering over a bottle and good conversation.",
+    "sentences": [
+      {
+        "ko": "시끄러운 술집보다 조용히 대화 나눌 수 있는 와인 바를 주로 찾게 돼요.",
+        "en": "Rather than noisy bars, I tend to look for wine bars where you can actually hold a quiet conversation.",
+        "context": "Small Talk / Polite (-해요)"
+      },
+      {
+        "ko": "청담 쪽에 내추럴 와인 리스트 괜찮은 와인 바 찾았는데 금요일에 갈래?",
+        "en": "I found a wine bar in Cheongdam with a solid natural wine list—want to go this Friday?",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "저녁 식사 후 가볍게 한잔 더 나누실 수 있도록 인근 와인 바를 예약해 두었습니다.",
+        "en": "I reserved a nearby wine bar so everyone can enjoy one more relaxed drink after dinner.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-063",
+    "korean": "위스키",
+    "pos": "Noun",
+    "english": "whisky, whiskey",
+    "nuance": "Experiencing a massive renaissance in Seoul—talking about single malts, peatiness, or classic cocktail bars in Hannam/Cheongdam is effortless adult small talk.",
+    "sentences": [
+      {
+        "ko": "요즘은 술을 많이 마시기보다 좋은 위스키를 천천히 한두 잔 즐기는 게 좋더라고요.",
+        "en": "Lately, instead of drinking a lot, I much prefer slowly enjoying one or two glasses of good whisky.",
+        "context": "Small Talk / Polite (-해요)"
+      },
+      {
+        "ko": "피트 향 강한 아일라 위스키 좋아하면 이 집 바텐더 추천 받아봐.",
+        "en": "If you like heavily peated Islay whisky, ask the bartender here for a recommendation.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "출장길 면세점에서 평소 구하기 어려운 싱글몰트 위스키를 한 병 구했습니다.",
+        "en": "At duty-free on my business trip, I picked up a bottle of single malt whisky that's usually hard to find.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-064",
+    "korean": "테이스팅",
+    "pos": "Noun",
+    "english": "tasting (wine, whisky, coffee, tea)",
+    "nuance": "Used for curated tasting flights, tasting menus (테이스팅 코스), or private tasting sessions hosted by wine shops, bars, and specialty roasteries.",
+    "sentences": [
+      {
+        "ko": "한남동 바에서 진행하는 싱글몰트 테이스팅 세션에 참여해 봤는데 꽤 재밌었어요.",
+        "en": "I joined a single-malt tasting session at a bar in Hannam-dong, and it was surprisingly fun.",
+        "context": "Culture / Polite (-해요)"
+      },
+      {
+        "ko": "와인 한 병 시키기 부담스러우면 글라스 테이스팅 코스로 시켜 보자.",
+        "en": "If ordering a full bottle feels like too much, let's get a by-the-glass tasting flight.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "소믈리에의 설명과 함께 진행되는 VIP 와인 테이스팅 행사에 초대해 주셔서 감사합니다.",
+        "en": "Thank you for inviting me to the VIP wine tasting event guided by the sommelier.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-065",
+    "korean": "페어링",
+    "pos": "Noun",
+    "english": "pairing (food and drink)",
+    "nuance": "Used across fine dining, wine bars, whisky lounges, and traditional Korean liquor (전통주 페어링) to describe matching dishes with the right drink.",
+    "sentences": [
+      {
+        "ko": "한식 코스마다 어울리는 전통주를 맞춰 주는 페어링이 인상적이었어요.",
+        "en": "The pairing that matched a traditional Korean liquor to each course of the Korean tasting menu was impressive.",
+        "context": "Culture / Polite (-해요)"
+      },
+      {
+        "ko": "이 치즈 플레이트에 레드와인 페어링이 기가 막히네.",
+        "en": "The red wine pairing with this cheese plate is spot-on.",
+        "context": "Friends / Casual (-네)"
+      },
+      {
+        "ko": "만찬 메뉴에 맞춰 소믈리에가 직접 선정한 와인 페어링이 함께 제공됩니다.",
+        "en": "A wine pairing personally curated by the sommelier to match the dinner menu will be served alongside each course.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-066",
+    "korean": "사진 찍다",
+    "pos": "Expression",
+    "english": "to take photos",
+    "nuance": "Covers everything from casual smartphone snapshots of a sunset or dish to serious street and landscape photography with a mirrorless or film camera.",
+    "sentences": [
+      {
+        "ko": "여행 다니면서 필름 카메라로 천천히 사진 찍는 재미에 빠졌어요.",
+        "en": "I've gotten hooked on taking photos slowly with a film camera while traveling.",
+        "context": "Culture / Polite (-해요)"
+      },
+      {
+        "ko": "노을 빛이 너무 예쁘다, 잠깐만 서 봐, 내가 사진 찍어 줄게.",
+        "en": "The sunset light is gorgeous—stand there for a second, I'll take a photo of you.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "전시장 내부에서는 플래시를 끈 상태에서만 조용히 사진 찍는 것이 허용됩니다.",
+        "en": "Inside the gallery, taking photos quietly is permitted only with the flash turned off.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-067",
+    "korean": "출사",
+    "pos": "Noun",
+    "english": "photography outing, photo excursion",
+    "nuance": "Short for 출장 촬영; an insider hobbyist word meaning going out specifically with a camera to capture autumn foliage, architecture, or morning mist (출사 나가다).",
+    "sentences": [
+      {
+        "ko": "주말 새벽에 물안개 찍으러 두물머리로 출사 다녀왔어요.",
+        "en": "I went on an early-morning photo outing to Dumulmeori this weekend to shoot the river mist.",
+        "context": "Weekend / Polite (-해요)"
+      },
+      {
+        "ko": "카메라 새로 장만했다며? 이번 토요일에 북촌으로 같이 출사 나갈래?",
+        "en": "Didn't you get a new camera? Want to go on a photo walk in Bukchon together this Saturday?",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "사내 사진 동호회에서 다음 달 경주 일대로 가을 출사를 계획하고 있습니다.",
+        "en": "The company photography club is planning an autumn photo excursion to the Gyeongju area next month.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-068",
+    "korean": "LP 바",
+    "pos": "Noun",
+    "english": "vinyl / LP listening bar",
+    "nuance": "A beloved Seoul nightlife institution (Hannam, Itaewon, Sinchon, Euljiro) with warm analog sound systems and walls of vintage jazz, rock, and classic pop records.",
+    "sentences": [
+      {
+        "ko": "한남동에 신청곡 적어 내면 틀어주는 분위기 좋은 LP 바가 있어요.",
+        "en": "There's a great LP bar in Hannam-dong with a warm vibe where they spin song requests you write down.",
+        "context": "Culture / Polite (-해요)"
+      },
+      {
+        "ko": "옛날 팝송 들으면서 위스키 한잔하게 오늘은 LP 바 갈래?",
+        "en": "Want to hit an LP bar tonight and have a whisky while listening to classic tracks?",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "아날로그 감성을 찾는 중장년층과 젊은 층 모두에게 도심 LP 바가 큰 인기를 끌고 있습니다.",
+        "en": "Downtown vinyl bars are drawing huge popularity among both older and younger crowds seeking an analog feel.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-069",
+    "korean": "플레이리스트",
+    "pos": "Noun",
+    "english": "playlist",
+    "nuance": "Often shortened to 플리 among younger speakers, while adults commonly use the full word 플레이리스트 when sharing driving, running, or evening music mixes.",
+    "sentences": [
+      {
+        "ko": "장거리 운전할 때 틀어놓는 저만의 재즈 플레이리스트가 있어요.",
+        "en": "I have my own personal jazz playlist that I put on for long drives.",
+        "context": "Small Talk / Polite (-해요)"
+      },
+      {
+        "ko": "방금 나온 곡 너무 좋다, 네 플레이리스트 링크 좀 공유해 줘.",
+        "en": "That track that just came on is so good—send me the link to your playlist.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "매장 시간대별 분위기에 맞춰 계절감 있는 음악 플레이리스트를 새로 구성했습니다.",
+        "en": "We curated a new seasonal music playlist tailored to the venue's ambiance throughout the day.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-070",
+    "korean": "화제",
+    "pos": "Noun",
+    "english": "topic of conversation, buzz, talk of the town",
+    "nuance": "Used both for buzzworthy cultural works (화제가 되다 / 화제작) and for smoothly pivoting or steering a conversation (화제를 돌리다 / 화제에 오르다).",
+    "sentences": [
+      {
+        "ko": "요즘 주변에서 그 다큐멘터리가 워낙 화제라서 저도 주말에 보려고요.",
+        "en": "Everyone around me is talking about that documentary lately, so I'm going to watch it this weekend too.",
+        "context": "Small Talk / Polite (-해요)"
+      },
+      {
+        "ko": "어제 모임에서도 그 식당 얘기가 계속 화제였어, 한 번 가봐야겠다.",
+        "en": "That restaurant was the nonstop topic of conversation at yesterday's gathering too—I've got to try it.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "무거운 이야기는 여기까지 하고, 잠시 가벼운 주말 이야기로 화제를 돌려보겠습니다.",
+        "en": "Let's pause the heavy topics here and shift the conversation to lighter weekend plans for a moment.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-071",
+    "korean": "이슈",
+    "pos": "Noun",
+    "english": "hot issue, current talking point, major news topic",
+    "nuance": "Covers both big social/cultural talking points in small talk and specific open items in business meetings.",
+    "sentences": [
+      {
+        "ko": "요즘 AI 관련 이슈가 매일같이 쏟아져서 따라가기가 쉽지 않네요.",
+        "en": "With AI-related news and talking points pouring out every single day, it's not easy to keep up.",
+        "context": "Small Talk / Polite (-네요)"
+      },
+      {
+        "ko": "그 기사 봤어? 오늘 아침 내내 뉴스에서 엄청 큰 이슈더라.",
+        "en": "Did you see that article? It's been a huge talking point on the news all morning.",
+        "context": "Friends / Casual (-더라)"
+      },
+      {
+        "ko": "본격적인 회의에 앞서 최근 업계에서 주목받는 핵심 이슈부터 간단히 공유드리겠습니다.",
+        "en": "Before starting the main meeting, I'll briefly share a few key issues currently drawing attention in the industry.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-072",
+    "korean": "트렌드",
+    "pos": "Noun",
+    "english": "trend",
+    "nuance": "Describes broader, longer-lasting shifts in lifestyle, dining, travel, architecture, or markets—more substantial and analytical than 유행.",
+    "sentences": [
+      {
+        "ko": "요즘은 술자리보다 러닝이나 테니스 모임으로 만나는 게 확실히 트렌드 같아요.",
+        "en": "Meeting up through running or tennis groups instead of drinking sessions definitely seems to be the trend now.",
+        "context": "Small Talk / Polite (-해요)"
+      },
+      {
+        "ko": "성수동 한번 걸어보면 요즘 소비 트렌드가 한눈에 보이더라.",
+        "en": "Just taking a walk through Seongsu-dong lets you see current consumer trends at a glance.",
+        "context": "Friends / Casual (-더라)"
+      },
+      {
+        "ko": "빠르게 변화하는 글로벌 라이프스타일 트렌드를 면밀히 분석하고 있습니다.",
+        "en": "We are closely analyzing rapidly shifting global lifestyle trends.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-073",
+    "korean": "유행",
+    "pos": "Noun",
+    "english": "fad, craze, passing popularity",
+    "nuance": "Often carries a lighter or slightly fleeting nuance compared to 트렌드—think viral desserts, seasonal fashion, or phrases everyone is suddenly using (유행하다 / 유행을 타다).",
+    "sentences": [
+      {
+        "ko": "서울은 디저트 유행이 워낙 빨라서 몇 달만 지나도 줄이 싹 빠지더라고요.",
+        "en": "Dessert crazes move so fast in Seoul that after just a few months the lines completely disappear.",
+        "context": "Small Talk / Polite (-해요)"
+      },
+      {
+        "ko": "유행 타는 옷보다 오래 입을 수 있는 클래식한 스타일이 결국 손이 자주 가.",
+        "en": "Rather than trendy clothes, classic styles you can wear for years are what I actually end up reaching for.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "일시적인 유행에 흔들리지 않는 본질적인 브랜드 가치를 지키는 것이 중요합니다.",
+        "en": "It is important to protect core brand values that aren't swayed by passing fads.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-074",
+    "korean": "관심사",
+    "pos": "Noun",
+    "english": "area of interest, personal interest",
+    "nuance": "Polite, intelligent word for discovering common ground with new acquaintances, colleagues, or dates (공통 관심사 = shared interests).",
+    "sentences": [
+      {
+        "ko": "공통 관심사가 와인이랑 건축이라서 처음 뵀는데도 대화가 끊기지 않았어요.",
+        "en": "Because we shared interests in wine and architecture, the conversation never slowed down even though we had just met.",
+        "context": "Small Talk / Polite (-해요)"
+      },
+      {
+        "ko": "요즘 네 최대 관심사가 뭐야? 최근엔 또 어디에 꽂혔어?",
+        "en": "What's your biggest interest these days? What have you been hooked on lately?",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "업무 외에 서로의 관심사를 나누다 보면 협업할 때도 훨씬 유연해집니다.",
+        "en": "Sharing personal interests outside of work makes collaborating much smoother as well.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-075",
+    "korean": "취미 생활",
+    "pos": "Noun",
+    "english": "hobby life, pursuing hobbies",
+    "nuance": "More natural in adult Korean than plain 취미 when talking about dedicating real time and joy to golf, photography, cooking, ceramics, or music.",
+    "sentences": [
+      {
+        "ko": "일만 하다 보면 쉽게 지쳐서 주말엔 꼭 취미 생활에 시간을 쓰려고 해요.",
+        "en": "If you only work, it's easy to burn out, so I make sure to dedicate time to my hobbies on weekends.",
+        "context": "Small Talk / Polite (-해요)"
+      },
+      {
+        "ko": "나이 들수록 혼자서도 꾸준히 즐길 수 있는 취미 생활 하나는 있어야 해.",
+        "en": "The older you get, the more important it is to have at least one hobby you can consistently enjoy on your own.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "임직원들의 건강한 취미 생활을 지원하기 위해 사내 동호회 활동비를 확대했습니다.",
+        "en": "We expanded subsidies for company clubs to support employees' healthy hobby pursuits.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-076",
+    "korean": "원데이 클래스",
+    "pos": "Noun",
+    "english": "one-day workshop, single-session class",
+    "nuance": "Hugely popular in Seoul for trying out pottery, coffee cupping, leathercraft, whisky blending, or flower arranging on a weekend without a long-term commitment.",
+    "sentences": [
+      {
+        "ko": "지난 토요일에 성수동 공방에서 가죽 지갑 만드는 원데이 클래스를 들어봤어요.",
+        "en": "Last Saturday I took a one-day workshop at a studio in Seongsu-dong to make a leather wallet.",
+        "context": "Weekend / Polite (-해요)"
+      },
+      {
+        "ko": "정규 반 등록하기 전에 도자기 원데이 클래스부터 가볍게 한번 해볼까?",
+        "en": "Before signing up for a full course, want to try a casual one-day pottery class first?",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "이번 고객 초청 프로그램은 전문 조향사와 함께하는 향수 원데이 클래스로 구성했습니다.",
+        "en": "This client invitation program features a one-day perfume workshop led by a professional perfumer.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-077",
+    "korean": "자기계발",
+    "pos": "Noun",
+    "english": "self-development, personal growth",
+    "nuance": "Notice the spelling 계발 (developing one's potential/skills), not 개발; widely used by driven adults learning languages, taking executive courses, or cultivating new disciplines.",
+    "sentences": [
+      {
+        "ko": "아침에 한 시간 일찍 일어나서 외국어 공부하며 자기계발 시간을 갖고 있어요.",
+        "en": "I wake up an hour early to study a foreign language and carve out time for self-development.",
+        "context": "Small Talk / Polite (-해요)"
+      },
+      {
+        "ko": "주말까지 너무 자기계발에 매달리지 말고 가끔은 아무것도 안 하고 좀 쉬어.",
+        "en": "Don't push yourself too hard on self-improvement even on weekends—just do nothing and rest sometimes.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "구성원들의 지속적인 자기계발을 장려하기 위해 도서 구입비와 강좌 수강료를 지원합니다.",
+        "en": "To encourage continuous personal growth among staff, we subsidize book purchases and course tuition.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-078",
+    "korean": "주말 계획",
+    "pos": "Noun",
+    "english": "weekend plans",
+    "nuance": "The friendliest Friday afternoon icebreaker in Seoul offices and coffee chats—warm, low-pressure, and universally natural.",
+    "sentences": [
+      {
+        "ko": "벌써 금요일 오후네요, 이번 주말 계획은 어떻게 되세요?",
+        "en": "It's Friday afternoon already—what are your plans for this weekend?",
+        "context": "Small Talk / Polite (-해요)"
+      },
+      {
+        "ko": "이번 주말 계획 별거 없으면 토요일 저녁에 한잔할래?",
+        "en": "If you don't have much planned this weekend, want to grab a drink Saturday evening?",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "날씨가 무척 화창하다고 하니 즐거운 주말 계획 세우시길 바랍니다.",
+        "en": "They say the weather will be very sunny, so I hope you make enjoyable weekend plans.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-079",
+    "korean": "방콕하다",
+    "pos": "Verb",
+    "english": "to stay in, lounge at home (play on 방 'room' + 콕 'tucked in')",
+    "nuance": "A witty Korean pun on Bangkok (방콕) meaning happily hunkering down at home all weekend—used affectionately by adults of all ages.",
+    "sentences": [
+      {
+        "ko": "이번 주는 출장이 잦아서 주말에는 어디 안 나가고 그냥 방콕하려고요.",
+        "en": "I had a lot of business trips this week, so this weekend I'm not going anywhere—just staying in.",
+        "context": "Weekend / Polite (-해요)"
+      },
+      {
+        "ko": "날씨도 궂은데 억지로 나가지 말고 집에서 영화 보면서 방콕해.",
+        "en": "The weather's gloomy anyway—don't force yourself to go out, just stay in and watch movies at home.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "연휴 동안 멀리 떠나기보다 집에서 조용히 방콕하며 휴식을 취했습니다.",
+        "en": "Rather than traveling far over the holiday, I stayed home quietly and got some rest.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-080",
+    "korean": "늘어지다",
+    "pos": "Verb",
+    "english": "to lounge lazily, sprawl out, unwind completely",
+    "nuance": "Describes letting go of all tension—sprawling on the sofa on a slow Sunday afternoon with no agenda (소파에 늘어지다 / 푹 늘어지다); also means a meeting dragging on.",
+    "sentences": [
+      {
+        "ko": "일요일 오후에 음악 틀어놓고 소파에 푹 늘어져 있는 게 제일 행복해요.",
+        "en": "Putting on music and lounging completely relaxed on the sofa on a Sunday afternoon is pure bliss.",
+        "context": "Weekend / Polite (-해요)"
+      },
+      {
+        "ko": "오전엔 운동 빡세게 하고 오후엔 집에서 실컷 늘어져 있으려고.",
+        "en": "I'm going to work out hard in the morning and then just lounge around at home all afternoon.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "긴장이 풀려서 잠시 늘어지기 쉬운 연휴 직후일수록 일정을 꼼꼼히 챙겨야 합니다.",
+        "en": "Right after a holiday, when it's easy to lose momentum as the tension drops, we need to manage our schedule carefully.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  }
+]

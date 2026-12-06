@@ -1,0 +1,1922 @@
+[
+  {
+    "id": "sports-001",
+    "korean": "체력",
+    "pos": "Noun",
+    "english": "Physical stamina, fitness",
+    "nuance": "Overall bodily energy and physical reserves needed to get through demanding workouts or long workweeks",
+    "sentences": [
+      {
+        "ko": "쉰이 넘으니까 결국 일도 운동도 기본 체력이 바탕이 돼야 하더라고요.",
+        "en": "Once you're past fifty, you realize both work and sports ultimately come down to basic stamina.",
+        "context": "Sports / Polite (-해요)"
+      },
+      {
+        "ko": "요즘 한강에서 꾸준히 뛰었더니 주말 테니스 칠 때 체력이 훨씬 덜 떨어져.",
+        "en": "Since I've been running steadily along the Han River lately, my stamina drops off way less during weekend tennis.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "장기 해외 출장이 잡혀 있어서 평소보다 체력 관리에 더 신경 쓰고 있습니다.",
+        "en": "I have a long overseas business trip coming up, so I am paying closer attention to managing my stamina than usual.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-002",
+    "korean": "지구력",
+    "pos": "Noun",
+    "english": "Endurance, staying power",
+    "nuance": "The capacity to sustain steady effort over long durations without fading, both physically and professionally",
+    "sentences": [
+      {
+        "ko": "하프 마라톤을 완주하려면 초반 속도보다 끝까지 버티는 지구력이 중요해요.",
+        "en": "To finish a half marathon, endurance to hold out until the end matters more than early speed.",
+        "context": "Running / Polite (-해요)"
+      },
+      {
+        "ko": "예전엔 단거리 위주였는데 요즘은 청계산 오르면서 지구력을 키우고 있어.",
+        "en": "I used to focus on short bursts, but lately I'm building endurance by hiking Mount Cheonggye.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "신규 시장 개척은 단기 승부가 아니라 조직의 지구력이 필요한 싸움입니다.",
+        "en": "Breaking into a new market isn't a sprint; it's a contest that demands organizational endurance.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-003",
+    "korean": "순발력",
+    "pos": "Noun",
+    "english": "Agility, quick reflexes, explosiveness",
+    "nuance": "Rapid physical reaction or mental quickness in responding to sudden changes in play or conversation",
+    "sentences": [
+      {
+        "ko": "테니스 복식에서는 네트 앞에서 공을 처리하는 순발력이 승패를 갈라요.",
+        "en": "In tennis doubles, quick reflexes at the net decide the match.",
+        "context": "Sports / Polite (-해요)"
+      },
+      {
+        "ko": "오늘 배드민턴 동호회에서 상대 드롭샷을 받아내는 순발력이 꽤 좋았어.",
+        "en": "Your reflexes picking up the opponent's drop shots at the badminton club today were really sharp.",
+        "context": "Club / Casual (-해)"
+      },
+      {
+        "ko": "예상치 못한 질의응답에서도 당황하지 않고 대응하는 순발력이 돋보였습니다.",
+        "en": "Your quick thinking in handling unexpected Q&A without getting flustered really stood out.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-004",
+    "korean": "유연성",
+    "pos": "Noun",
+    "english": "Flexibility, suppleness",
+    "nuance": "Joint and muscle range of motion in athletics, as well as adaptability in leadership and negotiations",
+    "sentences": [
+      {
+        "ko": "골프 비거리를 늘리려면 힘만 키울 게 아니라 어깨와 고관절 유연성을 같이 길러야 해요.",
+        "en": "To add driving distance in golf, you shouldn't just build strength; you also need shoulder and hip flexibility.",
+        "context": "Golf / Polite (-해요)"
+      },
+      {
+        "ko": "아침마다 요가 매트 펴고 15분씩 움직였더니 허리 유연성이 확실히 좋아졌네.",
+        "en": "Rolling out the yoga mat for fifteen minutes every morning has noticeably improved my lower-back flexibility.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "시장 변동성이 큰 시기일수록 의사결정 과정에 유연성을 유지해야 합니다.",
+        "en": "In periods of high market volatility, we must maintain flexibility in our decision-making process.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-005",
+    "korean": "근력",
+    "pos": "Noun",
+    "english": "Muscular strength",
+    "nuance": "Raw physical strength of muscles, frequently discussed in the context of healthy aging and joint protection",
+    "sentences": [
+      {
+        "ko": "무릎 연골을 보호하려면 허벅지 앞쪽 근력을 꾸준히 유지하는 게 제일 좋아요.",
+        "en": "To protect your knee cartilage, consistently maintaining your front thigh strength is the best thing you can do.",
+        "context": "Gym / Polite (-해요)"
+      },
+      {
+        "ko": "몇 주 운동 쉬었다고 이렇게 근력이 빠진 느낌이 드네.",
+        "en": "Just taking a few weeks off from working out makes it feel like I've already lost strength.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "건강검진 결과를 보고 올해부터는 유산소와 함께 기초 근력을 강화하기로 했습니다.",
+        "en": "After reviewing my health checkup results, I decided to build foundational muscular strength alongside cardio starting this year.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-006",
+    "korean": "자세",
+    "pos": "Noun",
+    "english": "Posture, stance, attitude",
+    "nuance": "Refers both to physical alignment during exercise and to one's fundamental mindset or approach to work",
+    "sentences": [
+      {
+        "ko": "무게를 올리기 전에 먼저 거울을 보면서 스쿼트 자세부터 정확히 잡으셔야 해요.",
+        "en": "Before adding weight, you need to check the mirror and lock in your squat posture first.",
+        "context": "Coaching / Polite (-해요)"
+      },
+      {
+        "ko": "하루 종일 모니터 보고 앉아 있다 보니까 어깨가 말려서 자세가 많이 무너졌어.",
+        "en": "Sitting in front of a monitor all day has rounded my shoulders and ruined my posture.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "어떤 파트너와 협상하든 먼저 경청하는 자세가 신뢰의 출발점입니다.",
+        "en": "No matter which partner you're negotiating with, an attitude of listening first is the starting point of trust.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-007",
+    "korean": "폼",
+    "pos": "Noun",
+    "english": "Form, athletic mechanics",
+    "nuance": "Loanword for technical execution or current level of play; very common in golf, tennis, running, and soccer",
+    "sentences": [
+      {
+        "ko": "어제 레슨에서 백핸드 폼을 영상으로 찍어 봤는데 손목이 너무 빨리 풀리더라고요.",
+        "en": "I filmed my backhand form during yesterday's lesson and noticed my wrist was releasing too early.",
+        "context": "Sports / Polite (-해요)"
+      },
+      {
+        "ko": "요즘 주 3회 연습장 나간다더니 드라이버 폼이 완전히 살아났어.",
+        "en": "You weren't kidding about hitting the driving range three times a week—your driver form is completely back.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "상반기 실적 부진을 털어내고 팀 전체의 업무 폼이 빠르게 올라오고 있습니다.",
+        "en": "Having shaken off the sluggish first half, the entire team's operational form is rapidly picking up.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-008",
+    "korean": "호흡",
+    "pos": "Noun",
+    "english": "Breathing, rhythm, chemistry",
+    "nuance": "Literal breath control during exertion, or the intuitive sync between teammates or business collaborators",
+    "sentences": [
+      {
+        "ko": "오르막 구간에서는 발걸음보다 호흡을 일정하게 유지하는 데 집중해 보세요.",
+        "en": "On uphill stretches, try focusing on keeping your breathing steady rather than your footwork.",
+        "context": "Coaching / Polite (-해요)"
+      },
+      {
+        "ko": "수영할 때 자유형 호흡이 아직 왼쪽으로만 편해서 양쪽 연습을 좀 해야 해.",
+        "en": "When I swim freestyle, breathing only feels comfortable on my left side, so I need to practice both sides.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "실무진과 경영진 사이의 호흡이 잘 맞아서 이번 개편이 매끄럽게 진행되었습니다.",
+        "en": "Because the working-level staff and executives were well in sync, this restructuring went smoothly.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-009",
+    "korean": "페이스",
+    "pos": "Noun",
+    "english": "Pace, tempo",
+    "nuance": "Speed or cadence maintained across a race, match, or long-term project; often paired with 유지하다 or 말리다",
+    "sentences": [
+      {
+        "ko": "오늘 양재천 러닝은 킬로미터당 5분 40초 페이스로 편하게 뛰어 볼게요.",
+        "en": "For today's Yangjaecheon run, I'll take it easy at a 5:40 per kilometer pace.",
+        "context": "Running / Polite (-해요)"
+      },
+      {
+        "ko": "상대 선수가 계속 템포를 끊어서 초반에 내 페이스를 좀 잃었어.",
+        "en": "My opponent kept breaking the tempo, so I lost my pace a bit early on.",
+        "context": "Club / Casual (-해)"
+      },
+      {
+        "ko": "초반 성과에 들뜨지 않고 연말까지 안정적인 페이스를 유지하는 것이 관건입니다.",
+        "en": "The key is not getting carried away by early results and maintaining a steady pace through year-end.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-010",
+    "korean": "워밍업",
+    "pos": "Noun",
+    "english": "Warm-up",
+    "nuance": "Light preparatory movement before intense play or training to raise body temperature and prevent injury",
+    "sentences": [
+      {
+        "ko": "겨울철 이른 아침 라운딩 때는 티오프 전에 최소 15분은 워밍업을 하셔야 해요.",
+        "en": "For early-morning winter golf rounds, you need to warm up for at least fifteen minutes before tee-off.",
+        "context": "Golf / Polite (-해요)"
+      },
+      {
+        "ko": "오늘은 코트가 좀 차가우니까 가볍게 조깅하면서 워밍업부터 충분히 하자.",
+        "en": "The court's a bit cold today, so let's jog lightly and get a thorough warm-up first.",
+        "context": "Club / Casual (-해)"
+      },
+      {
+        "ko": "본격적인 전략 워크숍에 앞서 가벼운 브레인스토밍으로 워밍업을 진행하겠습니다.",
+        "en": "Before the main strategy workshop, we'll do a light brainstorming session as a warm-up.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-011",
+    "korean": "스트레칭",
+    "pos": "Noun",
+    "english": "Stretching",
+    "nuance": "Lengthening tight muscles before or after exercise, or loosening up stiffness at the office",
+    "sentences": [
+      {
+        "ko": "러닝 끝나고 종아리랑 햄스트링 스트레칭을 빼먹으면 다음 날 다리가 엄청 뻐근해요.",
+        "en": "If I skip calf and hamstring stretching after a run, my legs feel super stiff the next day.",
+        "context": "Running / Polite (-해요)"
+      },
+      {
+        "ko": "자기 전에 폼롤러로 등 풀고 스트레칭 좀 하고 자면 아침에 훨씬 가벼워.",
+        "en": "If you roll out your back with a foam roller and stretch before bed, you feel way lighter in the morning.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "장시간 비행 후 도착하자마자 호텔 방에서 스트레칭으로 피로를 풀었습니다.",
+        "en": "Right after arriving from the long flight, I relieved the fatigue by stretching in my hotel room.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-012",
+    "korean": "쿨다운",
+    "pos": "Noun",
+    "english": "Cool-down",
+    "nuance": "Gradual tapering of intensity after vigorous exercise so heart rate and muscles recover cleanly",
+    "sentences": [
+      {
+        "ko": "인터벌 훈련을 마친 뒤에는 바로 앉지 말고 10분 정도 천천히 걸으며 쿨다운을 해 주세요.",
+        "en": "After finishing interval training, don't sit right down—walk slowly for about ten minutes to cool down.",
+        "context": "Coaching / Polite (-해요)"
+      },
+      {
+        "ko": "오늘 경기 끝나고 쿨다운을 제대로 했더니 확실히 숨이 빨리 가라앉네.",
+        "en": "Doing a proper cool-down after today's match really brought my breathing back down fast.",
+        "context": "Club / Casual (-해)"
+      },
+      {
+        "ko": "치열한 협상이 끝난 뒤에는 서로 감정을 정리할 수 있는 쿨다운 시간이 필요합니다.",
+        "en": "After an intense negotiation wraps up, both sides need a cool-down period to settle emotions.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-013",
+    "korean": "컨디션 조절",
+    "pos": "Phrase",
+    "english": "Conditioning, managing one's peak form",
+    "nuance": "Calibrating sleep, diet, workload, and training intensity ahead of an important match or business event",
+    "sentences": [
+      {
+        "ko": "일요일 마라톤 대회를 앞두고 있어서 이번 주에는 술 약속을 다 미루고 컨디션 조절 중이에요.",
+        "en": "With Sunday's marathon coming up, I pushed back all my drinking plans this week to manage my conditioning.",
+        "context": "Running / Polite (-해요)"
+      },
+      {
+        "ko": "중요한 토너먼트 전날엔 무리하게 연습하지 말고 일찍 자면서 컨디션 조절해.",
+        "en": "The night before a big tournament, don't over-practice—get to bed early and keep yourself in top shape.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "다음 주 투자자 설명회가 예정되어 있어 주말 동안 충분한 휴식으로 컨디션 조절을 할 계획입니다.",
+        "en": "With next week's investor briefing scheduled, I plan to get plenty of rest over the weekend to stay in peak condition.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-014",
+    "korean": "코칭",
+    "pos": "Noun",
+    "english": "Coaching",
+    "nuance": "Structured guidance to draw out better performance—widely used in both athletics and executive leadership",
+    "sentences": [
+      {
+        "ko": "혼자 연습할 땐 몰랐는데 원포인트 코칭을 한 번 받으니까 스윙 궤도가 바로 잡히네요.",
+        "en": "I couldn't tell when practicing alone, but after one targeted coaching session, my swing path straightened right out.",
+        "context": "Golf / Polite (-네요)"
+      },
+      {
+        "ko": "우리 테니스 모임 초보자들한테 주말마다 재능 기부로 코칭 좀 해 주고 있어.",
+        "en": "I've been doing some volunteer coaching on weekends for the beginners in our tennis group.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "일방적인 지시보다는 팀원 스스로 해답을 찾도록 돕는 리더십 코칭을 지향합니다.",
+        "en": "Rather than one-way directives, I aim for leadership coaching that helps team members find answers themselves.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-015",
+    "korean": "지도하다",
+    "pos": "Verb",
+    "english": "To instruct, coach, guide",
+    "nuance": "Slightly more formal than 코칭하다; emphasizes teaching fundamentals, guiding a squad, or mentoring juniors",
+    "sentences": [
+      {
+        "ko": "선수 출신 코치님이 기본기부터 차분하게 지도해 주셔서 믿음이 가요.",
+        "en": "The former pro coach teaches calmly from the fundamentals up, which inspires real confidence.",
+        "context": "Sports / Polite (-해요)"
+      },
+      {
+        "ko": "신입 회원들이 다치지 않게 스트레칭이랑 그립 잡는 법부터 하나씩 지도했어.",
+        "en": "I walked the new club members through stretching and grip fundamentals one by one so they wouldn't get hurt.",
+        "context": "Club / Casual (-해)"
+      },
+      {
+        "ko": "새로 합류한 팀장들이 현장 업무에 빠르게 적응할 수 있도록 직접 지도하고 있습니다.",
+        "en": "I am personally mentoring the newly joined team leads so they can adapt quickly to operations.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-016",
+    "korean": "피드백",
+    "pos": "Noun",
+    "english": "Feedback",
+    "nuance": "Actionable observation given after watching a rep, match, or presentation so the person can adjust immediately",
+    "sentences": [
+      {
+        "ko": "동작을 지적할 때는 한 번에 여러 개 말하지 말고 핵심 피드백 하나만 주는 게 효과적이에요.",
+        "en": "When correcting form, it's more effective to give just one key piece of feedback rather than listing several at once.",
+        "context": "Coaching / Polite (-해요)"
+      },
+      {
+        "ko": "방금 친 세컨드 서브 어땠는지 솔직하게 피드백 좀 해 줘.",
+        "en": "Give me honest feedback on how that second serve I just hit looked.",
+        "context": "Club / Casual (-해)"
+      },
+      {
+        "ko": "고객사로부터 받은 피드백을 정리해 다음 주 제품 개선 회의에 반영하겠습니다.",
+        "en": "I will compile the feedback received from the client and incorporate it into next week's product improvement meeting.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-017",
+    "korean": "전술",
+    "pos": "Noun",
+    "english": "Tactics",
+    "nuance": "Concrete, situational plays or adjustments used during a specific match or negotiation round",
+    "sentences": [
+      {
+        "ko": "상대가 백핸드에 약점이 보여서 2세트부터는 그쪽을 집중 공략하는 전술로 바꿨어요.",
+        "en": "Since the opponent showed weakness on their backhand, I switched tactics in the second set to target that side.",
+        "context": "Sports / Polite (-해요)"
+      },
+      {
+        "ko": "우리 조기축구팀이 오늘은 수비 라인을 살짝 내리는 전술이 아주 잘 먹혔어.",
+        "en": "Dropping the defensive line slightly worked really well as a tactic for our weekend soccer team today.",
+        "context": "Club / Casual (-해)"
+      },
+      {
+        "ko": "큰 방향은 유지하되 현장 상황에 맞게 영업 전술을 유연하게 조정하고 있습니다.",
+        "en": "We are keeping the broader direction intact while flexibly adjusting our sales tactics to fit field conditions.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-018",
+    "korean": "전략",
+    "pos": "Noun",
+    "english": "Strategy",
+    "nuance": "High-level game plan covering an entire tournament, race course, or multi-year corporate direction",
+    "sentences": [
+      {
+        "ko": "코스가 좁은 골프장에서는 드라이버만 고집하지 말고 안전하게 끊어 가는 전략이 필요해요.",
+        "en": "On a narrow golf course, you need a strategy of laying up safely instead of stubbornly pulling out the driver.",
+        "context": "Golf / Polite (-해요)"
+      },
+      {
+        "ko": "전반에 체력을 아껴 두고 후반에 승부를 거는 전략으로 이번 마라톤을 준비했어.",
+        "en": "I prepared for this marathon with a strategy of conserving energy in the first half and pushing in the second.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "내년도 아시아 시장 확장 전략을 확정하기 위해 임원 워크숍을 열 예정입니다.",
+        "en": "We plan to hold an executive workshop to finalize next year's Asian market expansion strategy.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-019",
+    "korean": "포지션",
+    "pos": "Noun",
+    "english": "Position, role",
+    "nuance": "Assigned spot on a court or field, and equally common in business for job roles or market positioning",
+    "sentences": [
+      {
+        "ko": "복식 경기에서는 공을 친 직후에 바로 다음 포지션으로 이동하는 습관이 중요해요.",
+        "en": "In doubles, getting into the habit of moving into your next position right after hitting the ball is crucial.",
+        "context": "Coaching / Polite (-해요)"
+      },
+      {
+        "ko": "예전엔 공격수만 고집했는데 요즘은 미드필더 포지션에서 경기 조율하는 재미가 쏠쏠해.",
+        "en": "I used to insist on playing forward, but lately controlling the game from the midfielder position is really fun.",
+        "context": "Club / Casual (-해)"
+      },
+      {
+        "ko": "신설되는 글로벌 사업 총괄 포지션에 적합한 후보자를 신중히 검토하고 있습니다.",
+        "en": "We are carefully reviewing suitable candidates for the newly created Head of Global Business position.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-020",
+    "korean": "팀워크",
+    "pos": "Noun",
+    "english": "Teamwork",
+    "nuance": "Seamless coordination and mutual backing among players or colleagues working toward a shared goal",
+    "sentences": [
+      {
+        "ko": "개인 기량이 조금 부족해도 팀워크가 탄탄하면 강팀 상대로도 충분히 해 볼 만해요.",
+        "en": "Even if individual skill is slightly lacking, solid teamwork gives you a real shot against strong teams.",
+        "context": "Sports / Polite (-해요)"
+      },
+      {
+        "ko": "오늘 스크린골프 포섬 매치는 둘이 팀워크가 너무 잘 맞아서 웃으면서 쳤어.",
+        "en": "Our teamwork in today's screen-golf foursome clicked so well that we were laughing the whole round.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "촉박한 일정 속에서도 부서 간 뛰어난 팀워크 덕분에 기한 내에 납품을 마쳤습니다.",
+        "en": "Even under a tight schedule, outstanding interdepartmental teamwork allowed us to complete delivery on time.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-021",
+    "korean": "호흡을 맞추다",
+    "pos": "Phrase",
+    "english": "To get in sync, coordinate smoothly",
+    "nuance": "Actively practicing or working together until timing, cues, and expectations flow naturally without words",
+    "sentences": [
+      {
+        "ko": "대회 전까지 새 복식 파트너와 최소 세 번은 미리 만나서 호흡을 맞춰 보려고요.",
+        "en": "Before the tournament, I'm planning to meet my new doubles partner at least three times to get in sync.",
+        "context": "Sports / Polite (-해요)"
+      },
+      {
+        "ko": "몇 년 동안 같이 뛰어 본 사이라 눈빛만 봐도 금방 호흡을 맞출 수 있어.",
+        "en": "We've played together for years, so we can sync up right away with just a glance.",
+        "context": "Club / Casual (-해)"
+      },
+      {
+        "ko": "새로 선임된 해외 지사장님과 초기부터 긴밀하게 호흡을 맞추고 있습니다.",
+        "en": "I have been working closely in sync with the newly appointed overseas branch director from the start.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-022",
+    "korean": "승부욕",
+    "pos": "Noun",
+    "english": "Competitive spirit, drive to win",
+    "nuance": "Strong inner desire to win; can be admirable motivation or humorous when someone gets overly serious in a casual match",
+    "sentences": [
+      {
+        "ko": "평소에는 온화한 분인데 골프장만 나가면 은근히 승부욕이 강하시더라고요.",
+        "en": "He's normally so mild-mannered, yet the moment he steps on the golf course, he turns out to be quietly competitive.",
+        "context": "Golf / Polite (-해요)"
+      },
+      {
+        "ko": "친선 경기라고 해 놓고 막상 점수 차 벌어지니까 승부욕이 확 올라오네.",
+        "en": "We called it a friendly match, yet the second the score opens up, my competitive streak kicks right in.",
+        "context": "Club / Casual (-해)"
+      },
+      {
+        "ko": "건전한 승부욕은 조직의 성장 동력이 되지만, 무리한 경쟁은 경계해야 합니다.",
+        "en": "A healthy competitive spirit drives organizational growth, though we must guard against reckless rivalry.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-023",
+    "korean": "집중력",
+    "pos": "Noun",
+    "english": "Concentration, focus",
+    "nuance": "Sustained mental sharpness, especially critical in clutch moments like short putts, tiebreaks, or final negotiations",
+    "sentences": [
+      {
+        "ko": "후반 16번 홀부터는 체력이 떨어지면서 퍼팅 집중력이 흔들리기 쉬워요.",
+        "en": "From the 16th hole onward, as stamina dips, it's easy for your putting concentration to waver.",
+        "context": "Golf / Polite (-해요)"
+      },
+      {
+        "ko": "오늘 타이브레이크에서 끝까지 집중력을 잃지 않은 게 진짜 대단했어.",
+        "en": "Not losing focus all the way through today's tiebreak was genuinely impressive.",
+        "context": "Club / Casual (-해)"
+      },
+      {
+        "ko": "마감 직전일수록 사소한 실수가 나오지 않도록 높은 집중력을 유지해 주시기 바랍니다.",
+        "en": "The closer we get to the deadline, the more important it is to maintain sharp focus so small errors don't slip through.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-024",
+    "korean": "멘탈",
+    "pos": "Noun",
+    "english": "Mental game, composure, mindset",
+    "nuance": "Everyday Korean loanword for psychological resilience under pressure (멘탈 관리, 멘탈이 흔들리다)",
+    "sentences": [
+      {
+        "ko": "골프는 결국 스윙 기술 반, 실수한 뒤에 버티는 멘탈 반인 것 같아요.",
+        "en": "Golf really seems to be half swing technique and half mental composure after making a mistake.",
+        "context": "Golf / Polite (-해요)"
+      },
+      {
+        "ko": "연속으로 더블 폴트 나오니까 순간 멘탈이 확 흔들리더라.",
+        "en": "Hitting back-to-back double faults shook my mental game in an instant.",
+        "context": "Club / Casual (-해)"
+      },
+      {
+        "ko": "위기 상황에서 리더의 흔들리지 않는 멘탈이 팀 전체에 큰 안정감을 줍니다.",
+        "en": "In a crisis, a leader's steady composure gives the entire team a tremendous sense of stability.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-025",
+    "korean": "슬럼프",
+    "pos": "Noun",
+    "english": "Slump, dry spell",
+    "nuance": "A frustrating stretch where normal performance suddenly disappears despite continued effort",
+    "sentences": [
+      {
+        "ko": "슬럼프가 올 때는 억지로 공을 많이 치기보다 며칠 채를 내려놓고 쉬는 것도 방법이에요.",
+        "en": "When you hit a slump, putting the clubs down for a few days instead of forcing extra practice can be the answer.",
+        "context": "Coaching / Polite (-해요)"
+      },
+      {
+        "ko": "요즘 포핸드 감이 영 안 잡혀서 짧은 슬럼프에 빠진 기분이야.",
+        "en": "I just can't find the feel on my forehand lately—it feels like I'm in a mini slump.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "일시적인 실적 슬럼프를 극복하기 위해 기본 프로세스부터 다시 점검하고 있습니다.",
+        "en": "To overcome a temporary performance slump, we are reviewing everything starting from our core processes.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-026",
+    "korean": "부상",
+    "pos": "Noun",
+    "english": "Injury",
+    "nuance": "Physical injury sustained during athletics or activity; in adult sports, avoiding injury is the top priority",
+    "sentences": [
+      {
+        "ko": "아마추어 운동에서는 기록 욕심보다 부상 없이 오래 즐기는 게 최우선이에요.",
+        "en": "In amateur sports, enjoying it long-term without injury comes ahead of chasing records.",
+        "context": "Sports / Polite (-해요)"
+      },
+      {
+        "ko": "작년에 발목 부상 한 번 겪고 나서는 빗길 러닝은 아예 안 해.",
+        "en": "After dealing with an ankle injury last year, I don't run on wet roads at all anymore.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "현장 작업 중 단 한 건의 부상도 발생하지 않도록 안전 기준을 강화했습니다.",
+        "en": "We strengthened safety standards so that not a single injury occurs during on-site operations.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-027",
+    "korean": "예방하다",
+    "pos": "Verb",
+    "english": "To prevent",
+    "nuance": "Taking proactive measures in advance to avoid injuries, muscle tears, or business risks",
+    "sentences": [
+      {
+        "ko": "테니스 엘보를 예방하려면 라켓 줄 장력을 자기 힘에 맞게 조절하는 게 좋아요.",
+        "en": "To prevent tennis elbow, it helps to adjust your racket string tension to match your strength.",
+        "context": "Coaching / Polite (-해요)"
+      },
+      {
+        "ko": "겨울 산행 갈 땐 아이젠 챙겨서 미끄럼 사고부터 예방해야지.",
+        "en": "When going on a winter hike, you've got to pack crampons to prevent slipping accidents first.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "사전 리스크 점검을 통해 계약 분쟁을 미연에 예방하는 것이 법무팀의 핵심 역할입니다.",
+        "en": "Preventing contract disputes before they arise through proactive risk checks is the legal team's core role.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-028",
+    "korean": "테이핑",
+    "pos": "Noun",
+    "english": "Athletic taping",
+    "nuance": "Applying kinesiology or sports tape to stabilize joints, relieve tension, and protect vulnerable areas",
+    "sentences": [
+      {
+        "ko": "오른쪽 무릎이 약간 불안할 때는 뛰기 전에 미리 테이핑을 하고 나가요.",
+        "en": "When my right knee feels slightly unstable, I tape it up before heading out for a run.",
+        "context": "Running / Polite (-해요)"
+      },
+      {
+        "ko": "물리치료사한테 배운 대로 발목 테이핑을 했더니 코트에서 방향 전환할 때 훨씬 든든해.",
+        "en": "Taping my ankle the way the physical therapist showed me makes changing directions on the court feel much more secure.",
+        "context": "Club / Casual (-해)"
+      },
+      {
+        "ko": "마라톤 대회 현장 부스에서 참가자들을 위한 무료 테이핑 서비스를 운영했습니다.",
+        "en": "We operated a complimentary athletic taping booth on-site for marathon participants.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-029",
+    "korean": "재활",
+    "pos": "Noun",
+    "english": "Rehabilitation, rehab",
+    "nuance": "Structured recovery training after an injury or surgery to restore full range of motion and strength",
+    "sentences": [
+      {
+        "ko": "어깨 회전근개 통증 때문에 요즘은 골프를 쉬고 재활 운동에 집중하고 있어요.",
+        "en": "Because of rotator cuff pain in my shoulder, I'm taking a break from golf and focusing on rehab exercises.",
+        "context": "Sports / Polite (-해요)"
+      },
+      {
+        "ko": "급하게 복귀했다가 다시 다치는 사람이 많으니까 재활은 꼭 끝까지 마무리해.",
+        "en": "Plenty of people rush back and get hurt again, so make sure you see your rehab all the way through.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "전문 재활 센터와 제휴해 임직원 근골격계 회복 지원 프로그램을 도입했습니다.",
+        "en": "We partnered with a specialized rehab center to introduce a musculoskeletal recovery program for employees.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-030",
+    "korean": "오버페이스",
+    "pos": "Noun",
+    "english": "Overpacing, going out too fast",
+    "nuance": "Burning too much energy early in a race, workout, or project and crashing later",
+    "sentences": [
+      {
+        "ko": "대회 분위기에 휩쓸려서 초반 5킬로미터에 오버페이스하면 후반에 꼭 탈이 나요.",
+        "en": "If you get swept up in the race atmosphere and overpace the first 5K, you always pay for it later.",
+        "context": "Running / Polite (-해요)"
+      },
+      {
+        "ko": "오늘 PT 첫날부터 의욕이 앞서서 오버페이스했더니 집에 와서 꼼짝도 못 하겠어.",
+        "en": "I got overeager and overdid it on my very first personal training session, and now I can barely move at home.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "신규 프로젝트 초기에 인력이 오버페이스하지 않도록 업무 강도를 조절하고 있습니다.",
+        "en": "We are moderating the workload so our staff don't burn out by overpacing early in the new project.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-031",
+    "korean": "한계",
+    "pos": "Noun",
+    "english": "Limit, threshold",
+    "nuance": "The edge of one's physical stamina, technical capability, or an existing system's capacity",
+    "sentences": [
+      {
+        "ko": "숨이 턱 끝까지 차올라 한계에 다다랐을 때 한 걸음 더 내딛는 게 진짜 훈련이죠.",
+        "en": "Taking one more step when you're gasping for air and at your limit is where real training happens.",
+        "context": "Coaching / Polite (-해요)"
+      },
+      {
+        "ko": "어제 북한산 종주 코스는 솔직히 체력 한계를 제대로 시험하는 기분이었어.",
+        "en": "Yesterday's Bukhansan ridge traverse honestly felt like a real test of my physical limits.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "기존 영업 방식의 한계를 인정하고 디지털 채널 중심으로 구조를 재편하고 있습니다.",
+        "en": "Recognizing the limits of our legacy sales model, we are restructuring around digital channels.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-032",
+    "korean": "돌파하다",
+    "pos": "Verb",
+    "english": "To break through, surpass",
+    "nuance": "Pushing past a barrier, target number, plateau, or tight defensive line",
+    "sentences": [
+      {
+        "ko": "몇 달째 멈춰 있던 골프 스코어 벽을 드디어 지난 주말에 돌파했어요.",
+        "en": "I finally broke through the golf score barrier I'd been stuck on for months last weekend.",
+        "context": "Golf / Polite (-해요)"
+      },
+      {
+        "ko": "힘든 구간이 와도 리듬만 안 무너지면 정체기를 금방 돌파할 수 있어.",
+        "en": "Even when a tough stretch hits, as long as your rhythm holds, you can break through a plateau fast.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "어려운 대외 여건 속에서도 이번 분기 해외 매출이 목표치를 돌파했습니다.",
+        "en": "Despite challenging external conditions, overseas revenue surpassed our target this quarter.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-033",
+    "korean": "기록",
+    "pos": "Noun",
+    "english": "Record, personal time, score",
+    "nuance": "Measured athletic result such as race time or personal best, as well as formal documentation at work",
+    "sentences": [
+      {
+        "ko": "오늘 한강 10킬로미터 달리기에서 올여름 들어 제일 좋은 기록이 나왔어요.",
+        "en": "On today's 10K run along the Han River, I clocked my best time of the summer.",
+        "context": "Running / Polite (-해요)"
+      },
+      {
+        "ko": "기록에 너무 연연하면 운동이 숙제처럼 느껴지니까 가끔은 시계 안 보고 뛰어 봐.",
+        "en": "If you obsess too much over your time, working out starts feeling like a chore—try running without checking your watch sometimes.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "이번 분기 고객 만족도 조사에서 창사 이래 최고 기록을 달성했습니다.",
+        "en": "In this quarter's customer satisfaction survey, we achieved the highest score in company history.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-034",
+    "korean": "갱신하다",
+    "pos": "Verb",
+    "english": "To break/set a new record, renew",
+    "nuance": "Used both for surpassing a personal best in sports (기록을 갱신하다) and renewing contracts or milestones",
+    "sentences": [
+      {
+        "ko": "꾸준히 인터벌 훈련을 한 보람이 있어서 10킬로 개인 최고 기록을 2분이나 갱신했어요.",
+        "en": "All the steady interval training paid off—I beat my 10K personal best by two full minutes.",
+        "context": "Running / Polite (-해요)"
+      },
+      {
+        "ko": "이번 가을 라운딩에서 라베 기록 한 번 갱신해 보자고.",
+        "en": "Let's go set a new lifetime-best score during this fall's round of golf.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "핵심 파트너사와의 독점 공급 계약을 3년 더 갱신하기로 최종 합의했습니다.",
+        "en": "We reached a final agreement to renew our exclusive supply contract with our key partner for three more years.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-035",
+    "korean": "득점하다",
+    "pos": "Verb",
+    "english": "To score (a point or goal)",
+    "nuance": "Scoring cleanly in ball sports like tennis, soccer, basketball, or volleyball",
+    "sentences": [
+      {
+        "ko": "상대 수비가 잠시 빈 틈을 놓치지 않고 발리로 깔끔하게 득점했어요.",
+        "en": "I didn't miss the brief opening in their defense and scored cleanly with a volley.",
+        "context": "Sports / Polite (-해요)"
+      },
+      {
+        "ko": "후반 종료 직전에 코너킥 헤더로 득점했을 때 벤치가 완전히 난리 났어.",
+        "en": "When we scored on a corner-kick header right before full time, the bench went completely wild.",
+        "context": "Club / Casual (-해)"
+      },
+      {
+        "ko": "이번 입찰 평가에서 기술 완성도 항목에서 높은 점수로 득점했습니다.",
+        "en": "In this bidding evaluation, we scored high marks in the technical completeness category.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-036",
+    "korean": "실점하다",
+    "pos": "Verb",
+    "english": "To concede a point/goal, lose points",
+    "nuance": "Giving up a point or goal to the opponent—often from an unforced mistake or lapse in focus",
+    "sentences": [
+      {
+        "ko": "쉬운 공을 서둘러 처리하려다 범실로 실점한 게 제일 아쉽네요.",
+        "en": "Conceding a point on an unforced error by rushing an easy ball is what hurts the most.",
+        "context": "Sports / Polite (-네요)"
+      },
+      {
+        "ko": "전반에 한 골 먼저 실점하긴 했는데 분위기 안 처지고 잘 버텼어.",
+        "en": "We conceded a goal first in the first half, but we kept our spirits up and held strong.",
+        "context": "Club / Casual (-해)"
+      },
+      {
+        "ko": "초기 대응 지연으로 브랜드 신뢰도 면에서 불필요하게 실점한 부분이 있습니다.",
+        "en": "Due to the delayed initial response, we unnecessarily lost ground in terms of brand trust.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-037",
+    "korean": "수비",
+    "pos": "Noun",
+    "english": "Defense",
+    "nuance": "Protecting one's court, goal, or market share; emphasizes discipline, positioning, and patience",
+    "sentences": [
+      {
+        "ko": "공격이 안 풀리는 날일수록 수비를 탄탄하게 가져가야 경기 흐름을 지킬 수 있어요.",
+        "en": "On days when your offense isn't clicking, tightening up your defense is how you keep control of the match.",
+        "context": "Coaching / Polite (-해요)"
+      },
+      {
+        "ko": "오늘 상대 스매시가 워낙 강해서 수비만 하다가 다리가 다 풀렸어.",
+        "en": "Our opponents' smashes were so heavy today that my legs are jelly just from playing defense.",
+        "context": "Club / Casual (-해)"
+      },
+      {
+        "ko": "경쟁사의 저가 공세에 맞서 핵심 고객층을 지키는 수비 전략을 가동하고 있습니다.",
+        "en": "We have activated a defensive strategy to protect our core customer base against the competitor's low-price push.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-038",
+    "korean": "공격",
+    "pos": "Noun",
+    "english": "Offense, attack",
+    "nuance": "Taking the initiative to press an advantage on the court/field or aggressively entering a market",
+    "sentences": [
+      {
+        "ko": "찬스 볼이 왔을 때는 주저하지 말고 과감하게 공격으로 연결해 보세요.",
+        "en": "When a sitter comes your way, don't hesitate—turn it boldly into an attack.",
+        "context": "Coaching / Polite (-해요)"
+      },
+      {
+        "ko": "우리 팀이 후반에 측면 공격을 살리면서 경기 양상이 확 달라졌어.",
+        "en": "Once our team opened up the wing attack in the second half, the whole match changed.",
+        "context": "Club / Casual (-해)"
+      },
+      {
+        "ko": "신제품 출시와 맞춰 하반기에는 보다 적극적인 공격 마케팅을 전개할 예정입니다.",
+        "en": "Aligned with the new product launch, we plan to roll out more assertive, offensive marketing in the second half.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-039",
+    "korean": "역전하다",
+    "pos": "Verb",
+    "english": "To come from behind and win, turn the tables",
+    "nuance": "Overturning a deficit late in a match or reversing a disadvantageous business situation",
+    "sentences": [
+      {
+        "ko": "게임 스코어 2대 4로 끌려가다가 막판에 집중해서 6대 4로 역전했어요.",
+        "en": "We were trailing 2–4, then locked in at the end and came back to win 6–4.",
+        "context": "Sports / Polite (-해요)"
+      },
+      {
+        "ko": "마지막 18번 홀 버디로 동반자를 한 타 차로 역전했을 때 짜릿했지.",
+        "en": "Flipping the score by one stroke with a birdie on the 18th hole was such a rush.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "맞춤형 제안으로 최종 프레젠테이션에서 불리하던 판세를 역전했습니다.",
+        "en": "With a tailored proposal, we turned the tables on an unfavorable race during the final presentation.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-040",
+    "korean": "접전",
+    "pos": "Noun",
+    "english": "Close match, tight contest",
+    "nuance": "A neck-and-neck game or race where neither side pulls ahead until the very end",
+    "sentences": [
+      {
+        "ko": "양 팀 실력이 워낙 팽팽해서 마지막 포인트까지 손에 땀을 쥐는 접전이었어요.",
+        "en": "Both teams were so evenly matched that it was a nail-biting close match right down to the final point.",
+        "context": "Sports / Polite (-해요)"
+      },
+      {
+        "ko": "오늘 동호회 결승전은 두 시간 넘는 접전 끝에 겨우 끝났어.",
+        "en": "Today's club final only wrapped up after more than two hours of a tight battle.",
+        "context": "Club / Casual (-해)"
+      },
+      {
+        "ko": "프리미엄 가전 시장에서 주요 브랜드 간 치열한 점유율 접전이 이어지고 있습니다.",
+        "en": "A fierce, neck-and-neck battle for market share continues among major brands in the premium appliance market.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-041",
+    "korean": "완승",
+    "pos": "Noun",
+    "english": "Decisive victory, clean win",
+    "nuance": "Winning comfortably with clear command from start to finish, leaving no doubt",
+    "sentences": [
+      {
+        "ko": "오늘은 첫 서브 성공률이 높아서 한 번도 위기 없이 완승을 거뒀어요.",
+        "en": "My first-serve percentage was so high today that we cruised to a clean victory without a single scare.",
+        "context": "Sports / Polite (-해요)"
+      },
+      {
+        "ko": "우리 팀이 초반부터 완벽하게 주도권을 잡아서 깔끔하게 완승했어.",
+        "en": "Our team took complete control from the opening minutes and pulled off a decisive win.",
+        "context": "Club / Casual (-해)"
+      },
+      {
+        "ko": "철저한 사전 준비와 데이터 검증 덕분에 이번 경쟁 프레젠테이션에서 완승했습니다.",
+        "en": "Thanks to thorough preparation and data validation, we won a decisive victory in this competitive pitch.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-042",
+    "korean": "아쉽게 지다",
+    "pos": "Phrase",
+    "english": "To lose narrowly, suffer a tough loss",
+    "nuance": "Losing by a razor-thin margin after playing well; carries bittersweet regret rather than embarrassment",
+    "sentences": [
+      {
+        "ko": "타이브레이크 5대 7로 아쉽게 졌지만 경기 내용 자체는 정말 만족스러워요.",
+        "en": "We lost narrowly 5–7 in the tiebreak, but I'm genuinely happy with how we played.",
+        "context": "Sports / Polite (-해요)"
+      },
+      {
+        "ko": "마지막 퍼트 하나만 들어갔어도 이기는 건데 진짜 아쉽게 졌어.",
+        "en": "If that last putt had just dropped we would've won—that was such a tough loss.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "이번 입찰에서는 가격 조건 차이로 아쉽게 졌으나 기술 평가는 가장 높았습니다.",
+        "en": "We lost narrowly on pricing in this tender, though our technical evaluation ranked highest.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-043",
+    "korean": "무승부",
+    "pos": "Noun",
+    "english": "Draw, tie",
+    "nuance": "Ending level with neither side taking the win; also used for deadlocks in friendly wagers or negotiations",
+    "sentences": [
+      {
+        "ko": "시간제한이 있어서 5대 5 무승부로 마무리하고 다음 주에 다시 붙기로 했어요.",
+        "en": "We ran out of court time, so we ended in a 5–5 draw and agreed to play again next week.",
+        "context": "Sports / Polite (-해요)"
+      },
+      {
+        "ko": "오늘 골프 내기는 18홀까지 똑같은 타수 나와서 사이좋게 무승부로 끝냈어.",
+        "en": "Today's golf wager came out dead even through 18 holes, so we amicably called it a tie.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "양측이 한 치도 물러서지 않으면서 1차 협상은 사실상 무승부 상태로 종료되었습니다.",
+        "en": "With neither side giving an inch, the first round of negotiations effectively ended in a draw.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-044",
+    "korean": "연습 경기",
+    "pos": "Noun",
+    "english": "Practice match, scrimmage",
+    "nuance": "Informal match played to test combinations, build match sharpness, or prepare before an official tournament",
+    "sentences": [
+      {
+        "ko": "다음 달 구청장배 대회를 앞두고 토요일마다 인근 클럽과 연습 경기를 잡고 있어요.",
+        "en": "Ahead of next month's district tournament, we're scheduling practice matches with neighboring clubs every Saturday.",
+        "context": "Sports / Polite (-해요)"
+      },
+      {
+        "ko": "오늘 연습 경기에서는 승패 신경 쓰지 말고 새로 배운 슬라이스 서브를 많이 써 봐.",
+        "en": "Don't worry about winning or losing in today's scrimmage—try using that new slice serve a lot.",
+        "context": "Club / Casual (-해)"
+      },
+      {
+        "ko": "본 시연에 앞서 임원진 앞에서 연습 경기 삼아 리허설을 한 차례 진행하겠습니다.",
+        "en": "Before the main demonstration, we'll hold a rehearsal in front of the executives as a practice run.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-045",
+    "korean": "실전",
+    "pos": "Noun",
+    "english": "Real match, actual game, live execution",
+    "nuance": "Contrasted with 연습 (practice); carries the pressure, unpredictability, and stakes of the real arena",
+    "sentences": [
+      {
+        "ko": "연습장에서는 쭉쭉 잘 맞는데 필드 실전만 나가면 왜 이렇게 힘이 들어가는지 모르겠어요.",
+        "en": "I strike it cleanly at the driving range, yet I don't know why I tense up so much out on the course in a real round.",
+        "context": "Golf / Polite (-해요)"
+      },
+      {
+        "ko": "이론만 계속 파는 것보다 실전에 부딪히면서 감각을 익히는 게 훨씬 빨라.",
+        "en": "Jumping into real matches to build feel is way faster than endlessly studying theory.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "신규 시스템을 전사 도입하기 전에 일부 지점에서 실전 테스트를 먼저 거치겠습니다.",
+        "en": "Before rolling out the new system company-wide, we will run a live-environment test at select branches first.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-046",
+    "korean": "대회",
+    "pos": "Noun",
+    "english": "Tournament, competition, race",
+    "nuance": "Organized athletic event ranging from local Seoul marathon races to amateur tennis or golf tournaments",
+    "sentences": [
+      {
+        "ko": "올가을 서울 국제 마라톤 대회 참가 접수가 어제 열리자마자 바로 신청했어요.",
+        "en": "As soon as registration opened yesterday for this fall's Seoul marathon, I signed right up.",
+        "context": "Running / Polite (-해요)"
+      },
+      {
+        "ko": "올해 동호인 테니스 대회는 수준이 꽤 높아져서 예선 통과도 쉽지 않을 것 같아.",
+        "en": "The level at this year's amateur tennis tournament is so high that even clearing the qualifiers won't be easy.",
+        "context": "Club / Casual (-해)"
+      },
+      {
+        "ko": "임직원 교류를 활성화하기 위해 사내 자선 골프 대회를 정기적으로 개최하고 있습니다.",
+        "en": "To encourage camaraderie among staff, we regularly host an in-house charity golf tournament.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-047",
+    "korean": "출전하다",
+    "pos": "Verb",
+    "english": "To compete in, enter (a match/race)",
+    "nuance": "Stepping onto the roster or starting line as an official participant in a tournament or race",
+    "sentences": [
+      {
+        "ko": "이번 주말 강남구 생활체육 배드민턴 대회에 혼합 복식 부문으로 출전해요.",
+        "en": "This weekend I'm competing in the mixed doubles division at the Gangnam community badminton tournament.",
+        "context": "Sports / Polite (-해요)"
+      },
+      {
+        "ko": "작년엔 구경만 갔는데 올해는 10킬로 코스에 직접 출전해 보려고 해.",
+        "en": "Last year I only went to watch, so this year I'm going to enter the 10K course myself.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "당사 개발팀이 올해 글로벌 기술 경진대회에 한국 대표 자격으로 출전합니다.",
+        "en": "Our engineering team is competing in this year's global tech competition representing Korea.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-048",
+    "korean": "우승",
+    "pos": "Noun",
+    "english": "Championship, first place",
+    "nuance": "Taking the top spot in a tournament, league, or club outing",
+    "sentences": [
+      {
+        "ko": "창단 5년 만에 우리 테니스 클럽이 시니어부 단체전 우승을 차지했어요.",
+        "en": "Five years after founding, our tennis club finally claimed first place in the senior team event.",
+        "context": "Sports / Polite (-해요)"
+      },
+      {
+        "ko": "이번 정기 라운딩에서 신페리오 우승했으니까 저녁 회식 때 한턱내야지.",
+        "en": "You won the New Peoria flight at today's club golf outing, so you've got to treat us at dinner.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "지속적인 품질 혁신 덕분에 당사 제품이 디자인 어워드에서 최종 우승을 거머쥐었습니다.",
+        "en": "Thanks to ongoing quality innovation, our product took first place at the design awards.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-049",
+    "korean": "준우승",
+    "pos": "Noun",
+    "english": "Runner-up, second place",
+    "nuance": "Finishing second overall—impressive achievement that often leaves a spark of motivation for the next event",
+    "sentences": [
+      {
+        "ko": "우승 문턱에서 아깝게 놓쳤지만 첫 출전 대회에서 준우승이면 정말 훌륭한 성적이에요.",
+        "en": "It's a shame to fall just short of the title, but finishing runner-up in your first tournament is an awesome result.",
+        "context": "Sports / Polite (-해요)"
+      },
+      {
+        "ko": "두 번 연속 준우승만 했더니 다음 대회에서는 꼭 트로피 들고 싶어지네.",
+        "en": "Finishing second twice in a row really makes me want to lift the trophy at the next tournament.",
+        "context": "Club / Casual (-해)"
+      },
+      {
+        "ko": "사내 아이디어 공모전에서 준우승을 차지한 제안도 실제 사업화 검토 대상에 포함했습니다.",
+        "en": "We also included the runner-up proposal from the in-house idea contest for real commercialization review.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-050",
+    "korean": "심판",
+    "pos": "Noun",
+    "english": "Referee, umpire",
+    "nuance": "The official enforcing rules and fairness on the field/court; metaphorically an impartial arbiter",
+    "sentences": [
+      {
+        "ko": "판정이 조금 애매하더라도 일단 심판의 콜을 존중하고 바로 다음 포인트에 집중해요.",
+        "en": "Even if a call feels borderline, I respect the umpire's decision and focus straight away on the next point.",
+        "context": "Sports / Polite (-해요)"
+      },
+      {
+        "ko": "동호회 친선전이라도 심판 한 명 세워 놓고 치면 경기가 훨씬 깔끔해.",
+        "en": "Even in a friendly club match, having someone act as referee keeps the game way cleaner.",
+        "context": "Club / Casual (-해)"
+      },
+      {
+        "ko": "이해관계가 충돌할 때는 공정한 제3자가 심판 역할을 맡아야 합의가 빠릅니다.",
+        "en": "When interests collide, having an impartial third party serve as referee speeds up agreement.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-051",
+    "korean": "반칙",
+    "pos": "Noun",
+    "english": "Foul, rule violation, unfair play",
+    "nuance": "Breaking the rules in sports; very commonly used jokingly in social life to mean 'that's unfair!'",
+    "sentences": [
+      {
+        "ko": "서브 넣을 때 발이 베이스라인을 밟으면 풋폴트 반칙이니까 습관을 잘 들이셔야 해요.",
+        "en": "Stepping on the baseline while serving is a foot-fault violation, so you should build good habits early.",
+        "context": "Coaching / Polite (-해요)"
+      },
+      {
+        "ko": "혼자서만 프로한테 몰래 레슨 받고 나와서 이렇게 잘 치면 반칙이지!",
+        "en": "Secretly taking lessons from a pro and showing up playing like this—that's totally unfair!",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "시장 질서를 해치는 불공정 거래는 스포츠의 반칙과 같아 엄격히 제재해야 합니다.",
+        "en": "Unfair trade practices that undermine market order are like fouls in sports and must be strictly penalized.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-052",
+    "korean": "파울",
+    "pos": "Noun",
+    "english": "Foul (in-game call)",
+    "nuance": "Loanword specifically used for live referee calls in basketball, soccer, or baseball foul balls",
+    "sentences": [
+      {
+        "ko": "농구 동호회 경기에서는 무리한 몸싸움으로 파울이 쌓이지 않게 조심해야 해요.",
+        "en": "In pickup club basketball games, you have to be careful not to pile up fouls through overly aggressive contact.",
+        "context": "Sports / Polite (-해요)"
+      },
+      {
+        "ko": "방금 태클은 공 먼저 건드렸는데 심판이 파울을 불어서 좀 억울했어.",
+        "en": "On that tackle I got the ball first, so it felt a bit unfair when the ref called a foul.",
+        "context": "Club / Casual (-해)"
+      },
+      {
+        "ko": "규정 위반으로 파울 판정을 받기 전에 내부 컴플라이언스 기준을 철저히 준수합시다.",
+        "en": "Let's strictly adhere to internal compliance standards before we ever draw a foul for a regulatory breach.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-053",
+    "korean": "작전 타임",
+    "pos": "Noun",
+    "english": "Timeout (for strategy)",
+    "nuance": "A brief pause called to break the opponent's momentum, regroup, and reset tactics",
+    "sentences": [
+      {
+        "ko": "상대에게 연속 3점을 내줬을 때 바로 작전 타임을 불러서 흐름을 끊었어요.",
+        "en": "Right after giving up three straight points, we called a timeout to break their momentum.",
+        "context": "Sports / Polite (-해요)"
+      },
+      {
+        "ko": "숨이 너무 차니까 잠깐 작전 타임 갖고 물 한 모금 마시면서 얘기하자.",
+        "en": "We're way too out of breath—let's take a quick timeout, grab a sip of water, and talk it over.",
+        "context": "Club / Casual (-해)"
+      },
+      {
+        "ko": "협상 조건에 이견이 커져 잠시 작전 타임을 요청하고 내부 논의를 진행했습니다.",
+        "en": "When the gap in negotiation terms widened, we requested a brief timeout to confer internally.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-054",
+    "korean": "교체하다",
+    "pos": "Verb",
+    "english": "To substitute, swap out, replace",
+    "nuance": "Bringing in a fresh player off the bench, changing worn gear (strings/shoes), or rotating team roles",
+    "sentences": [
+      {
+        "ko": "러닝화 쿠션이 다 죽어서 무릎에 무리가 오기 전에 새 신발로 교체했어요.",
+        "en": "The cushioning on my running shoes was shot, so I swapped them out for a new pair before my knees took a hit.",
+        "context": "Running / Polite (-해요)"
+      },
+      {
+        "ko": "후반 20분쯤 다리에 쥐가 날 것 같아서 미리 다른 선수로 교체해 달라고 했어.",
+        "en": "About twenty minutes into the second half I felt a cramp coming on, so I asked to be subbed out early.",
+        "context": "Club / Casual (-해)"
+      },
+      {
+        "ko": "프로젝트 효율을 높이기 위해 일부 노후 장비를 최신 사양으로 전면 교체했습니다.",
+        "en": "To boost project efficiency, we fully replaced the aging equipment with the latest-spec models.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-055",
+    "korean": "기량",
+    "pos": "Noun",
+    "english": "Athletic ability, skill level, caliber",
+    "nuance": "Slightly elevated word for an athlete's or professional's seasoned capability and execution under pressure",
+    "sentences": [
+      {
+        "ko": "평소 연습 때만큼만 자기 기량을 발휘해도 이번 대회에서 충분히 좋은 결과가 나올 거예요.",
+        "en": "Even if you simply perform up to your practice caliber, you'll get a great result in this tournament.",
+        "context": "Coaching / Polite (-해요)"
+      },
+      {
+        "ko": "한동안 공백이 있었는데도 코트에 서니까 노련한 기량이 그대로 나오더라.",
+        "en": "Even after time away, the moment he stepped on the court his seasoned skill showed right away.",
+        "context": "Club / Casual (-해)"
+      },
+      {
+        "ko": "모든 구성원이 각자의 전문 기량을 최대한 발휘할 수 있는 업무 환경을 만들고 있습니다.",
+        "en": "We are building a work environment where every member can showcase their professional caliber to the fullest.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-056",
+    "korean": "실력",
+    "pos": "Noun",
+    "english": "Skill, proficiency, competence",
+    "nuance": "The everyday go-to word for how good someone is at a sport, craft, or profession",
+    "sentences": [
+      {
+        "ko": "주말마다 빠지지 않고 레슨을 받더니 1년 사이에 골프 실력이 몰라보게 늘었어요.",
+        "en": "Never missing a weekend lesson has made your golf game improve beyond recognition in a year.",
+        "context": "Golf / Polite (-해요)"
+      },
+      {
+        "ko": "실력 차이가 좀 나더라도 잘 치는 사람들이랑 어울려야 내 눈높이도 올라가.",
+        "en": "Even if there's a skill gap, playing alongside stronger players raises your own standard.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "화려한 경력보다 현장에서 문제를 해결하는 실질적인 실력을 최우선으로 평가합니다.",
+        "en": "More than a flashy résumé, we prioritize practical competence in solving real-world problems.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-057",
+    "korean": "감각",
+    "pos": "Noun",
+    "english": "Feel, touch, athletic instinct",
+    "nuance": "Fine-tuned physical touch (distance control on greens, timing on volleys) or sharp intuition for timing",
+    "sentences": [
+      {
+        "ko": "숏게임은 힘보다 거리감을 읽는 손끝 감각을 유지하는 게 제일 중요해요.",
+        "en": "In the short game, keeping that fingertip touch for reading distance matters far more than power.",
+        "context": "Golf / Polite (-해요)"
+      },
+      {
+        "ko": "일주일만 라켓 안 잡아도 공 맞는 감각이 금방 무뎌지는 기분이야.",
+        "en": "Go just one week without holding a racket and my feel on the ball goes dull right away.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "트렌드 변화를 빠르게 포착하는 현장 감각이 이번 신사업 기획에 큰 도움이 되었습니다.",
+        "en": "Sharp on-the-ground instinct for catching shifting trends was a huge asset in planning this new venture.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-058",
+    "korean": "리듬",
+    "pos": "Noun",
+    "english": "Rhythm, cadence, tempo",
+    "nuance": "Smooth timing of a swing, footstep cadence while running, or balanced daily/work flow",
+    "sentences": [
+      {
+        "ko": "백스윙이 급해지면 미스 샷이 나니까 하나, 둘, 셋 하는 자기만의 리듬을 지켜 보세요.",
+        "en": "Rushing the backswing causes mishits, so try keeping your own one-two-three rhythm.",
+        "context": "Coaching / Polite (-해요)"
+      },
+      {
+        "ko": "음악 틀어 놓고 한강을 뛰니까 발걸음 리듬이 일정하게 잡혀서 덜 힘들어.",
+        "en": "Running along the Han River with music on locks in a steady stride rhythm and makes it feel less tiring.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "해외 출장이 잦을수록 시차 적응을 빨리 끝내고 평소 생활 리듬을 되찾는 편입니다.",
+        "en": "The more frequently I travel abroad, the faster I try to beat jet lag and restore my normal daily rhythm.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-059",
+    "korean": "스윙",
+    "pos": "Noun",
+    "english": "Swing",
+    "nuance": "Used primarily for golf and tennis strokes; highlights fluidity, arc, and relaxed power",
+    "sentences": [
+      {
+        "ko": "공을 세게 때리려고 하지 말고 어깨에 힘을 뺀 채 부드럽게 스윙을 끝까지 돌려 주세요.",
+        "en": "Don't try to smash the ball—keep your shoulders relaxed and finish your swing smoothly all the way through.",
+        "context": "Coaching / Polite (-해요)"
+      },
+      {
+        "ko": "오늘 드라이버 스윙이 이상하게 잘 맞아서 페어웨이를 거의 안 놓쳤어.",
+        "en": "My driver swing was strangely dialed in today—I barely missed a single fairway.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "오전 미팅 전에 회사 근처 실내 연습장에서 30분 정도 가볍게 스윙을 점검하고 출근했습니다.",
+        "en": "Before the morning meeting, I stopped by an indoor range near the office for thirty minutes to check my swing.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-060",
+    "korean": "서브",
+    "pos": "Noun",
+    "english": "Serve",
+    "nuance": "Opening stroke in tennis, badminton, table tennis, or volleyball—sets the tone for the entire point",
+    "sentences": [
+      {
+        "ko": "강한 플랫 서브보다 코스를 정확히 찌르는 안정적인 서브가 복식에서는 훨씬 유리해요.",
+        "en": "In doubles, a reliable serve placed accurately into the corners beats a hard flat serve every time.",
+        "context": "Sports / Polite (-해요)"
+      },
+      {
+        "ko": "요즘 토스 높이를 조금 낮췄더니 첫 서브 성공률이 눈에 띄게 올라갔어.",
+        "en": "Lowering my ball toss just a touch lately made my first-serve percentage jump noticeably.",
+        "context": "Club / Casual (-해)"
+      },
+      {
+        "ko": "협상 테이블에서도 테니스 서브처럼 첫 제안의 방향을 정교하게 설정하는 것이 중요합니다.",
+        "en": "At the negotiating table, just like a tennis serve, setting the direction of your opening offer precisely is crucial.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-061",
+    "korean": "랠리",
+    "pos": "Noun",
+    "english": "Rally",
+    "nuance": "Sustained back-and-forth exchange of shots in racket sports, or a sustained upward run in stock markets",
+    "sentences": [
+      {
+        "ko": "오늘 상대랑 20구 넘게 랠리가 이어졌는데 마지막에 크로스 샷이 딱 들어가더라고요.",
+        "en": "We had a rally go past twenty shots today, and my cross-court winner landed right on the line at the end.",
+        "context": "Sports / Polite (-해요)"
+      },
+      {
+        "ko": "경기 들어가기 전에 먼저 10분 정도 천천히 랠리하면서 공 감각부터 익히자.",
+        "en": "Before starting the match, let's rally lightly for ten minutes to dial in our feel for the ball.",
+        "context": "Club / Casual (-해)"
+      },
+      {
+        "ko": "실적 호조에 힘입어 관련 업종 주가가 최근 며칠간 강한 상승 랠리를 이어 가고 있습니다.",
+        "en": "Backed by strong earnings, stocks in the sector have maintained a strong upward rally over the past few days.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-062",
+    "korean": "스퍼트",
+    "pos": "Noun",
+    "english": "Spurt, final kick, sprint finish",
+    "nuance": "A decisive burst of speed or energy near the end of a race or project deadline (막판 스퍼트)",
+    "sentences": [
+      {
+        "ko": "마지막 1킬로미터 표지판이 보일 때 남은 체력을 다 쏟아부어서 스퍼트를 올렸어요.",
+        "en": "When the final 1K marker came into view, I emptied the tank and put on a finishing spurt.",
+        "context": "Running / Polite (-해요)"
+      },
+      {
+        "ko": "초반에 너무 빨리 스퍼트 내지 말고 막판 오르막까지 힘을 조금 남겨 둬.",
+        "en": "Don't kick too early—save a little energy for the final uphill stretch.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "분기 마감이 2주 앞으로 다가온 만큼 목표 달성을 위해 막판 스퍼트를 내겠습니다.",
+        "en": "With the quarter-end two weeks away, we will make a final push to hit our targets.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-063",
+    "korean": "코어",
+    "pos": "Noun",
+    "english": "Core (core muscles)",
+    "nuance": "Deep abdominal, lower-back, and pelvic muscles that stabilize the spine in every athletic motion",
+    "sentences": [
+      {
+        "ko": "허리 통증을 줄이고 스윙 축을 지키려면 매일 플랭크로 코어를 단련하는 게 좋아요.",
+        "en": "To cut down lower-back pain and hold your swing axis, training your core daily with planks really helps.",
+        "context": "Gym / Polite (-해요)"
+      },
+      {
+        "ko": "필라테스 몇 달 했더니 코어에 힘이 붙어서 오래 걸어도 허리가 안 아파.",
+        "en": "After a few months of Pilates, my core is so much stronger that my back doesn't ache even on long walks.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "주변 사업을 무리하게 확장하기보다 회사의 코어 역량을 더욱 공고히 해야 합니다.",
+        "en": "Rather than overextending into peripheral ventures, we need to solidify the company's core capabilities.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-064",
+    "korean": "하체",
+    "pos": "Noun",
+    "english": "Lower body",
+    "nuance": "Legs, glutes, and hips—constantly emphasized by Korean trainers as the power base for golf, running, and longevity",
+    "sentences": [
+      {
+        "ko": "비거리는 팔 힘이 아니라 단단하게 버텨 주는 하체에서 나온다고 코치님이 늘 강조하세요.",
+        "en": "My coach always emphasizes that driving distance comes from a stable lower body, not arm strength.",
+        "context": "Golf / Polite (-해요)"
+      },
+      {
+        "ko": "어제 헬스장에서 하체 운동을 제대로 했더니 오늘 지하철 계단 내려가기가 무섭네.",
+        "en": "I hit leg day hard at the gym yesterday, and now walking down the subway stairs is terrifying.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "장시간 서서 진행하는 행사 일정이 많아 평소 하체 근력 운동을 빠뜨리지 않습니다.",
+        "en": "Because I have many events requiring long hours on my feet, I never skip lower-body strength training.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-065",
+    "korean": "상체",
+    "pos": "Noun",
+    "english": "Upper body",
+    "nuance": "Chest, back, shoulders, and arms; often discussed in terms of staying relaxed rather than tense during sports",
+    "sentences": [
+      {
+        "ko": "달릴 때 상체가 앞으로 너무 숙여지지 않도록 가슴을 살짝 펴고 뛰어 보세요.",
+        "en": "While running, keep your chest slightly open so your upper body doesn't hunch too far forward.",
+        "context": "Coaching / Polite (-해요)"
+      },
+      {
+        "ko": "공을 멀리 보내려고 상체에 잔뜩 힘을 줬더니 오히려 훅이 나 버렸어.",
+        "en": "I tensed up my upper body trying to crush the ball, and it ended up hooking instead.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "책상 업무가 많다 보니 굽은 등과 어깨를 펴 주는 상체 위주 트레이닝을 받고 있습니다.",
+        "en": "Since I spend a lot of time at a desk, I'm doing upper-body-focused training to open up my rounded back and shoulders.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-066",
+    "korean": "유산소 운동",
+    "pos": "Noun",
+    "english": "Cardio, aerobic exercise",
+    "nuance": "Sustained heart-rate-elevating workouts like running, swimming, cycling, or brisk walking along Seoul streams",
+    "sentences": [
+      {
+        "ko": "저녁 식사 후에 잠실 한강공원을 40분씩 걷거나 뛰면서 유산소 운동을 챙기고 있어요.",
+        "en": "After dinner, I get my cardio in by walking or jogging for forty minutes at Jamsil Hangang Park.",
+        "context": "Running / Polite (-해요)"
+      },
+      {
+        "ko": "요즘 체지방이 조금 붙은 것 같아서 주 3회는 꼭 유산소 운동으로 땀을 내려고 해.",
+        "en": "I feel like I've put on a bit of body fat lately, so I'm trying to get a good cardio sweat at least three times a week.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "혈압 관리와 스트레스 해소를 위해 출근 전 수영으로 유산소 운동을 실천하고 있습니다.",
+        "en": "To manage blood pressure and relieve stress, I practice aerobic exercise by swimming before work.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-067",
+    "korean": "근력 운동",
+    "pos": "Noun",
+    "english": "Strength training, resistance training",
+    "nuance": "Weightlifting or bodyweight resistance workouts essential for joint stability and metabolic health in midlife",
+    "sentences": [
+      {
+        "ko": "나이 들수록 근육량이 빨리 빠지니까 일주일에 두 번은 꼭 근력 운동을 하려고 해요.",
+        "en": "Muscle mass drops fast as you get older, so I make sure to do strength training at least twice a week.",
+        "context": "Gym / Polite (-해요)"
+      },
+      {
+        "ko": "유산소만 할 때보다 근력 운동을 같이 하니까 몸에 탄력이 훨씬 생겼어.",
+        "en": "Combining strength training with cardio has given my body way more tone than cardio alone ever did.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "바쁜 일정 속에서도 점심시간을 활용해 회사 피트니스 센터에서 짧게 근력 운동을 합니다.",
+        "en": "Even with a packed schedule, I use lunchtime for a brief strength-training session at the office gym.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-068",
+    "korean": "땀을 빼다",
+    "pos": "Phrase",
+    "english": "To work up a good sweat",
+    "nuance": "Getting a thorough, refreshing sweat through hard exercise or a sauna—often carries a sense of clearing the head",
+    "sentences": [
+      {
+        "ko": "머리가 복잡할 때는 테니스 코트에서 한 시간 푹 땀을 빼고 샤워하면 기분이 싹 개운해져요.",
+        "en": "When my head is cluttered, working up a solid sweat on the tennis court for an hour and showering clears everything right out.",
+        "context": "Sports / Polite (-해요)"
+      },
+      {
+        "ko": "어제 회식에서 좀 과음했더니 오늘 아침 러닝으로 땀을 빼고 나니까 살 것 같아.",
+        "en": "I drank a bit too much at last night's team dinner, and sweating it out on a morning run brought me back to life.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "주말 산행으로 땀을 빼고 나면 월요일 업무에 훨씬 맑은 정신으로 임할 수 있습니다.",
+        "en": "After working up a good sweat on a weekend hike, I can approach Monday's work with a much clearer mind.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-069",
+    "korean": "근육통",
+    "pos": "Noun",
+    "english": "Muscle soreness",
+    "nuance": "Delayed-onset muscle ache after a tough workout or trying a new sport; neutral clinical-everyday term",
+    "sentences": [
+      {
+        "ko": "오랜만에 새 코치랑 하체 훈련을 강하게 했더니 이틀째 근육통이 가시질 않네요.",
+        "en": "I did an intense lower-body session with a new coach for the first time in a while, and the muscle soreness still hasn't faded on day two.",
+        "context": "Gym / Polite (-네요)"
+      },
+      {
+        "ko": "운동 다음 날 적당한 근육통이 오면 그래도 제대로 자극이 들어갔구나 싶어.",
+        "en": "When a mild soreness shows up the day after a workout, it feels like I actually hit the muscles properly.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "주말 마라톤 완주 후 가벼운 근육통이 있어 오늘은 대중교통 대신 택시로 이동했습니다.",
+        "en": "I have mild muscle soreness after finishing the weekend marathon, so I took a taxi instead of the subway today.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-070",
+    "korean": "알이 배기다",
+    "pos": "Phrase",
+    "english": "To get stiff/knotted sore muscles",
+    "nuance": "Very idiomatic Korean expression for tight, aching muscles (especially calves and thighs) after unaccustomed exercise",
+    "sentences": [
+      {
+        "ko": "안 쓰던 근육을 써서 그런지 북한산 다녀온 다음 날 종아리에 알이 단단히 배겼어요.",
+        "en": "Maybe because I used muscles I hadn't worked in ages, my calves knotted up with soreness the day after hiking Bukhansan.",
+        "context": "Sports / Polite (-해요)"
+      },
+      {
+        "ko": "허벅지에 알이 배겼다고 가만히 누워만 있으면 더 뭉치니까 가볍게라도 걸어 봐.",
+        "en": "If you just lie around because your thighs are sore and knotted, they'll stiffen up more—try going for a light walk.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "오랜만에 회사 등산 동호회를 따라갔다가 며칠 동안 다리에 알이 배겨 고생했습니다.",
+        "en": "I joined the company hiking club for the first time in a while and spent days dealing with painfully sore legs.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-071",
+    "korean": "몸을 풀다",
+    "pos": "Phrase",
+    "english": "To warm up, loosen up one's body",
+    "nuance": "Active, natural Korean phrasing for getting joints and muscles ready before playing—more colloquial than 워밍업하다",
+    "sentences": [
+      {
+        "ko": "날씨가 쌀쌀할 때는 코트 들어가기 전에 최소 10분은 가볍게 뛰며 몸을 풀어야 해요.",
+        "en": "When the weather is chilly, you need to jog lightly for at least ten minutes to loosen up before stepping on the court.",
+        "context": "Sports / Polite (-해요)"
+      },
+      {
+        "ko": "티타임까지 20분 남았으니까 퍼팅 그린 옆에서 스트레칭하면서 몸을 좀 풀자.",
+        "en": "We've got twenty minutes until tee time, so let's stretch by the putting green and warm up.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "장시간 회의를 마친 뒤 사내 라운지에서 잠시 어깨를 돌리며 굳은 몸을 풀었습니다.",
+        "en": "After the long meeting ended, I rolled my shoulders in the office lounge for a moment to loosen up my stiff body.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-072",
+    "korean": "몸이 풀리다",
+    "pos": "Phrase",
+    "english": "For one's body to loosen up / get warmed up",
+    "nuance": "Intransitive counterpart to 몸을 풀다; describes that great moment mid-workout when stiffness disappears and movement flows",
+    "sentences": [
+      {
+        "ko": "전반 3홀까지는 뻣뻣했는데 4번 홀 지나면서부터 슬슬 몸이 풀리더라고요.",
+        "en": "I felt stiff through the first three holes, then after the fourth hole my body finally started loosening up.",
+        "context": "Golf / Polite (-해요)"
+      },
+      {
+        "ko": "2킬로미터쯤 뛰고 나니까 이제야 몸이 풀리면서 발걸음이 가벼워지네.",
+        "en": "About two kilometers in, my body is finally warming up and my stride feels light.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "아침에 따뜻한 물로 샤워하고 가볍게 걸어 출근하니 굳어 있던 몸이 한결 풀렸습니다.",
+        "en": "After a warm shower and a brisk walk to the office this morning, my stiff body loosened up considerably.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-073",
+    "korean": "탄력",
+    "pos": "Noun",
+    "english": "Elasticity, spring, momentum",
+    "nuance": "Physical springiness in muscles/strides or racket strings, and widely used in business for gaining momentum (탄력이 붙다)",
+    "sentences": [
+      {
+        "ko": "라켓 줄을 새로 매고 치니까 공이 튕겨 나가는 탄력이 확연히 다르네요.",
+        "en": "Playing with freshly strung racket strings gives the ball a noticeably different pop and elasticity.",
+        "context": "Sports / Polite (-네요)"
+      },
+      {
+        "ko": "플라이오메트릭 훈련을 조금씩 섞었더니 점프할 때 발목 탄력이 확실히 좋아졌어.",
+        "en": "Mixing in a bit of plyometric training has really improved the spring in my ankles when I jump.",
+        "context": "Club / Casual (-해)"
+      },
+      {
+        "ko": "핵심 인허가가 마무리되면서 신규 사업 추진에 본격적으로 탄력이 붙고 있습니다.",
+        "en": "With key regulatory approvals finalized, our new business initiative is gaining real momentum.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-074",
+    "korean": "밸런스",
+    "pos": "Noun",
+    "english": "Balance",
+    "nuance": "Physical equilibrium during swings/turns, training balance between muscle groups, or work-life/portfolio balance",
+    "sentences": [
+      {
+        "ko": "피니시 동작에서 3초 동안 멈출 수 있어야 스윙 밸런스가 잘 잡힌 거예요.",
+        "en": "Being able to hold your finish for three seconds is the sign of a well-balanced swing.",
+        "context": "Coaching / Polite (-해요)"
+      },
+      {
+        "ko": "왼쪽이랑 오른쪽 근력 밸런스가 안 맞으면 꼭 한쪽 무릎에 무리가 가더라.",
+        "en": "When your left and right strength balance is off, one knee always ends up taking the strain.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "단기 수익성과 중장기 투자 사이의 밸런스를 맞추는 것이 올해 재무 계획의 핵심입니다.",
+        "en": "Striking the right balance between short-term profitability and long-term investment is the core of this year's financial plan.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-075",
+    "korean": "중심을 잡다",
+    "pos": "Phrase",
+    "english": "To keep one's balance, stay centered",
+    "nuance": "Maintaining physical center of gravity during movement, or staying grounded and steady during turbulence",
+    "sentences": [
+      {
+        "ko": "경사진 라이에서 샷을 할 때는 스탠스를 평소보다 넓게 서서 중심을 잘 잡으셔야 해요.",
+        "en": "When hitting off a sloped lie, widen your stance slightly to keep your center of balance steady.",
+        "context": "Golf / Polite (-해요)"
+      },
+      {
+        "ko": "젖은 흙길 내려올 때는 보폭을 줄여야 미끄러지지 않고 중심을 잡을 수 있어.",
+        "en": "When descending a wet dirt trail, shorten your stride so you can keep your balance without slipping.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "조직 개편으로 어수선한 시기일수록 리더가 흔들리지 않고 중심을 잡아 주어야 합니다.",
+        "en": "The more unsettled things get during a reorganization, the more important it is for leaders to stay steady and anchor the team.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-076",
+    "korean": "시선 처리",
+    "pos": "Noun",
+    "english": "Eye tracking, gaze control",
+    "nuance": "Where and how long you keep your eyes locked—e.g., watching the ball through impact or scanning the room in a presentation",
+    "sentences": [
+      {
+        "ko": "골프에서 헤드업을 고치려면 임팩트 이후까지 공 있던 자리에 시선 처리를 남겨 두세요.",
+        "en": "To fix lifting your head in golf, keep your gaze down on the spot where the ball was even past impact.",
+        "context": "Coaching / Polite (-해요)"
+      },
+      {
+        "ko": "테니스 발리할 때 상대 코트를 먼저 보지 말고 끝까지 공을 따라가는 시선 처리가 중요해.",
+        "en": "When volleying in tennis, tracking the ball all the way with your eyes matters more than peeking at the opponent's court.",
+        "context": "Club / Casual (-해)"
+      },
+      {
+        "ko": "발표할 때 슬라이드만 보지 않고 청중과 고르게 눈을 맞추는 시선 처리가 인상적이었습니다.",
+        "en": "During the presentation, your eye contact sweeping evenly across the audience rather than staring at the slides was impressive.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-077",
+    "korean": "동작",
+    "pos": "Noun",
+    "english": "Movement, motion, mechanics",
+    "nuance": "A specific physical gesture or sequence of moves within a sport or exercise routine",
+    "sentences": [
+      {
+        "ko": "군더더기 없는 간결한 동작이 실전 압박 속에서도 무너지지 않아요.",
+        "en": "A clean, compact motion without extra flourishes is what holds up under real match pressure.",
+        "context": "Coaching / Polite (-해요)"
+      },
+      {
+        "ko": "새로 배운 요가 동작이 생각보다 엉덩이 근육에 자극이 확 오네.",
+        "en": "That new yoga movement hits the glutes way harder than I expected.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "반복 작업에서 불필요한 동작을 줄여 공정 시간을 15퍼센트 이상 단축했습니다.",
+        "en": "By eliminating unnecessary motions in repetitive tasks, we cut processing time by over 15 percent.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-078",
+    "korean": "교정하다",
+    "pos": "Verb",
+    "english": "To correct, fix (form or habit)",
+    "nuance": "Deliberately fixing ingrained bad habits in posture, swing mechanics, stride, or business workflows",
+    "sentences": [
+      {
+        "ko": "몇 년 동안 굳어진 슬라이스 구질을 올겨울 실내 연습장에서 확실히 교정하려고요.",
+        "en": "I'm determined to fix my years-old slice at the indoor range this winter.",
+        "context": "Golf / Polite (-해요)"
+      },
+      {
+        "ko": "달릴 때 팔이 너무 옆으로 벌어지는 버릇을 코치님 덕분에 많이 교정했어.",
+        "en": "Thanks to the coach, I've largely fixed my habit of letting my arms flare out to the sides while running.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "초기 데이터를 면밀히 분석해 잘못된 수요 예측 모델을 신속히 교정했습니다.",
+        "en": "By closely analyzing early data, we swiftly corrected the flawed demand-forecasting model.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-079",
+    "korean": "습관화하다",
+    "pos": "Verb",
+    "english": "To make into a habit, internalize",
+    "nuance": "Turning conscious practice—like warm-ups, hydration, or structured reviews—into automatic routine",
+    "sentences": [
+      {
+        "ko": "경기 전 10분 동적 스트레칭을 습관화하고 나서는 잔부상이 눈에 띄게 줄었어요.",
+        "en": "Once I made ten minutes of dynamic stretching before matches a habit, nagging injuries dropped noticeably.",
+        "context": "Sports / Polite (-해요)"
+      },
+      {
+        "ko": "아침에 일어나자마자 물 한 잔 마시고 20분 걷는 걸 습관화했더니 하루가 달라져.",
+        "en": "Making a glass of water and a twenty-minute walk right after waking up a habit really transforms the whole day.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "주요 프로젝트 종료 후에는 반드시 회고 문서를 남기는 절차를 팀 내에 습관화했습니다.",
+        "en": "We internalized the practice of writing a retrospective document after every major project across the team.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "sports-080",
+    "korean": "꾸준함",
+    "pos": "Noun",
+    "english": "Consistency, steadiness",
+    "nuance": "Quiet, day-in-day-out persistence; revered in Korean adult fitness and career culture as what beats raw talent",
+    "sentences": [
+      {
+        "ko": "운동은 한 번에 몰아서 하는 열정보다 주 3회 빠지지 않는 꾸준함이 결국 몸을 바꾸더라고요.",
+        "en": "In fitness, it's not bursts of intensity but the consistency of showing up three times a week that truly transforms your body.",
+        "context": "Sports / Polite (-해요)"
+      },
+      {
+        "ko": "비 오나 눈 오나 새벽마다 탄천 뛰는 형님 보면 진짜 꾸준함 하나는 존경스러워.",
+        "en": "Watching him run along Tancheon at dawn rain or shine, you've really got to admire that kind of consistency.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "화려한 단기 성과보다 신뢰를 쌓아 가는 꾸준함이 장기 파트너십의 비결입니다.",
+        "en": "Rather than flashy short-term wins, the steadiness that builds trust is the secret to long-term partnerships.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  }
+]

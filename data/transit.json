@@ -1,0 +1,1922 @@
+[
+  {
+    "id": "transit-001",
+    "korean": "환승하다",
+    "pos": "Verb",
+    "english": "to transfer (between subway lines or buses)",
+    "nuance": "The standard formal and everyday term used in announcements and maps for switching transit lines; Seoul's transit card system grants free or discounted transfers within 30 minutes.",
+    "sentences": [
+      {
+        "ko": "여의도역에서 9호선 급행으로 환승하면 강남까지 금방 가요.",
+        "en": "If you transfer to the Line 9 express at Yeouido Station, you get to Gangnam in no time.",
+        "context": "Transit / Polite (-해요)"
+      },
+      {
+        "ko": "왕십리에서 환승하려고 했는데 사람이 너무 많아서 한 대 보냈어.",
+        "en": "I tried to transfer at Wangsimni, but it was so crowded that I let one train go.",
+        "context": "Meetup / Casual (-어)"
+      },
+      {
+        "ko": "김포공항역에서 공항철도로 환승하신 뒤 서울역에서 하차하시면 됩니다.",
+        "en": "Please transfer to the Airport Railroad at Gimpo Airport Station and get off at Seoul Station.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-002",
+    "korean": "급행",
+    "pos": "Noun",
+    "english": "express train",
+    "nuance": "Skips smaller local stations to save significant commuting time—especially famous (and fiercely crowded) on Seoul's Line 9 between Gimpo Airport, Yeouido, and Gangnam.",
+    "sentences": [
+      {
+        "ko": "오전에는 9호선 급행이 너무 붐벼서 차라리 조금 일찍 나와요.",
+        "en": "The Line 9 express gets way too packed in the morning, so I'd rather leave a bit earlier.",
+        "context": "Transit / Polite (-해요)"
+      },
+      {
+        "ko": "운 좋게 급행 바로 탔어, 15분이면 신논현 도착할 듯해.",
+        "en": "I got lucky and caught the express right away—looks like I'll reach Sinnonhyeon in 15 minutes.",
+        "context": "Meetup / Casual (-해)"
+      },
+      {
+        "ko": "오후 미팅 시간이 빠듯해서 급행 열차를 이용하는 편이 좋겠습니다.",
+        "en": "The afternoon meeting schedule is tight, so it would be best to take the express train.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-003",
+    "korean": "완행",
+    "pos": "Noun",
+    "english": "local train (stops at every station)",
+    "nuance": "Also referred to as 일반 열차 on signage, 완행 is slower than 급행 but often preferred by commuters who want a seat or a less stressful ride.",
+    "sentences": [
+      {
+        "ko": "시간 여유가 있을 때는 급행 대신 완행 타고 앉아서 가는 편이에요.",
+        "en": "When I have time to spare, I prefer taking the local train instead of the express so I can sit.",
+        "context": "Transit / Polite (-해요)"
+      },
+      {
+        "ko": "아, 급행 놓쳐서 그냥 완행 탔더니 10분은 더 걸리네.",
+        "en": "Ah, I missed the express and just got on the local, so it's taking at least 10 minutes longer.",
+        "context": "Meetup / Casual (-네)"
+      },
+      {
+        "ko": "해당 역은 급행이 정차하지 않으므로 완행 열차를 이용하셔야 합니다.",
+        "en": "The express does not stop at that station, so you must take the local train.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-004",
+    "korean": "막차",
+    "pos": "Noun",
+    "english": "last train or bus of the night",
+    "nuance": "A crucial time marker during evening dinners and drinks in Seoul; missing 막차 usually means calling a Kakao T taxi during late-night surge hours.",
+    "sentences": [
+      {
+        "ko": "오늘 회식이 길어질 것 같은데, 지하철 막차 시간 전에 일어날 수 있을까요?",
+        "en": "Tonight's team dinner looks like it'll run late—do you think we can wrap up before the last subway?",
+        "context": "Transit / Polite (-해요)"
+      },
+      {
+        "ko": "와인 한 잔만 더 마시고 11시 반 전에 막차 타러 가자.",
+        "en": "Let's have just one more glass of wine and head out before 11:30 to catch the last train.",
+        "context": "Meetup / Casual (-자)"
+      },
+      {
+        "ko": "부산행 KTX 막차로 예매해 두었으니 저녁 식사 후 여유 있게 이동하시면 됩니다.",
+        "en": "I booked the last KTX to Busan, so you can head to the station comfortably after dinner.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-005",
+    "korean": "첫차",
+    "pos": "Noun",
+    "english": "first train or bus of the day",
+    "nuance": "Often comes up for early-morning business trips to Incheon Airport, KTX departures from Seoul Station/Suseo, or dawn golf tee times.",
+    "sentences": [
+      {
+        "ko": "내일 아침 도쿄 출장이라 공항 리무진 첫차를 타야 해요.",
+        "en": "I have a business trip to Tokyo tomorrow morning, so I need to catch the first airport limousine bus.",
+        "context": "Transit / Polite (-해요)"
+      },
+      {
+        "ko": "수서역 SRT 첫차 타고 내려가면 대구에 8시 전에 도착하더라.",
+        "en": "If you take the first SRT from Suseo Station, you actually arrive in Daegu before 8.",
+        "context": "Meetup / Casual (-더라)"
+      },
+      {
+        "ko": "현장 점검 일정이 이르기 때문에 KTX 첫차로 출발하겠습니다.",
+        "en": "Because the site inspection starts early, I will depart on the first KTX train.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-006",
+    "korean": "배차 간격",
+    "pos": "Noun",
+    "english": "interval between trains or buses (headway)",
+    "nuance": "Used constantly when deciding whether to wait for a bus/subway or just grab a taxi—especially for red express buses (광역버스) to Pangyo or Bundang.",
+    "sentences": [
+      {
+        "ko": "이 광역버스는 출퇴근 시간에는 자주 오는데, 낮에는 배차 간격이 20분이나 돼요.",
+        "en": "This express bus comes frequently during rush hour, but during the day the interval is a full 20 minutes.",
+        "context": "Transit / Polite (-해요)"
+      },
+      {
+        "ko": "주말이라 그런지 지하철 배차 간격이 평소보다 꽤 기네.",
+        "en": "Maybe because it's the weekend, the subway intervals are quite a bit longer than usual.",
+        "context": "Meetup / Casual (-네)"
+      },
+      {
+        "ko": "오전 시간대 배차 간격이 좁아서 공항까지 정시에 도착하실 수 있습니다.",
+        "en": "Intervals are short in the morning, so you will be able to arrive at the airport on time.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-007",
+    "korean": "출구",
+    "pos": "Noun",
+    "english": "exit (subway station, highway, or building)",
+    "nuance": "Subway exit numbers are the universal landmarks for meeting people in Seoul—always confirm the exact number because major stations like Gangnam or Euljiro 3-ga have over 10 exits.",
+    "sentences": [
+      {
+        "ko": "광화문역 2번 출구로 나오시면 바로 앞에 교보문고 빌딩이 보여요.",
+        "en": "If you come out of Gwanghwamun Station Exit 2, you'll see the Kyobo Building right in front of you.",
+        "context": "Transit / Polite (-해요)"
+      },
+      {
+        "ko": "우리 7시에 신사역 8번 출구 앞 카페에서 먼저 만나자.",
+        "en": "Let's meet first at 7 at the cafe in front of Sinsa Station Exit 8.",
+        "context": "Meetup / Casual (-자)"
+      },
+      {
+        "ko": "삼성역 5번 출구와 건물 지하가 바로 연결되어 있습니다.",
+        "en": "Exit 5 of Samseong Station connects directly to the building's basement level.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-008",
+    "korean": "방면",
+    "pos": "Noun",
+    "english": "direction, bound for (a district or major station)",
+    "nuance": "Printed on every Seoul subway platform sign and highway overhead gantry to indicate travel direction (e.g., 강남 방면, 시청 방면).",
+    "sentences": [
+      {
+        "ko": "여의도에서 타실 때 잠실 방면인지 김포공항 방면인지 꼭 확인하세요.",
+        "en": "When boarding at Yeouido, be sure to check whether it's bound for Jamsil or Gimpo Airport.",
+        "context": "Transit / Polite (-해요)"
+      },
+      {
+        "ko": "아차, 정신없이 걷다가 반대편 시청 방면 승강장으로 내려왔어.",
+        "en": "Oops, I was walking distractedly and went down to the opposite platform bound for City Hall.",
+        "context": "Meetup / Casual (-어)"
+      },
+      {
+        "ko": "현재 강변북로 구리 방면은 사고 처리로 인해 서행 중입니다.",
+        "en": "Traffic on Gangbyeonbuk-ro heading toward Guri is currently moving slowly due to accident cleanup.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-009",
+    "korean": "승강장",
+    "pos": "Noun",
+    "english": "platform (subway, KTX, or train station)",
+    "nuance": "Refers to the boarding platform itself; in Seoul stations, you'll often hear announcements about the gap between the train and the 승강장.",
+    "sentences": [
+      {
+        "ko": "환승 통로가 길어서 승강장까지 걸어가는 데만 5분 넘게 걸려요.",
+        "en": "The transfer corridor is so long that walking to the platform alone takes over five minutes.",
+        "context": "Transit / Polite (-해요)"
+      },
+      {
+        "ko": "지금 서울역 승강장 내려왔어, 6호차 앞에서 기다리고 있을게.",
+        "en": "I just came down to the Seoul Station platform—I'll wait for you in front of Car 6.",
+        "context": "Meetup / Casual (-게)"
+      },
+      {
+        "ko": "열차 출발 5분 전까지는 지정된 승강장에 도착해 주시기 바랍니다.",
+        "en": "Please arrive at the designated platform at least five minutes before train departure.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-010",
+    "korean": "개찰구",
+    "pos": "Noun",
+    "english": "ticket gate, turnstile",
+    "nuance": "The automated card-tapping barrier at subway stations; a common spot to wait for someone when it's raining or freezing outside.",
+    "sentences": [
+      {
+        "ko": "비가 많이 오니까 밖으로 나오지 마시고 개찰구 앞에서 만나요.",
+        "en": "It's raining heavily, so don't come outside—let's meet right in front of the ticket gate.",
+        "context": "Transit / Polite (-해요)"
+      },
+      {
+        "ko": "지갑을 안 챙겨서 개찰구 앞에서 한참 당황했네, 다행히 폰으로 찍고 들어왔어.",
+        "en": "I forgot my wallet and panicked at the ticket gate for a second—thankfully I tapped in with my phone.",
+        "context": "Meetup / Casual (-어)"
+      },
+      {
+        "ko": "비상 게이트는 역무원의 확인을 거친 후 개찰구를 통과하실 수 있습니다.",
+        "en": "You may pass through the emergency gate after confirmation by a station attendant.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-011",
+    "korean": "교통카드",
+    "pos": "Noun",
+    "english": "transit card (T-money, credit card with transit feature)",
+    "nuance": "Most Seoul adults use a postpaid credit card with a built-in 교통카드 function or Apple Pay/Samsung Pay rather than topping up a prepaid card.",
+    "sentences": [
+      {
+        "ko": "신용카드에 교통카드 기능이 같이 있어서 따로 충전할 필요가 없어요.",
+        "en": "My credit card has a built-in transit card function, so I don't need to top it up separately.",
+        "context": "Transit / Polite (-해요)"
+      },
+      {
+        "ko": "해외 출장 다녀온 지인한테 선물하려고 서울 교통카드 하나 사 뒀어.",
+        "en": "I bought a Seoul transit card to give as a gift to a colleague visiting from abroad.",
+        "context": "Meetup / Casual (-어)"
+      },
+      {
+        "ko": "서울 시내 버스는 현금 없는 노선이 많아 교통카드 사용을 권장합니다.",
+        "en": "Many Seoul city buses are cashless routes, so using a transit card is recommended.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-012",
+    "korean": "태그하다",
+    "pos": "Verb",
+    "english": "to tap / scan (a transit card or smartphone on a reader)",
+    "nuance": "Loanword from 'tag' that has become standard everyday Korean for tapping on/off buses and subways (also colloquially 찍다).",
+    "sentences": [
+      {
+        "ko": "버스에서 내릴 때 카드를 꼭 태그해야 환승 할인이 적용돼요.",
+        "en": "You have to tap your card when getting off the bus for the transfer discount to apply.",
+        "context": "Transit / Polite (-해요)"
+      },
+      {
+        "ko": "지갑에 카드가 겹쳐 있어서 개찰구에서 두 번이나 태그했네.",
+        "en": "My cards were overlapping in my wallet, so I ended up tapping twice at the gate.",
+        "context": "Meetup / Casual (-네)"
+      },
+      {
+        "ko": "하차 시 단말기에 카드를 태그하지 않으시면 추가 요금이 부과됩니다.",
+        "en": "If you do not tap your card on the terminal when alighting, an additional fare will be charged.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-013",
+    "korean": "정류장",
+    "pos": "Noun",
+    "english": "bus stop",
+    "nuance": "Used specifically for buses (버스 정류장), including median-lane express stops along Gangnam-daero and Sejong-daero, as opposed to 역 for subway/train stations.",
+    "sentences": [
+      {
+        "ko": "회사 바로 앞에 판교 가는 광역버스 정류장이 있어서 출근이 편해요.",
+        "en": "There's an express bus stop to Pangyo right in front of my office, so commuting is convenient.",
+        "context": "Transit / Polite (-해요)"
+      },
+      {
+        "ko": "아직 두 정류장 남았으니까 천천히 나와도 돼.",
+        "en": "There are still two bus stops left, so you can take your time coming out.",
+        "context": "Meetup / Casual (-돼)"
+      },
+      {
+        "ko": "인천공항 리무진은 호텔 정문 앞 정류장에서 매시 정각에 출발합니다.",
+        "en": "The Incheon Airport limousine bus departs on the hour from the stop in front of the hotel main entrance.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-014",
+    "korean": "종점",
+    "pos": "Noun",
+    "english": "terminus, final stop on a route",
+    "nuance": "Used both literally for the end of a subway/bus line and wryly when someone falls asleep on the train after a long day or drinks.",
+    "sentences": [
+      {
+        "ko": "어제 회식하고 너무 피곤해서 지하철에서 졸다가 종점까지 갈 뻔했어요.",
+        "en": "I was so exhausted after yesterday's team dinner that I almost slept all the way to the final stop on the subway.",
+        "context": "Transit / Polite (-해요)"
+      },
+      {
+        "ko": "이 버스는 여기 근처가 종점이라 아침에도 거의 앉아서 갈 수 있어.",
+        "en": "This bus starts near its terminus around here, so you can almost always get a seat even in the morning.",
+        "context": "Meetup / Casual (-어)"
+      },
+      {
+        "ko": "본 열차는 대화역이 종점이며, 이후 차량기지로 입고됩니다.",
+        "en": "Daehwa Station is the final stop for this train, after which it will return to the depot.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-015",
+    "korean": "노선",
+    "pos": "Noun",
+    "english": "transit line, route (subway, bus, or flight)",
+    "nuance": "Refers to an established public transit or airline route (e.g., 지하철 노선, 신규 노선), distinct from 경로 which is a personal navigation route.",
+    "sentences": [
+      {
+        "ko": "GTX 노선이 개통되고 나서 수도권 이동 시간이 확실히 줄었어요.",
+        "en": "Since the GTX line opened, travel time across the metro area has definitely decreased.",
+        "context": "Transit / Polite (-해요)"
+      },
+      {
+        "ko": "버스 노선이 지난달에 살짝 바뀌었으니까 앱으로 한 번 확인해 봐.",
+        "en": "The bus route changed slightly last month, so check it once on the app.",
+        "context": "Meetup / Casual (-봐)"
+      },
+      {
+        "ko": "이번 분기부터 유럽 직항 노선 운항 횟수가 주 5회로 확대됩니다.",
+        "en": "Starting this quarter, direct flights on the European route will expand to five times a week.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-016",
+    "korean": "타다",
+    "pos": "Verb",
+    "english": "to ride, to board, to take (a vehicle or transit)",
+    "nuance": "The core everyday verb for getting into any vehicle—subway, bus, taxi, KTX, or a friend's car—as well as taking an elevator.",
+    "sentences": [
+      {
+        "ko": "오늘은 차를 두고 나와서 오랜만에 지하철을 탔어요.",
+        "en": "I left my car at home today and took the subway for the first time in a while.",
+        "context": "Transit / Polite (-해요)"
+      },
+      {
+        "ko": "비도 오는데 그냥 같이 택시 타고 성수동으로 넘어가자.",
+        "en": "Since it's raining, let's just share a taxi and head over to Seongsu-dong.",
+        "context": "Meetup / Casual (-자)"
+      },
+      {
+        "ko": "오전 9시 KTX를 타셔야 부산 본사 회의 시간에 맞추실 수 있습니다.",
+        "en": "You need to board the 9 a.m. KTX to make it on time for the meeting at the Busan headquarters.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-017",
+    "korean": "내리다",
+    "pos": "Verb",
+    "english": "to get off, to get out of (a vehicle or transit)",
+    "nuance": "Used for exiting a train, bus, taxi, or car; on crowded Seoul subways, '잠시 내리겠습니다' (Excuse me, getting off here) is an essential phrase.",
+    "sentences": [
+      {
+        "ko": "기사님, 저기 사거리 지나서 오른쪽 카페 앞에서 내려 주세요.",
+        "en": "Driver, please drop me off in front of the cafe on the right just past that intersection.",
+        "context": "Transit / Polite (-해요)"
+      },
+      {
+        "ko": "방금 을지로3가역에서 내렸어, 5분 뒤에 식당 도착할게.",
+        "en": "I just got off at Euljiro 3-ga Station—I'll be at the restaurant in five minutes.",
+        "context": "Meetup / Casual (-게)"
+      },
+      {
+        "ko": "광화문역에서 내리신 후 4번 출구 방향으로 이동하시면 됩니다.",
+        "en": "After getting off at Gwanghwamun Station, please head toward Exit 4.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-018",
+    "korean": "갈아타다",
+    "pos": "Verb",
+    "english": "to change / transfer (trains, buses, flights)",
+    "nuance": "The native-Korean, more conversational counterpart to 환승하다; sounds warmer and more natural in casual speech.",
+    "sentences": [
+      {
+        "ko": "고속터미널역에서 3호선으로 갈아타면 압구정까지 두 정거장이에요.",
+        "en": "If you change to Line 3 at Express Bus Terminal Station, it's just two stops to Apgujeong.",
+        "context": "Transit / Polite (-해요)"
+      },
+      {
+        "ko": "중간에 한 번 갈아타야 해서 차라리 택시 부르는 게 편할 수도 있어.",
+        "en": "You have to transfer once in the middle, so calling a taxi might actually be easier.",
+        "context": "Meetup / Casual (-어)"
+      },
+      {
+        "ko": "직항편이 매진되어 프랑크푸르트에서 한 차례 갈아타야 합니다.",
+        "en": "The direct flight is sold out, so we have to change planes once in Frankfurt.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-019",
+    "korean": "놓치다",
+    "pos": "Verb",
+    "english": "to miss (a train, bus, flight, or highway exit)",
+    "nuance": "Used both for missing scheduled transit (기차를 놓치다) and for missing a turn or highway IC while driving (분기점을 놓치다).",
+    "sentences": [
+      {
+        "ko": "눈앞에서 지하철 문이 닫히는 바람에 급행을 놓쳤어요.",
+        "en": "The subway doors closed right in front of me, so I missed the express.",
+        "context": "Transit / Polite (-해요)"
+      },
+      {
+        "ko": "잠깐 통화하다가 판교 IC 빠지는 곳을 놓쳐서 한참 돌아가야 해.",
+        "en": "I got distracted on a call and missed the Pangyo IC exit, so I have to make a big detour.",
+        "context": "Meetup / Casual (-해)"
+      },
+      {
+        "ko": "교통 체증 때문에 오전 항공편을 놓치지 않도록 평소보다 서둘러 출발했습니다.",
+        "en": "I left earlier than usual so as not to miss the morning flight due to traffic congestion.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-020",
+    "korean": "혼잡하다",
+    "pos": "Adjective",
+    "english": "crowded, congested, hectic",
+    "nuance": "Used for both crowded transit platforms/cars and heavily congested roads or intersections; slightly more polished than 복잡하다.",
+    "sentences": [
+      {
+        "ko": "금요일 저녁 강남역 사거리는 차량과 인파가 겹쳐서 정말 혼잡해요.",
+        "en": "On Friday evenings, Gangnam Station intersection is really congested with both cars and foot traffic.",
+        "context": "Transit / Polite (-해요)"
+      },
+      {
+        "ko": "출근 시간대라 신도림역이 너무 혼잡하네, 숨 막힐 정도야.",
+        "en": "Sindorim Station is so packed during the morning rush—it's almost suffocating.",
+        "context": "Meetup / Casual (-야)"
+      },
+      {
+        "ko": "명절 연휴를 앞두고 서울역 일대가 매우 혼잡할 것으로 예상됩니다.",
+        "en": "The area around Seoul Station is expected to be heavily congested ahead of the holiday break.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-021",
+    "korean": "한산하다",
+    "pos": "Adjective",
+    "english": "quiet, uncrowded, light (traffic or crowds)",
+    "nuance": "A pleasant word describing roads, cafes, or transit cars with light traffic and plenty of breathing room.",
+    "sentences": [
+      {
+        "ko": "일요일 아침 일찍 나왔더니 올림픽대로가 거짓말처럼 한산해요.",
+        "en": "Since I left early on Sunday morning, Olympic-daero is unbelievably clear and quiet.",
+        "context": "Transit / Polite (-해요)"
+      },
+      {
+        "ko": "점심시간 살짝 피해서 갔더니 광화문 거리도 한산하고 좋더라.",
+        "en": "When I went just past the lunch rush, the streets around Gwanghwamun were quiet and pleasant.",
+        "context": "Meetup / Casual (-더라)"
+      },
+      {
+        "ko": "평일 오후 2시경에는 지하철이 비교적 한산하여 이동하시기 수월합니다.",
+        "en": "Around 2 p.m. on weekdays, the subway is relatively uncrowded, making travel easy.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-022",
+    "korean": "우회하다",
+    "pos": "Verb",
+    "english": "to detour, to bypass (traffic or road closures)",
+    "nuance": "Common in Tmap/Naver Map navigation prompts and traffic broadcasts when avoiding accidents, protests around Gwanghwamun, or heavy bottlenecks.",
+    "sentences": [
+      {
+        "ko": "광화문 쪽에 집회가 있어서 남산 3호 터널로 우회하고 있어요.",
+        "en": "There's a rally near Gwanghwamun, so I'm detouring through Namsan Tunnel No. 3.",
+        "context": "Driving / Polite (-해요)"
+      },
+      {
+        "ko": "경부고속도로가 꽉 막혔다길래 국도로 우회했더니 오히려 빨랐어.",
+        "en": "I heard the Gyeongbu Expressway was gridlocked, so I detoured onto the national highway and it was actually faster.",
+        "context": "Meetup / Casual (-어)"
+      },
+      {
+        "ko": "전방 도로 공사로 인해 차량 통행이 제한되오니 인근 도로로 우회해 주십시오.",
+        "en": "Traffic is restricted due to road construction ahead; please detour via nearby roads.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-023",
+    "korean": "직진하다",
+    "pos": "Verb",
+    "english": "to go straight ahead",
+    "nuance": "Used both when giving driving directions to a taxi driver/navigation and when guiding someone on foot from a subway exit.",
+    "sentences": [
+      {
+        "ko": "출구에서 나오셔서 큰길 따라 200미터쯤 직진하시면 오른편에 있어요.",
+        "en": "Come out of the exit and go straight along the main road for about 200 meters; it's on your right.",
+        "context": "Transit / Polite (-해요)"
+      },
+      {
+        "ko": "저기 사거리에서 꺾지 말고 그냥 쭉 직진하면 주차장 입구 나와.",
+        "en": "Don't turn at that intersection—just keep going straight and the parking entrance will appear.",
+        "context": "Meetup / Casual (-아)"
+      },
+      {
+        "ko": "기사님, 다음 신호까지 직진하신 뒤에 유턴 부탁드립니다.",
+        "en": "Driver, please go straight until the next traffic light and then make a U-turn.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-024",
+    "korean": "좌회전",
+    "pos": "Noun",
+    "english": "left turn",
+    "nuance": "In Korea, unprotected left turns (비보호 좌회전) are common and clearly marked; pairs with 하다 to form the verb 좌회전하다.",
+    "sentences": [
+      {
+        "ko": "이 사거리는 좌회전 신호가 짧아서 한 번 놓치면 오래 기다려야 해요.",
+        "en": "The left-turn signal at this intersection is short, so if you miss it once you have to wait a long time.",
+        "context": "Driving / Polite (-해요)"
+      },
+      {
+        "ko": "주유소 지나자마자 바로 좌회전해서 골목으로 들어와.",
+        "en": "Make a left turn right after the gas station and pull into the alley.",
+        "context": "Meetup / Casual (-아)"
+      },
+      {
+        "ko": "비보호 좌회전 구간이므로 반대편 직진 차량을 반드시 확인하셔야 합니다.",
+        "en": "This is an unprotected left-turn zone, so you must check for oncoming straight traffic.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-025",
+    "korean": "우회전",
+    "pos": "Noun",
+    "english": "right turn",
+    "nuance": "Korea enforces strict pedestrian right-of-way rules on right turns (우회전 일시정지), making it a frequent topic among Seoul drivers.",
+    "sentences": [
+      {
+        "ko": "요즘은 우회전할 때 횡단보도 앞에서 무조건 일시정지해야 안전해요.",
+        "en": "These days, when making a right turn, you always have to come to a full stop before the crosswalk to be safe.",
+        "context": "Driving / Polite (-해요)"
+      },
+      {
+        "ko": "잠깐, 여기서 우회전해야 테헤란로 쪽으로 바로 빠져!",
+        "en": "Wait, you need to turn right here to merge straight onto Teheran-ro!",
+        "context": "Meetup / Casual (-어)"
+      },
+      {
+        "ko": "정문 앞 교차로에서 우회전하시면 지하 주차장 진입로가 나옵니다.",
+        "en": "If you make a right turn at the intersection in front of the main gate, you will see the underground parking ramp.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-026",
+    "korean": "유턴",
+    "pos": "Noun",
+    "english": "U-turn",
+    "nuance": "In Seoul, U-turns are only allowed at designated white dashed sections and often require waiting for a specific pedestrian or left-turn signal.",
+    "sentences": [
+      {
+        "ko": "길 건너편에 식당이 있어서 다음 신호에서 유턴해야 해요.",
+        "en": "The restaurant is on the opposite side of the road, so I need to make a U-turn at the next light.",
+        "context": "Driving / Polite (-해요)"
+      },
+      {
+        "ko": "여기 유턴 금지 구역이라서 한 블록 더 가서 돌아야겠네.",
+        "en": "This is a no-U-turn zone, so I'll have to go another block and loop around.",
+        "context": "Meetup / Casual (-네)"
+      },
+      {
+        "ko": "죄송하지만 여의도 공원 앞에서 유턴하신 뒤 반대편 정문에 내려 주십시오.",
+        "en": "Excuse me, could you make a U-turn in front of Yeouido Park and drop me off at the opposite main entrance?",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-027",
+    "korean": "차선",
+    "pos": "Noun",
+    "english": "traffic lane",
+    "nuance": "Essential for navigating Seoul's multi-lane boulevards and dedicated bus lanes (버스 전용차선), where changing lanes at the last moment is stressful.",
+    "sentences": [
+      {
+        "ko": "잠실대교 진입하기 전에 미리 2차선으로 옮겨 두는 게 편해요.",
+        "en": "It's much easier to move into the second lane ahead of time before entering Jamsil Bridge.",
+        "context": "Driving / Polite (-해요)"
+      },
+      {
+        "ko": "차선 변경하려고 깜빡이 켰는데 뒤차가 절대 안 비켜주네.",
+        "en": "I put my blinker on to change lanes, and the car behind me won't give an inch.",
+        "context": "Meetup / Casual (-네)"
+      },
+      {
+        "ko": "평일 출퇴근 시간에는 경부고속도로 버스 전용차선 단속이 엄격하게 시행됩니다.",
+        "en": "During weekday rush hours, bus-only lane enforcement on the Gyeongbu Expressway is strictly carried out.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-028",
+    "korean": "끼어들다",
+    "pos": "Verb",
+    "english": "to cut in, to merge abruptly (in traffic or a line)",
+    "nuance": "Used both for aggressive drivers cutting into a lane (끼어들기) and people cutting in line at a crowded bus stop or highway ramp.",
+    "sentences": [
+      {
+        "ko": "고속도로 나들목 앞에서는 얌체처럼 끼어드는 차들이 너무 많아요.",
+        "en": "There are way too many inconsiderate drivers cutting in right in front of the highway exit ramp.",
+        "context": "Driving / Polite (-해요)"
+      },
+      {
+        "ko": "깜빡이도 안 켜고 갑자기 끼어들어서 진짜 깜짝 놀랐어.",
+        "en": "That car cut in suddenly without even signaling—it really startled me.",
+        "context": "Meetup / Casual (-어)"
+      },
+      {
+        "ko": "교차로 꼬리물기와 무리한 끼어들기는 대형 사고의 원인이 됩니다.",
+        "en": "Blocking intersections and reckless cutting in are major causes of serious accidents.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-029",
+    "korean": "양보하다",
+    "pos": "Verb",
+    "english": "to yield, to give way (in traffic or a seat)",
+    "nuance": "Used for courteous defensive driving (양보 운전) as well as giving up a seat on the subway or letting someone merge smoothly.",
+    "sentences": [
+      {
+        "ko": "서로 조금씩만 양보하면 강남 출근길도 훨씬 덜 피곤할 텐데요.",
+        "en": "If everyone yielded just a little, the morning drive into Gangnam would be so much less exhausting.",
+        "context": "Driving / Polite (-해요)"
+      },
+      {
+        "ko": "차선 양보해 줬더니 앞차가 비상등 두 번 깜빡이고 가네, 기분 좋다.",
+        "en": "I let the car in front merge, and they blinked their hazard lights twice to say thanks—feels nice.",
+        "context": "Meetup / Casual (-다)"
+      },
+      {
+        "ko": "합류 구간에서는 무리하게 진입하지 마시고 지퍼 합류 방식으로 양보해 주십시오.",
+        "en": "In merging zones, please do not force your way in; yield using the zipper-merge pattern.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-030",
+    "korean": "정체",
+    "pos": "Noun",
+    "english": "traffic jam, congestion, bottleneck",
+    "nuance": "More formal and precise than 막힘, commonly heard on radio traffic reports and navigation apps (정체 구간, 극심한 정체).",
+    "sentences": [
+      {
+        "ko": "주말 오후에 용인 골프장에서 올라올 때는 늘 심한 정체를 각오해야 해요.",
+        "en": "When driving back up from a Yongin golf course on a weekend afternoon, you always have to brace for heavy congestion.",
+        "context": "Driving / Polite (-해요)"
+      },
+      {
+        "ko": "내비 보니까 한남대교 남단부터 정체 구간이 5킬로 넘게 빨갛네.",
+        "en": "Looking at the nav, the congested stretch south of Hannam Bridge is solid red for over five kilometers.",
+        "context": "Meetup / Casual (-네)"
+      },
+      {
+        "ko": "우천으로 인한 시내 전반의 정체로 도착이 15분가량 지연될 예정입니다.",
+        "en": "Due to citywide congestion caused by the rain, arrival is expected to be delayed by about 15 minutes.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-031",
+    "korean": "막히다",
+    "pos": "Verb",
+    "english": "to be congested, to be backed up (traffic)",
+    "nuance": "The #1 everyday verb Seoulites use to talk about traffic jams ('길이 엄청 막혀요', '차가 꽉 막혔어').",
+    "sentences": [
+      {
+        "ko": "비 오는 금요일 저녁이라 테헤란로가 주차장처럼 꽉 막혔어요.",
+        "en": "Because it's a rainy Friday evening, Teheran-ro is backed up like a parking lot.",
+        "context": "Driving / Polite (-해요)"
+      },
+      {
+        "ko": "올림픽대로가 생각보다 많이 막혀서 10분만 늦을게, 먼저 시키고 있어.",
+        "en": "Olympic-daero is way more backed up than I thought, so I'll be 10 minutes late—go ahead and order.",
+        "context": "Meetup / Casual (-어)"
+      },
+      {
+        "ko": "오전에는 판교 진입로가 자주 막히므로 지하철 신분당선 이용을 권해 드립니다.",
+        "en": "The road into Pangyo often backs up in the morning, so we recommend taking the Shinbundang Line subway.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-032",
+    "korean": "뚫리다",
+    "pos": "Verb",
+    "english": "to clear up, to open up (traffic or a new road)",
+    "nuance": "The satisfying opposite of 막히다—used when heavy traffic suddenly flows smoothly ('뻥 뚫렸어요') or when a new highway/subway line opens.",
+    "sentences": [
+      {
+        "ko": "신갈 분기점만 지나고 나니까 고속도로가 거짓말처럼 뻥 뚫렸어요.",
+        "en": "Once I got past the Singal Junction, the expressway opened right up like magic.",
+        "context": "Driving / Polite (-해요)"
+      },
+      {
+        "ko": "이 시간엔 강변북로가 시원하게 뚫려 있어서 25분이면 여의도 가.",
+        "en": "At this hour, Gangbyeonbuk-ro is wide open, so you can reach Yeouido in 25 minutes.",
+        "context": "Meetup / Casual (-가)"
+      },
+      {
+        "ko": "사고 차량 견인이 완료되면서 전 구간 교통 흐름이 정상적으로 뚫렸습니다.",
+        "en": "With the towing of the wrecked vehicle complete, traffic flow across all sections has cleared up normally.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-033",
+    "korean": "출퇴근 시간",
+    "pos": "Noun",
+    "english": "commuting hours, rush hour",
+    "nuance": "Literally 'going-to-work and leaving-work hours' (usually 7:30–9:30 a.m. and 6:00–8:00 p.m. in Seoul); widely used in scheduling meetings and appointments.",
+    "sentences": [
+      {
+        "ko": "출퇴근 시간에는 강남에서 차를 몰고 다니는 게 오히려 더 오래 걸려요.",
+        "en": "During commuting hours, driving around Gangnam actually takes longer.",
+        "context": "Transit / Polite (-해요)"
+      },
+      {
+        "ko": "출퇴근 시간 피해서 10시 반쯤 느긋하게 만나서 브런치 어때?",
+        "en": "How about avoiding rush hour and meeting around 10:30 for a relaxed brunch?",
+        "context": "Meetup / Casual (-어때)"
+      },
+      {
+        "ko": "출퇴근 시간대 혼잡을 줄이기 위해 유연근무제를 도입하여 운영하고 있습니다.",
+        "en": "We have implemented flexible working hours to reduce congestion during commuting hours.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-034",
+    "korean": "러시아워",
+    "pos": "Noun",
+    "english": "rush hour",
+    "nuance": "Common loanword used interchangeably with 출퇴근 시간, often highlighting peak congestion stress on roads or subway lines.",
+    "sentences": [
+      {
+        "ko": "여의도 러시아워에 택시 잡기가 하늘의 별 따기 수준이에요.",
+        "en": "Trying to catch a taxi during Yeouido rush hour is next to impossible.",
+        "context": "Transit / Polite (-해요)"
+      },
+      {
+        "ko": "러시아워 걸리기 전에 5시 반에는 판교에서 출발해야 안 밀려.",
+        "en": "We have to leave Pangyo by 5:30 before hitting rush hour so we don't get stuck.",
+        "context": "Meetup / Casual (-어)"
+      },
+      {
+        "ko": "외국인 임원진 공항 픽업 일정은 오후 러시아워를 감안해 여유 있게 잡았습니다.",
+        "en": "We built extra buffer into the airport pickup schedule for the visiting executives to account for afternoon rush hour.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-035",
+    "korean": "내비게이션",
+    "pos": "Noun",
+    "english": "GPS navigation (system or app)",
+    "nuance": "Almost always shortened to 내비 in spoken Korean; Seoul drivers rely heavily on Tmap (티맵), Kakao Navi, or Naver Map for real-time speed camera and traffic alerts.",
+    "sentences": [
+      {
+        "ko": "아무리 익숙한 길이라도 실시간 교통 상황 보려고 내비게이션은 꼭 켜고 다녀요.",
+        "en": "No matter how familiar the route is, I always turn on my GPS navigation to see real-time traffic.",
+        "context": "Driving / Polite (-해요)"
+      },
+      {
+        "ko": "내비게이션에 식당 이름 찍어 봐, 주차장 입구까지 정확하게 알려 줄 거야.",
+        "en": "Type the restaurant's name into the nav—it'll guide you right to the parking entrance.",
+        "context": "Meetup / Casual (-야)"
+      },
+      {
+        "ko": "신설 도로가 아직 반영되지 않았으니 내비게이션 업데이트를 먼저 진행해 주십시오.",
+        "en": "The newly opened road isn't reflected yet, so please update the navigation system first.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-036",
+    "korean": "경로",
+    "pos": "Noun",
+    "english": "route, itinerary, navigation path",
+    "nuance": "Standard term in GPS and map apps (추천 경로, 무료 도로 경로, 최단 경로) for choosing how to get from A to B.",
+    "sentences": [
+      {
+        "ko": "티맵에서 추천 경로 말고 통행료 덜 나오는 무료 도로 경로로 바꿨어요.",
+        "en": "Instead of Tmap's recommended route, I switched to the toll-free route.",
+        "context": "Driving / Polite (-해요)"
+      },
+      {
+        "ko": "차가 너무 막히길래 내비가 갑자기 새로운 경로를 탐색하더라.",
+        "en": "Traffic was so bad that the nav suddenly recalculated a new route.",
+        "context": "Meetup / Casual (-더라)"
+      },
+      {
+        "ko": "고객사 방문 일정에 맞춰 가장 효율적인 이동 경로를 미리 정리해 두었습니다.",
+        "en": "I have mapped out the most efficient travel route in advance to fit our client visit schedule.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-037",
+    "korean": "고속도로",
+    "pos": "Noun",
+    "english": "expressway, highway",
+    "nuance": "Connects Seoul to Bundang/Suwon/Busan (경부고속도로), Gangwon-do (영동·서울양양고속도로), and golf courses or weekend getaways.",
+    "sentences": [
+      {
+        "ko": "토요일 새벽에 서울양양고속도로 타고 강릉 다녀왔는데 드라이브하기 좋았어요.",
+        "en": "I drove to Gangneung early Saturday morning on the Seoul-Yangyang Expressway, and it was a great drive.",
+        "context": "Driving / Polite (-해요)"
+      },
+      {
+        "ko": "고속도로 올라타기 전에 커피 한 잔씩 사서 출발하자.",
+        "en": "Let's each grab a coffee before getting on the expressway.",
+        "context": "Meetup / Casual (-자)"
+      },
+      {
+        "ko": "장거리 출장 시 고속도로 통행료 영수증은 법인카드 내역과 함께 정산하시면 됩니다.",
+        "en": "For long-distance business trips, please submit expressway toll receipts along with your corporate card statement.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-038",
+    "korean": "톨게이트",
+    "pos": "Noun",
+    "english": "tollgate, toll plaza",
+    "nuance": "Major gateways around Seoul like 서울 톨게이트 (궁내동) and 판교 톨게이트 serve as classic geographical checkpoints when coordinating drives.",
+    "sentences": [
+      {
+        "ko": "지금 막 서울 톨게이트 지나고 있으니까 30분 뒤면 분당에 도착해요.",
+        "en": "I'm just passing through the Seoul Tollgate now, so I'll reach Bundang in 30 minutes.",
+        "context": "Driving / Polite (-해요)"
+      },
+      {
+        "ko": "톨게이트 빠져나와서 바로 오른쪽에 있는 만남의 광장에서 만나자.",
+        "en": "Let's meet at the rest plaza right on the right after exiting the tollgate.",
+        "context": "Meetup / Casual (-자)"
+      },
+      {
+        "ko": "출근 시간대 판교 톨게이트 인근 정체가 잦으니 일정을 넉넉히 잡아 주십시오.",
+        "en": "Congestion near Pangyo Tollgate is frequent during morning rush hour, so please leave ample buffer in the schedule.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-039",
+    "korean": "하이패스",
+    "pos": "Noun",
+    "english": "Hi-Pass (electronic toll collection system)",
+    "nuance": "Korea's wireless expressway toll system; virtually every regular driver in Seoul keeps a Hi-Pass card in their windshield/mirror transceiver to breeze through blue-marked lanes.",
+    "sentences": [
+      {
+        "ko": "하이패스 단말기에 카드가 안 꽂혀 있어서 톨게이트 지나갈 때 경고음이 났어요.",
+        "en": "My card wasn't inserted into the Hi-Pass terminal, so an alert beeped when I drove through the tollgate.",
+        "context": "Driving / Polite (-해요)"
+      },
+      {
+        "ko": "다차로 하이패스 생긴 뒤로 톨게이트 앞에서 속도 확 줄일 일이 없어져서 편해.",
+        "en": "Since multi-lane Hi-Pass was installed, it's so convenient not having to slam on the brakes at the tollgate.",
+        "context": "Meetup / Casual (-해)"
+      },
+      {
+        "ko": "법인 차량에는 모두 후불 하이패스 카드가 등록되어 있습니다.",
+        "en": "All company vehicles are registered with postpaid Hi-Pass cards.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-040",
+    "korean": "휴게소",
+    "pos": "Noun",
+    "english": "highway rest stop / service area",
+    "nuance": "Korean highway 휴게소 are famous for spotless restrooms, quality coffee, and iconic snacks like walnut pastries (호두과자), roasted potatoes (알감자), and spicy beef soup.",
+    "sentences": [
+      {
+        "ko": "여주 골프장 내려가는 길에 덕평 휴게소에서 잠깐 쉬었다 가요.",
+        "en": "Let's make a quick pit stop at Deokpyeong Rest Area on the way down to the Yeoju golf course.",
+        "context": "Driving / Polite (-해요)"
+      },
+      {
+        "ko": "휴게소 들르면 나도 따끈한 호두과자랑 아메리카노 하나만 사다 줘.",
+        "en": "If you stop by the rest area, grab me some warm walnut pastries and an Americano too.",
+        "context": "Meetup / Casual (-줘)"
+      },
+      {
+        "ko": "장거리 운전 중 졸음을 예방하기 위해 2시간마다 휴게소에서 휴식을 취하시기 바랍니다.",
+        "en": "To prevent drowsiness during long-distance driving, please take a break at a rest area every two hours.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-041",
+    "korean": "안전벨트",
+    "pos": "Noun",
+    "english": "seatbelt",
+    "nuance": "Mandatory for all seats—including rear passengers—in Korea; pairs naturally with 매다 (to fasten) or 착용하다 (formal).",
+    "sentences": [
+      {
+        "ko": "이제 고속도로로 올라가니까 뒷좌석에서도 안전벨트 꼭 매세요.",
+        "en": "We're getting onto the expressway now, so please fasten your seatbelt in the back seat too.",
+        "context": "Driving / Polite (-해요)"
+      },
+      {
+        "ko": "안전벨트 안 매면 경고음이 계속 울리니까 출발하기 전에 먼저 매.",
+        "en": "The chime keeps going off if you don't buckle up, so put your seatbelt on before we roll.",
+        "context": "Meetup / Casual (-매)"
+      },
+      {
+        "ko": "모든 탑승객께서는 차량 출발 전 전 좌석 안전벨트를 착용해 주시기 바랍니다.",
+        "en": "All passengers are kindly asked to fasten their seatbelts in every seat before departure.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-042",
+    "korean": "주유하다",
+    "pos": "Verb",
+    "english": "to refuel, to fill up on gas",
+    "nuance": "More refined than 기름 넣다; most urban Seoul gas stations are self-service (셀프 주유소) and drivers often check Opinet or Tmap for cheaper stations.",
+    "sentences": [
+      {
+        "ko": "내일 아침에 춘천 가야 해서 퇴근길에 미리 주유하고 들어가려고요.",
+        "en": "I have to drive to Chuncheon tomorrow morning, so I'm going to refuel on my way home tonight.",
+        "context": "Driving / Polite (-해요)"
+      },
+      {
+        "ko": "기름이 바닥이라 잠깐 셀프 주유소 들러서 주유만 하고 갈게.",
+        "en": "I'm running on empty, so let me make a quick stop at a self-serve station to refuel first.",
+        "context": "Meetup / Casual (-게)"
+      },
+      {
+        "ko": "법인 차량을 반납하실 때는 반드시 가득 주유한 상태로 입고해 주십시오.",
+        "en": "When returning a company vehicle, please make sure it is brought back with a full tank.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-043",
+    "korean": "전기차 충전",
+    "pos": "Noun",
+    "english": "EV charging (electric vehicle charging)",
+    "nuance": "A major everyday part of modern Seoul driving, with rapid chargers (급속 충전) at highway rest stops and slow chargers (완속 충전) in apartment/office basements.",
+    "sentences": [
+      {
+        "ko": "식사하는 동안 지하 주차장에서 전기차 충전 걸어 두면 딱 맞겠어요.",
+        "en": "Plugging in for EV charging in the underground lot while we eat will work out perfectly.",
+        "context": "Driving / Polite (-해요)"
+      },
+      {
+        "ko": "휴게소에 전기차 충전 자리가 다 차 있어서 15분 정도 기다려야 해.",
+        "en": "All the EV charging spots at the rest area are taken, so I have to wait about 15 minutes.",
+        "context": "Meetup / Casual (-해)"
+      },
+      {
+        "ko": "당사 본관 지하 2층에 방문객용 급속 전기차 충전 시설이 마련되어 있습니다.",
+        "en": "Fast EV charging facilities for visitors are available on B2 of our main building.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-044",
+    "korean": "과속",
+    "pos": "Noun",
+    "english": "speeding",
+    "nuance": "Seoul and Korean expressways are densely monitored by fixed and section speed cameras (구간 단속), so Tmap alerts for 과속 카메라 are part of every drive.",
+    "sentences": [
+      {
+        "ko": "강변북로에 구간 단속이 많아서 과속하면 바로 과태료 날아와요.",
+        "en": "There are lots of average-speed camera zones on Gangbyeonbuk-ro, so if you speed you'll get a fine right away.",
+        "context": "Driving / Polite (-해요)"
+      },
+      {
+        "ko": "좀 늦어도 괜찮으니까 절대 과속하지 말고 안전하게 와.",
+        "en": "It's fine even if you're a little late—don't speed at all and just drive safely.",
+        "context": "Meetup / Casual (-와)"
+      },
+      {
+        "ko": "어린이 보호구역 및 도심 간선도로에서의 과속은 엄격히 단속되고 있습니다.",
+        "en": "Speeding in school zones and along urban arterial roads is strictly enforced.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-045",
+    "korean": "신호등",
+    "pos": "Noun",
+    "english": "traffic light, traffic signal",
+    "nuance": "Used constantly for giving landmarks ('두 번째 신호등에서 우회전하세요') and complaining about poorly timed downtown signals.",
+    "sentences": [
+      {
+        "ko": "저기 앞 신호등만 건너면 우리가 예약한 일식당이 바로 보여요.",
+        "en": "As soon as you cross the traffic light just ahead, you'll see the Japanese restaurant we reserved.",
+        "context": "Transit / Polite (-해요)"
+      },
+      {
+        "ko": "이 구간은 신호등이 줄줄이 빨간불에 걸려서 흐름이 자꾸 끊기네.",
+        "en": "You hit red lights one after another on this stretch, so the flow keeps getting cut off.",
+        "context": "Meetup / Casual (-네)"
+      },
+      {
+        "ko": "사거리 신호등 고장으로 현재 교통경찰이 현장에서 수신호로 통제하고 있습니다.",
+        "en": "Due to a traffic light malfunction at the intersection, traffic police are currently directing cars by hand.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-046",
+    "korean": "횡단보도",
+    "pos": "Noun",
+    "english": "crosswalk, pedestrian crossing",
+    "nuance": "Standard term for street crossings; Seoul also has many large diagonal scramble crosswalks (대각선 횡단보도) in areas like Yeouido, Gwanghwamun, and Gangnam.",
+    "sentences": [
+      {
+        "ko": "지하도로 내려가지 마시고 위에 대각선 횡단보도로 건너오시는 게 훨씬 빨라요.",
+        "en": "Don't go down into the underpass—crossing over the diagonal crosswalk up top is much faster.",
+        "context": "Transit / Polite (-해요)"
+      },
+      {
+        "ko": "나 지금 횡단보도 신호 기다리는 중이야, 건너면 바로 너 보일 듯해.",
+        "en": "I'm waiting at the crosswalk light right now—once I cross, I'll probably spot you right away.",
+        "context": "Meetup / Casual (-해)"
+      },
+      {
+        "ko": "횡단보도에 보행자가 진입하려는 경우 차량은 반드시 정지선 앞에서 멈춰야 합니다.",
+        "en": "When a pedestrian is about to step into a crosswalk, vehicles must come to a stop before the stop line.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-047",
+    "korean": "보도",
+    "pos": "Noun",
+    "english": "sidewalk, pedestrian walkway",
+    "nuance": "Slightly more formal/official than 인도, often heard in news, signage, or when referring to wide tree-lined walkways like 보행자 전용 보도.",
+    "sentences": [
+      {
+        "ko": "요즘 광화문 일대 보도가 넓게 정비되어서 산책하듯 걷기 참 좋아요.",
+        "en": "The sidewalks around Gwanghwamun have been widened nicely lately, so it's lovely for strolling.",
+        "context": "Transit / Polite (-해요)"
+      },
+      {
+        "ko": "보도 블록이 미끄러우니까 비 올 때는 구두 신고 조심해서 걸어.",
+        "en": "The sidewalk pavers get slippery, so walk carefully in dress shoes when it rains.",
+        "context": "Meetup / Casual (-어)"
+      },
+      {
+        "ko": "전동 킥보드의 보도 주행은 안전사고 위험이 높아 법으로 금지되어 있습니다.",
+        "en": "Riding electric scooters on the sidewalk carries a high risk of accidents and is prohibited by law.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-048",
+    "korean": "일방통행",
+    "pos": "Noun",
+    "english": "one-way street / one-way traffic",
+    "nuance": "Very common in trendy, dense dining and cafe neighborhoods like Cheongdam, Garosu-gil, Hannam-dong, and Seorae Village where narrow streets run one way.",
+    "sentences": [
+      {
+        "ko": "서래마을 안쪽은 일방통행 골목이 많아서 내비 안내를 잘 보셔야 해요.",
+        "en": "Inside Seorae Village there are lots of one-way alleys, so you have to watch the GPS carefully.",
+        "context": "Driving / Polite (-해요)"
+      },
+      {
+        "ko": "여기 일방통행이라 역주행하면 안 돼, 한 바퀴 크게 돌아서 진입하자.",
+        "en": "This is a one-way street so we can't go against traffic—let's loop around the block and enter.",
+        "context": "Meetup / Casual (-자)"
+      },
+      {
+        "ko": "본 건물 후면 진입로는 일방통행 구간이므로 정문 방면에서 우회 진입해 주십시오.",
+        "en": "The rear entrance to this building is a one-way street, so please loop around from the main gate side.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-049",
+    "korean": "공사 중",
+    "pos": "Phrase",
+    "english": "under construction, roadwork in progress",
+    "nuance": "Frequently seen on yellow signs across Seoul for subway extensions, utility work, or bridge repairs; useful for explaining unexpected delays.",
+    "sentences": [
+      {
+        "ko": "회사 앞 도로가 야간 공사 중이라서 차선이 하나 줄어들었어요.",
+        "en": "The road in front of the office is under night construction, so we're down a lane.",
+        "context": "Driving / Polite (-해요)"
+      },
+      {
+        "ko": "3번 출구가 에스컬레이터 공사 중이래, 2번 출구로 나와서 만나자.",
+        "en": "Exit 3 has escalator construction going on—come out of Exit 2 and let's meet there.",
+        "context": "Meetup / Casual (-자)"
+      },
+      {
+        "ko": "지하 주차장 바닥 보수 공사 중으로 일부 구역의 주차가 제한됩니다.",
+        "en": "Parking is restricted in some sections due to ongoing floor repair construction in the underground lot.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-050",
+    "korean": "주차장",
+    "pos": "Noun",
+    "english": "parking lot, parking garage",
+    "nuance": "Checking whether a venue has a proper 주차장 (especially mechanical vs. self-parking) is almost always step one before driving to a Seoul dinner or meeting.",
+    "sentences": [
+      {
+        "ko": "이 식당은 건물 뒤에 공영 주차장이 있어서 차 가지고 오셔도 편해요.",
+        "en": "This restaurant has a public parking lot right behind the building, so it's easy even if you drive.",
+        "context": "Driving / Polite (-해요)"
+      },
+      {
+        "ko": "기계식 주차장은 SUV 안 들어갈 수도 있으니까 미리 전화해 봐.",
+        "en": "An SUV might not fit in a mechanical parking garage, so call ahead to check.",
+        "context": "Meetup / Casual (-봐)"
+      },
+      {
+        "ko": "행사 당일 본사 주차장이 혼잡할 수 있으니 가급적 대중교통을 이용해 주십시오.",
+        "en": "The headquarters parking garage may be crowded on the event day, so please use public transit if possible.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-051",
+    "korean": "만차",
+    "pos": "Noun",
+    "english": "full (parking lot or train/bus)",
+    "nuance": "The dreaded red LED sign '만차' at the entrance of Gangnam, Hannam, or department store parking garages on weekends.",
+    "sentences": [
+      {
+        "ko": "백화점 주차장이 벌써 만차라서 길가에 대기 줄이 엄청 길어요.",
+        "en": "The department store garage is already full, so the waiting line along the street is huge.",
+        "context": "Driving / Polite (-해요)"
+      },
+      {
+        "ko": "지하가 만차래, 옆 건물 유료 주차장에 대고 걸어갈게.",
+        "en": "They say the basement lot is full—I'll park in the paid lot next door and walk over.",
+        "context": "Meetup / Casual (-게)"
+      },
+      {
+        "ko": "오전 10시 이후에는 외부 방문객 주차 구역이 만차될 가능성이 높습니다.",
+        "en": "After 10 a.m., the external visitor parking area is very likely to be full.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-052",
+    "korean": "발렛파킹",
+    "pos": "Noun",
+    "english": "valet parking",
+    "nuance": "Ubiquitous at upscale restaurants, cafes, and clinics in Cheongdam, Apgujeong, Hannam-dong, and Seorae Village (usually 3,000–5,000 KRW; often shortened to 발렛).",
+    "sentences": [
+      {
+        "ko": "청담동은 주차가 까다로운데 다행히 그 와인바는 발렛파킹이 돼요.",
+        "en": "Parking in Cheongdam-dong is tricky, so luckily that wine bar offers valet parking.",
+        "context": "Driving / Polite (-해요)"
+      },
+      {
+        "ko": "발렛파킹 현금이나 계좌이체만 받는 곳도 있으니까 미리 확인해 두자.",
+        "en": "Some valet stands only take cash or bank transfers, so let's check beforehand.",
+        "context": "Meetup / Casual (-자)"
+      },
+      {
+        "ko": "귀빈 차량은 호텔 로비 정문에서 무료 발렛파킹 서비스를 이용하실 수 있습니다.",
+        "en": "VIP vehicles may use complimentary valet parking right at the hotel main lobby entrance.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-053",
+    "korean": "주차비",
+    "pos": "Noun",
+    "english": "parking fee",
+    "nuance": "Downtown and Gangnam parking rates can add up fast (6,000–10,000 KRW per hour), so asking '주차 지원 되나요?' (Do you validate parking?) is second nature.",
+    "sentences": [
+      {
+        "ko": "강남 오피스 빌딩은 주차 지원 안 받으면 주차비가 밥값보다 더 나와요.",
+        "en": "At Gangnam office buildings, if you don't get parking validation, the parking fee costs more than the meal.",
+        "context": "Driving / Polite (-해요)"
+      },
+      {
+        "ko": "식당에서 두 시간 무료 넣어 줬으니까 추가 주차비는 얼마 안 나올 거야.",
+        "en": "The restaurant registered two free hours, so the extra parking fee won't be much.",
+        "context": "Meetup / Casual (-야)"
+      },
+      {
+        "ko": "방문객께서는 안내 데스크에서 차량 번호를 등록하시면 3시간 주차비가 면제됩니다.",
+        "en": "Visitors who register their license plate at the reception desk receive three hours of waived parking fees.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-054",
+    "korean": "정산하다",
+    "pos": "Verb",
+    "english": "to settle up / pay (parking fee, transit fare, or shared expenses)",
+    "nuance": "Used both at unmanned parking kiosks (사전 정산하다—pre-paying before exiting) and when splitting taxi/valet/dinner costs with friends via KakaoPay.",
+    "sentences": [
+      {
+        "ko": "출차할 때 막히니까 엘리베이터 옆 무인기에서 주차비 먼저 정산하고 나가요.",
+        "en": "It backs up at the exit gate, so let's settle the parking fee at the kiosk by the elevator first.",
+        "context": "Driving / Polite (-해요)"
+      },
+      {
+        "ko": "오늘 대리비랑 고속도로 톨비는 나중에 카카오페이로 깔끔하게 정산하자.",
+        "en": "Let's neatly settle today's designated driver fee and highway tolls later on KakaoPay.",
+        "context": "Meetup / Casual (-자)"
+      },
+      {
+        "ko": "출장 중 발생한 교통비는 영수증을 첨부하여 월말에 일괄 정산하시면 됩니다.",
+        "en": "Please attach receipts for transit expenses incurred during the business trip and settle them together at month-end.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-055",
+    "korean": "대리운전",
+    "pos": "Noun",
+    "english": "designated driver service (they drive your car home)",
+    "nuance": "A cornerstone of adult social life in Seoul; if you drove to dinner and end up having even a single drink, you call a 대리 기사 via Kakao T (colloquially 대리 부르다).",
+    "sentences": [
+      {
+        "ko": "오늘 와인 한 잔 마셨으니 절대 운전하지 마시고 카카오 T로 대리운전 부르세요.",
+        "en": "You had a glass of wine tonight, so don't drive at all—call a designated driver on Kakao T.",
+        "context": "Driving / Polite (-해요)"
+      },
+      {
+        "ko": "연말이라 대리운전 배차가 잘 안 잡히네, 10분만 더 기다려 보자.",
+        "en": "It's year-end so it's hard to get a designated driver matched—let's wait just 10 more minutes.",
+        "context": "Meetup / Casual (-자)"
+      },
+      {
+        "ko": "저녁 만찬 후 음주를 하신 임직원분들께는 법인 제휴 대리운전 서비스를 지원합니다.",
+        "en": "For executives and staff who consume alcohol after dinner, our corporate-partnered designated driver service is provided.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-056",
+    "korean": "택시 잡다",
+    "pos": "Phrase",
+    "english": "to hail / catch a taxi",
+    "nuance": "Covers both hailing a cab on the street and getting matched on an app; famously tough in Gangnam, Euljiro, or Hongdae late on rainy Friday nights.",
+    "sentences": [
+      {
+        "ko": "비가 오기 시작해서 그런지 광화문 앞에서 택시 잡기가 너무 힘들어요.",
+        "en": "Maybe because it started raining, it's really tough to catch a taxi in front of Gwanghwamun.",
+        "context": "Transit / Polite (-해요)"
+      },
+      {
+        "ko": "여기서 택시 잡기 애매하니까 큰길로 조금만 걸어 나가서 부르자.",
+        "en": "It's awkward to catch a taxi here, so let's walk out to the main road and call one.",
+        "context": "Meetup / Casual (-자)"
+      },
+      {
+        "ko": "심야 시간대에는 일반 택시 잡기가 어려우므로 사전에 예약 차량을 배정해 두었습니다.",
+        "en": "Because catching a regular taxi late at night is difficult, we have arranged a reserved car in advance.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-057",
+    "korean": "호출하다",
+    "pos": "Verb",
+    "english": "to call / hail via app (a taxi, Venti, or designated driver)",
+    "nuance": "The standard verb used inside apps like Kakao T, Uber/UT, and Tada (택시를 호출하다, 대리를 호출하다).",
+    "sentences": [
+      {
+        "ko": "짐이 많아서 일반 택시 말고 카카오 T 벤티로 호출했어요.",
+        "en": "I have a lot of luggage, so I hailed a Kakao T Venti instead of a regular taxi.",
+        "context": "Transit / Polite (-해요)"
+      },
+      {
+        "ko": "나 방금 택시 호출했는데 3분 뒤에 온대, 계산하고 바로 나가자.",
+        "en": "I just called a taxi and it says it'll be here in 3 minutes—let's pay and head right out.",
+        "context": "Meetup / Casual (-자)"
+      },
+      {
+        "ko": "미팅 종료 10분 전에 로비 앞으로 의전 차량을 호출해 드리겠습니다.",
+        "en": "I will call the executive car to the front lobby ten minutes before the meeting ends.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-058",
+    "korean": "카풀",
+    "pos": "Noun",
+    "english": "carpool, sharing a ride",
+    "nuance": "Very common among colleagues commuting from Bundang/Yongin/Ilsan or golf buddies driving together to a weekend course to split tolls and driving duty.",
+    "sentences": [
+      {
+        "ko": "이번 토요일 여주 라운딩 갈 때 판교에서 만나서 카풀하고 가요.",
+        "en": "When we go to our Yeoju golf round this Saturday, let's meet in Pangyo and carpool down.",
+        "context": "Driving / Polite (-해요)"
+      },
+      {
+        "ko": "방향이 딱 같으니까 굳이 차 두 대 끌지 말고 나랑 카풀하자.",
+        "en": "We're heading the exact same way, so don't take two cars—let's carpool with me.",
+        "context": "Meetup / Casual (-자)"
+      },
+      {
+        "ko": "외근 일정이 겹치는 팀원들끼리는 가급적 카풀을 통해 이동해 주시기 바랍니다.",
+        "en": "Team members with overlapping off-site schedules are encouraged to travel together via carpool.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-059",
+    "korean": "픽업하다",
+    "pos": "Verb",
+    "english": "to pick someone up (by car)",
+    "nuance": "Extremely natural everyday loanword in Seoul for picking up friends, colleagues, or guests from airports, KTX stations, or subway exits.",
+    "sentences": [
+      {
+        "ko": "내일 인천공항 도착하시는 시간에 맞춰 제가 차로 픽업하러 갈게요.",
+        "en": "I'll drive over to pick you up right on time when you land at Incheon Airport tomorrow.",
+        "context": "Driving / Polite (-해요)"
+      },
+      {
+        "ko": "성수역 3번 출구 앞에 서 있어, 5분 뒤에 차 대고 픽업할게.",
+        "en": "Stand in front of Seongsu Station Exit 3—I'll pull up and pick you up in five minutes.",
+        "context": "Meetup / Casual (-게)"
+      },
+      {
+        "ko": "해외 본사 대표님 도착 일정에 맞춰 제2여객터미널에서 직접 픽업할 예정입니다.",
+        "en": "We plan to pick up the overseas headquarters CEO directly at Terminal 2 upon arrival.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-060",
+    "korean": "데려다주다",
+    "pos": "Verb",
+    "english": "to give someone a ride / drop someone off / walk someone home",
+    "nuance": "Warm, considerate verb used when driving a friend or colleague home or to the nearest major station after a dinner or golf outing.",
+    "sentences": [
+      {
+        "ko": "집 가는 방향이 비슷하니까 압구정역까지 차로 데려다드릴게요.",
+        "en": "We're headed in a similar direction, so let me give you a ride to Apgujeong Station.",
+        "context": "Driving / Polite (-해요)"
+      },
+      {
+        "ko": "비도 오고 늦었는데 택시 잡지 마, 내가 집 앞까지 데려다줄게.",
+        "en": "It's raining and late, so don't catch a cab—I'll drive you right to your door.",
+        "context": "Meetup / Casual (-게)"
+      },
+      {
+        "ko": "만찬 종료 후 고객사 임원분들은 숙소 호텔까지 안전하게 데려다드렸습니다.",
+        "en": "After the dinner concluded, we safely drove the client executives back to their hotel.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-061",
+    "korean": "마중 나가다",
+    "pos": "Phrase",
+    "english": "to go out to meet / greet someone arriving",
+    "nuance": "Carries a warm, welcoming nuance—going to the airport arrivals hall, KTX platform, or building lobby to receive a guest, partner, or friend.",
+    "sentences": [
+      {
+        "ko": "오랜만에 한국에 들어오는 친구라서 인천공항으로 마중 나가려고요.",
+        "en": "A friend is visiting Korea for the first time in a long while, so I'm going to Incheon Airport to meet them.",
+        "context": "Transit / Polite (-해요)"
+      },
+      {
+        "ko": "식당이 골목 안쪽이라 찾기 어려울 텐데 내가 큰길까지 마중 나갈게.",
+        "en": "The restaurant is tucked in an alley so it'll be hard to find—I'll walk out to the main road to meet you.",
+        "context": "Meetup / Casual (-게)"
+      },
+      {
+        "ko": "협력사 대표님 도착 10분 전에 1층 로비로 마중 나가겠습니다.",
+        "en": "I will go down to the first-floor lobby ten minutes early to greet the partner company's CEO.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-062",
+    "korean": "배웅하다",
+    "pos": "Verb",
+    "english": "to see someone off",
+    "nuance": "In Korean etiquette, seeing a business guest or friend off to the elevator, lobby, or taxi door (배웅) is a deeply appreciated gesture of respect.",
+    "sentences": [
+      {
+        "ko": "식사 잘 하셨나요? 택시 타시는 데까지 잠깐 배웅해 드릴게요.",
+        "en": "Did you enjoy the meal? Let me walk you out and see you off to your taxi.",
+        "context": "Meetup / Polite (-해요)"
+      },
+      {
+        "ko": "여기까지만 배웅해, 날도 추운데 어서 안으로 들어가.",
+        "en": "Just see me off this far—it's cold out, so hurry back inside.",
+        "context": "Meetup / Casual (-어)"
+      },
+      {
+        "ko": "회의를 마친 뒤 건물 정문 차량 탑승 구역까지 정중히 배웅했습니다.",
+        "en": "After the meeting ended, we courteously saw them off to the vehicle boarding area at the main entrance.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-063",
+    "korean": "길치",
+    "pos": "Noun",
+    "english": "person with a terrible sense of direction",
+    "nuance": "A lighthearted, self-deprecating word (paired with 음치 tone-deaf, 박치 no rhythm) used often when laughing about getting lost even with Naver Map open.",
+    "sentences": [
+      {
+        "ko": "제가 워낙 길치라서 네이버 지도 보고 걸어도 가끔 반대로 가요.",
+        "en": "I have such a terrible sense of direction that even while looking at Naver Map I sometimes walk the wrong way.",
+        "context": "Meetup / Polite (-해요)"
+      },
+      {
+        "ko": "너 길치잖아, 지하철 출구 나오자마자 나한테 전화해!",
+        "en": "You have no sense of direction—call me the second you step out of the subway exit!",
+        "context": "Meetup / Casual (-해)"
+      },
+      {
+        "ko": "제가 초행길에 약간의 길치 기질이 있어 미리 건물 위치를 확인해 두었습니다.",
+        "en": "I tend to be a bit directionally challenged in unfamiliar areas, so I checked the building's location in advance.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-064",
+    "korean": "골목",
+    "pos": "Noun",
+    "english": "alley, side street, lane",
+    "nuance": "Seoul's best hidden restaurants, LP bars, and quiet cafes are almost always tucked inside 골목—such as Euljiro, Ikseon-dong, Seongsu, or Hannam.",
+    "sentences": [
+      {
+        "ko": "큰길에서 바로 오른쪽 골목으로 들어가면 아주 조용한 찻집이 나와요.",
+        "en": "If you turn right into the alley right off the main road, you'll find a very quiet teahouse.",
+        "context": "Meetup / Polite (-해요)"
+      },
+      {
+        "ko": "을지로 노포들은 죄다 좁은 골목 안에 숨어 있어서 처음엔 못 찾겠더라.",
+        "en": "All the classic Euljiro spots are hidden in narrow alleys, so I couldn't find them at first.",
+        "context": "Meetup / Casual (-더라)"
+      },
+      {
+        "ko": "식당 주변 골목이 협소하여 대형 차량 진입이 어려우니 대로변 하차를 권장합니다.",
+        "en": "The side streets around the restaurant are narrow and hard for large vehicles to enter, so we recommend dropping off on the main avenue.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-065",
+    "korean": "이정표",
+    "pos": "Noun",
+    "english": "road sign, directional signpost, milestone",
+    "nuance": "Used literally for green/blue highway signs and subway direction boards, and figuratively for major milestones or guiding landmarks.",
+    "sentences": [
+      {
+        "ko": "서울역 환승 구역은 복잡한데 바닥에 붙은 이정표 따라가면 쉬워요.",
+        "en": "The transfer area at Seoul Station is maze-like, but if you follow the signs on the floor it's easy.",
+        "context": "Transit / Polite (-해요)"
+      },
+      {
+        "ko": "고속도로 분기점 이정표 놓치지 말고 분당 방면으로 빠져.",
+        "en": "Don't miss the highway junction sign and take the exit toward Bundang.",
+        "context": "Meetup / Casual (-어)"
+      },
+      {
+        "ko": "행사장 건물 로비부터 회의실까지 안내 이정표를 구간별로 설치해 두었습니다.",
+        "en": "We have placed directional signs at every turn from the venue lobby to the conference room.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-066",
+    "korean": "도보",
+    "pos": "Noun",
+    "english": "on foot, walking (distance/time)",
+    "nuance": "Used primarily with time expressions like '도보 5분' (a 5-minute walk)—standard in real estate listings, calendar invites, and Naver Map directions.",
+    "sentences": [
+      {
+        "ko": "여의도역에서 사무실까지 도보 7분 정도라 날씨 좋을 땐 걸어 다녀요.",
+        "en": "It's about a 7-minute walk from Yeouido Station to the office, so I walk when the weather is nice.",
+        "context": "Transit / Polite (-해요)"
+      },
+      {
+        "ko": "그 식당 합정역에서 도보 10분 거리니까 천천히 얘기하면서 걸어가자.",
+        "en": "That restaurant is a 10-minute walk from Hapjeong Station, so let's stroll over while catching up.",
+        "context": "Meetup / Casual (-자)"
+      },
+      {
+        "ko": "회의 장소는 광화문역 5번 출구에서 도보 3분 거리에 위치해 있습니다.",
+        "en": "The meeting venue is located a three-minute walk from Gwanghwamun Station Exit 5.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-067",
+    "korean": "지름길",
+    "pos": "Noun",
+    "english": "shortcut",
+    "nuance": "Refers to both a faster backroad/walkway (often cutting through an apartment complex or park) and a figurative shortcut in work or life.",
+    "sentences": [
+      {
+        "ko": "이쪽 공원 가로질러 가는 지름길로 가면 신호등 두 개를 줄일 수 있어요.",
+        "en": "If you take the shortcut cutting across this park, you can skip two traffic lights.",
+        "context": "Transit / Polite (-해요)"
+      },
+      {
+        "ko": "강남에서 판교 넘어갈 때 안 막히는 지름길 하나 알아냈어.",
+        "en": "I found a traffic-free shortcut for getting from Gangnam over to Pangyo.",
+        "context": "Meetup / Casual (-어)"
+      },
+      {
+        "ko": "출근 시간대에는 큰길보다 아파트 단지 뒤편 지름길을 이용하는 편이 훨씬 빠릅니다.",
+        "en": "During morning rush hour, taking the shortcut behind the apartment complex is much faster than the main road.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-068",
+    "korean": "돌아가다",
+    "pos": "Verb",
+    "english": "to go the long way around, to loop back / return",
+    "nuance": "In navigation, 돌아가다 (often 돌아서 가다) means taking a roundabout route because of a missed turn, no-left-turn sign, or roadblock.",
+    "sentences": [
+      {
+        "ko": "여기서 좌회전이 안 되니까 한 블록 돌아가야 주차장으로 들어갈 수 있어요.",
+        "en": "You can't turn left here, so we have to loop around a block to enter the parking garage.",
+        "context": "Driving / Polite (-해요)"
+      },
+      {
+        "ko": "좀 돌아가더라도 강변 뷰 좋은 길로 천천히 드라이브하자.",
+        "en": "Even if it's a bit of a detour, let's take a leisurely drive along the scenic riverside road.",
+        "context": "Meetup / Casual (-자)"
+      },
+      {
+        "ko": "남산 일대 통제로 인해 다소 돌아가는 경로로 이동해야 하는 점 양해 부탁드립니다.",
+        "en": "Please understand that due to traffic restrictions around Namsan, we must take a slightly roundabout route.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-069",
+    "korean": "헷갈리다",
+    "pos": "Verb",
+    "english": "to be confusing, to get mixed up (about exits, directions, or places)",
+    "nuance": "Extremely common in Seoul's massive underground malls (COEX, Express Bus Terminal, Jamsil) and multi-line interchange stations.",
+    "sentences": [
+      {
+        "ko": "코엑스 지하는 몇 번을 와도 출구 방향이 매번 헷갈려요.",
+        "en": "No matter how many times I come to the COEX basement, the exit directions confuse me every time.",
+        "context": "Transit / Polite (-해요)"
+      },
+      {
+        "ko": "건물 이름이 비슷해서 헷갈릴 수 있으니까 간판 사진 찍어서 보내 줄게.",
+        "en": "The building names are similar so it can be confusing—I'll snap a photo of the sign and send it to you.",
+        "context": "Meetup / Casual (-게)"
+      },
+      {
+        "ko": "본관과 별관 입구가 헷갈리실 수 있어 안내 약도를 이메일로 첨부해 드렸습니다.",
+        "en": "Since the entrances to the main building and annex can be easy to mix up, I attached a map to the email.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-070",
+    "korean": "지나치다",
+    "pos": "Verb",
+    "english": "to pass by, to miss / overshoot (a stop, exit, or storefront)",
+    "nuance": "Used when you accidentally walk past an unmarked trendy cafe/bar or stay on the subway one stop too long while answering messages.",
+    "sentences": [
+      {
+        "ko": "이메일 확인하다가 내릴 역을 한 정거장 지나쳐 버렸어요.",
+        "en": "I was checking email and accidentally rode one stop past my station.",
+        "context": "Transit / Polite (-해요)"
+      },
+      {
+        "ko": "간판이 너무 작아서 눈앞에 두고도 그냥 지나칠 뻔했네.",
+        "en": "The sign is so tiny that I almost walked right past it even when it was right in front of me.",
+        "context": "Meetup / Casual (-네)"
+      },
+      {
+        "ko": "기사님, 방금 우회전 골목을 지나쳤으니 다음 블록에서 돌아 들어가겠습니다.",
+        "en": "Driver, we just passed the right-turn alley, so let's loop back in at the next block.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-071",
+    "korean": "출발하다",
+    "pos": "Verb",
+    "english": "to depart, to head out, to leave",
+    "nuance": "The standard text message before any Seoul meetup: '저 지금 출발해요!' (Heading out now!) so the other person can time their own departure.",
+    "sentences": [
+      {
+        "ko": "저 방금 여의도 사무실에서 출발했어요, 7시 정각쯤 도착할 것 같아요.",
+        "en": "I just left my Yeouido office—looks like I'll arrive right around 7.",
+        "context": "Meetup / Polite (-해요)"
+      },
+      {
+        "ko": "이제 막 집에서 출발했어, 도착하기 10분 전에 다시 톡할게.",
+        "en": "I just headed out from home—I'll message you again 10 minutes before I get there.",
+        "context": "Meetup / Casual (-게)"
+      },
+      {
+        "ko": "오전 7시 정각에 서울역에서 KTX로 출발하여 대전에 8시경 도착할 예정입니다.",
+        "en": "We will depart Seoul Station on the KTX at 7:00 a.m. sharp and arrive in Daejeon around 8:00.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-072",
+    "korean": "도착하다",
+    "pos": "Verb",
+    "english": "to arrive, to reach a destination",
+    "nuance": "Pairs naturally with 예상 시간 (ETA); Koreans also frequently text '잘 도착했어요' (Made it back safely) after getting home from an evening outing.",
+    "sentences": [
+      {
+        "ko": "방금 약속 장소에 도착해서 창가 자리 먼저 잡아 놓았어요.",
+        "en": "I just arrived at the meeting spot and grabbed us a window table first.",
+        "context": "Meetup / Polite (-해요)"
+      },
+      {
+        "ko": "집에 잘 도착했어? 오늘 저녁 덕분에 정말 즐거웠어.",
+        "en": "Did you make it home safely? Thanks to you, dinner tonight was really enjoyable.",
+        "context": "Meetup / Casual (-어)"
+      },
+      {
+        "ko": "교통 상황이 원활하여 예정보다 15분 일찍 판교 사옥에 도착했습니다.",
+        "en": "Traffic was smooth, so I arrived at the Pangyo office 15 minutes ahead of schedule.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-073",
+    "korean": "거의 다 왔다",
+    "pos": "Expression",
+    "english": "almost there, nearly arrived",
+    "nuance": "A classic Korean meetup phrase sent via KakaoTalk or phone—though notoriously optimistic in casual friendships, it's genuinely used when 2–5 minutes away.",
+    "sentences": [
+      {
+        "ko": "조금 늦어서 죄송해요, 이제 사거리만 건너면 거의 다 왔어요!",
+        "en": "Sorry I'm a little late—just one intersection to cross and I'm almost there!",
+        "context": "Meetup / Polite (-해요)"
+      },
+      {
+        "ko": "나 진짜 거의 다 왔어, 지금 건물 로비 엘리베이터 타는 중이야.",
+        "en": "I'm genuinely almost there—I'm getting into the building lobby elevator right now.",
+        "context": "Meetup / Casual (-야)"
+      },
+      {
+        "ko": "기다려 주셔서 감사합니다. 차량이 건물 앞에 진입하여 거의 다 왔습니다.",
+        "en": "Thank you for waiting. The car is pulling up to the building, so we are almost there.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-074",
+    "korean": "10분 거리",
+    "pos": "Phrase",
+    "english": "10 minutes away (by walk, car, or transit)",
+    "nuance": "In Seoul, distances are almost always expressed in minutes rather than kilometers ('차로 10분 거리', '걸어서 10분 거리').",
+    "sentences": [
+      {
+        "ko": "식당이 호텔에서 택시로 10분 거리라 식사 후 이동하기 딱 좋아요.",
+        "en": "The restaurant is a 10-minute taxi ride from the hotel, so it's super easy to move on after dinner.",
+        "context": "Meetup / Polite (-해요)"
+      },
+      {
+        "ko": "우리 집에서 한강 공원이 걸어서 10분 거리라서 저녁마다 산책 나가.",
+        "en": "Hangang Park is a 10-minute walk from my place, so I go out for a stroll every evening.",
+        "context": "Meetup / Casual (-가)"
+      },
+      {
+        "ko": "신규 지점은 교대역에서 도보 10분 거리에 자리하고 있습니다.",
+        "en": "The new branch is situated within a 10-minute walk from Gyodae Station.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-075",
+    "korean": "위치 공유",
+    "pos": "Noun",
+    "english": "location sharing",
+    "nuance": "Standard KakaoTalk and Naver Map feature used to send exact restaurant pins or live ETAs when coordinating meetups in bustling Seoul districts.",
+    "sentences": [
+      {
+        "ko": "주소 치기 번거로우실 테니 카카오톡으로 위치 공유 바로 보내 드릴게요.",
+        "en": "Typing the address can be a hassle, so I'll send you the location share right away on KakaoTalk.",
+        "context": "Meetup / Polite (-해요)"
+      },
+      {
+        "ko": "골목이 복잡해서 말로 설명하기 어렵네, 일단 위치 공유부터 눌러 줄게.",
+        "en": "The alleys are too maze-like to explain in words—let me just tap location share first.",
+        "context": "Meetup / Casual (-게)"
+      },
+      {
+        "ko": "사전 답사를 위해 현장 진입로가 표시된 위치 공유 링크를 전달해 드렸습니다.",
+        "en": "For the advance site check, I sent over a location-sharing link marking the site access road.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-076",
+    "korean": "핀 찍다",
+    "pos": "Phrase",
+    "english": "to drop a pin (on a map app)",
+    "nuance": "Colloquial digital-native phrase used by all generations in Seoul for marking an exact pickup spot, hidden cafe, or golf clubhouse on Naver Map or KakaoMap.",
+    "sentences": [
+      {
+        "ko": "카카오 T 부를 때 건물 정문 쪽으로 정확하게 핀 찍어 두셔야 기사님이 바로 오세요.",
+        "en": "When calling Kakao T, make sure you drop the pin accurately at the main entrance so the driver comes straight there.",
+        "context": "Transit / Polite (-해요)"
+      },
+      {
+        "ko": "지난번에 갔던 한남동 와인바 맛있어서 네이버 지도에 핀 찍어 뒀어.",
+        "en": "The Hannam-dong wine bar we went to last time was so good that I dropped a pin on Naver Map.",
+        "context": "Meetup / Casual (-어)"
+      },
+      {
+        "ko": "내비게이션에 목적지가 검색되지 않아 지도상에 직접 핀 찍고 이동했습니다.",
+        "en": "The destination didn't appear in search on the GPS, so we dropped a pin directly on the map and drove there.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-077",
+    "korean": "약속 장소",
+    "pos": "Noun",
+    "english": "meeting place, meetup spot",
+    "nuance": "Used for both casual dinner plans and formal business appointments; choosing a good 약속 장소 near transit and parking is an appreciated social skill.",
+    "sentences": [
+      {
+        "ko": "두 분 다 오시기 편하게 약속 장소를 시청역 근처로 정해 봤어요.",
+        "en": "To make it convenient for both of you, I picked a meeting spot near City Hall Station.",
+        "context": "Meetup / Polite (-해요)"
+      },
+      {
+        "ko": "원래 가려던 데가 만석이라 약속 장소 바로 옆 골목으로 살짝 옮겼어.",
+        "en": "The place we planned to go was full, so we moved the meeting spot just one alley over.",
+        "context": "Meetup / Casual (-어)"
+      },
+      {
+        "ko": "최종 확정된 약속 장소와 예약자 성함을 문자 메시지로 안내해 드리겠습니다.",
+        "en": "I will send the finalized meeting venue and reservation name via text message.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-078",
+    "korean": "중간 지점",
+    "pos": "Noun",
+    "english": "midpoint, halfway point",
+    "nuance": "The golden rule for Seoul meetups when friends or partners live on opposite sides of the Han River (e.g., Yeouido and Jamsil meeting in Gangnam or Euljiro).",
+    "sentences": [
+      {
+        "ko": "분당이랑 광화문이면 중간 지점인 고속터미널이나 신사동 쪽에서 만나는 게 어때요?",
+        "en": "Between Bundang and Gwanghwamun, how about meeting at a midpoint like Express Bus Terminal or Sinsa-dong?",
+        "context": "Meetup / Polite (-해요)"
+      },
+      {
+        "ko": "서로 부담 없게 딱 중간 지점으로 잡자, 마포나 공덕 정도면 괜찮지?",
+        "en": "Let's pick an exact halfway point so neither of us has a haul—Mapo or Gongdeok works, right?",
+        "context": "Meetup / Casual (-지)"
+      },
+      {
+        "ko": "양사 본사의 중간 지점에 위치한 강남권 호텔 라운지에서 미팅을 진행하겠습니다.",
+        "en": "We will hold the meeting at a Gangnam hotel lounge located halfway between both headquarters.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-079",
+    "korean": "번화가",
+    "pos": "Noun",
+    "english": "bustling downtown area, commercial district",
+    "nuance": "Describes lively, densely packed dining and shopping districts like Gangnam Station, Myeongdong, Seongsu, or Jongno—often contrasted with quieter residential neighborhoods.",
+    "sentences": [
+      {
+        "ko": "예전엔 번화가가 좋았는데 요즘은 조용한 주택가 근처 식당이 더 편해요.",
+        "en": "I used to love bustling downtown districts, but these days I feel more comfortable at restaurants in quiet residential neighborhoods.",
+        "context": "Meetup / Polite (-해요)"
+      },
+      {
+        "ko": "금요일 밤에 번화가 쪽은 너무 시끄러우니까 차라리 서촌이나 부암동 갈래?",
+        "en": "The downtown nightlife areas are way too loud on Friday nights—want to go to Seochon or Buam-dong instead?",
+        "context": "Meetup / Casual (-래)"
+      },
+      {
+        "ko": "주말 번화가 일대는 주차 공간이 부족하므로 외곽 공영 주차장 이용을 권장합니다.",
+        "en": "Because parking is scarce in busy downtown districts on weekends, we recommend using public lots on the perimeter.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "transit-080",
+    "korean": "역세권",
+    "pos": "Noun",
+    "english": "prime area close to a subway station",
+    "nuance": "A quintessential Seoul real-estate and lifestyle word meaning within easy walking distance (usually 5–10 minutes) of a subway station; also jokingly extended to 스세권 (near Starbucks) or 숲세권 (near a forest/park).",
+    "sentences": [
+      {
+        "ko": "나이 들수록 운전보다 지하철이 편해서 집을 고를 때도 역세권을 제일 먼저 봐요.",
+        "en": "The older I get, the more convenient the subway feels compared to driving, so I look for station-adjacent areas first when house-hunting.",
+        "context": "Transit / Polite (-해요)"
+      },
+      {
+        "ko": "그 오피스텔 초역세권이라 출근도 편하고 주변에 맛집도 많더라.",
+        "en": "That officetel is steps from the station, so commuting is easy and there are great restaurants all around.",
+        "context": "Meetup / Casual (-더라)"
+      },
+      {
+        "ko": "신규 사무실은 직원들의 출퇴근 편의를 고려해 더블 역세권 빌딩으로 선정했습니다.",
+        "en": "Considering commuting convenience for our staff, we selected a building at a double-line station hub for the new office.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  }
+]

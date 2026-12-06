@@ -1,0 +1,1922 @@
+[
+  {
+    "id": "food-001",
+    "korean": "담백하다",
+    "pos": "Adjective",
+    "english": "clean-tasting, light, mild (not greasy)",
+    "nuance": "A high compliment in Korean dining, describing food that tastes pure and savory without excess oil, sugar, or heavy seasoning—ideal for health-conscious adult palates.",
+    "sentences": [
+      {
+        "ko": "이 집 평양냉면 육수는 기름기가 전혀 없어서 정말 담백해요.",
+        "en": "The Pyongyang naengmyeon broth here has no grease at all, so it tastes really clean and light.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "어제 너무 기름진 걸 먹었더니 오늘은 담백한 생선구이가 당기네.",
+        "en": "I ate something too greasy yesterday, so today I'm craving light grilled fish.",
+        "context": "Social / Casual (-네)"
+      },
+      {
+        "ko": "점심 미팅 메뉴는 자극적이지 않고 담백한 한정식으로 준비했습니다.",
+        "en": "For the lunch meeting menu, we prepared a clean-tasting Korean set meal that isn't overly heavy.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-002",
+    "korean": "고소하다",
+    "pos": "Adjective",
+    "english": "nutty, richly savory",
+    "nuance": "Describes the appetizing richness of roasted sesame oil, toasted nuts, perilla seeds, grilled beef fat, or freshly brewed espresso crema.",
+    "sentences": [
+      {
+        "ko": "들기름을 갓 짜서 넣었는지 막국수에서 고소한 향이 확 올라오네요.",
+        "en": "They must have used freshly pressed perilla oil—a rich, nutty aroma rises right up from the buckwheat noodles.",
+        "context": "Dining / Polite (-네요)"
+      },
+      {
+        "ko": "이 치즈 진짜 고소하다, 레드와인 안주로 딱이야.",
+        "en": "This cheese is so richly nutty—it's the perfect pairing for red wine.",
+        "context": "Social / Casual (-야)"
+      },
+      {
+        "ko": "산미가 강한 원두보다는 고소한 맛의 커피를 선호합니다.",
+        "en": "I prefer nutty-tasting coffee over beans with strong acidity.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-003",
+    "korean": "느끼하다",
+    "pos": "Adjective",
+    "english": "greasy, overly rich, cloying",
+    "nuance": "Used when oily, buttery, or creamy food becomes heavy on the palate; Koreans often ask for kimchi, pickles, or spicy soup to cut through it.",
+    "sentences": [
+      {
+        "ko": "크림 파스타가 조금 느끼할 수 있으니까 피클 좀 더 부탁드려요.",
+        "en": "The cream pasta might get a bit rich, so could we have some more pickles, please?",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "나이 드니까 확실히 튀김 많이 먹으면 금방 느끼해지더라.",
+        "en": "As I get older, eating too much fried food definitely starts to feel greasy pretty fast.",
+        "context": "Social / Casual (-더라)"
+      },
+      {
+        "ko": "스테이크가 느끼하지 않도록 와사비와 구운 마늘을 곁들여 드시면 좋습니다.",
+        "en": "To keep the steak from feeling overly rich, it's great paired with wasabi and roasted garlic.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-004",
+    "korean": "얼큰하다",
+    "pos": "Adjective",
+    "english": "hearty and spicy-hot",
+    "nuance": "Describes a warming, deeply flavorful spicy broth or stew (like yukgaejang or kimchi jjigae) that makes you break a light sweat—a staple on rainy Seoul days or after drinking.",
+    "sentences": [
+      {
+        "ko": "비도 오는데 여의도 가서 얼큰한 생태탕 한 그릇 하실래요?",
+        "en": "Since it's raining, would you like to go to Yeouido for a hearty, spicy pollock stew?",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "어제 와인을 너무 마셔서 그런지 아침부터 얼큰한 국물이 간절해.",
+        "en": "Maybe because I drank too much wine last night, I've been desperate for a spicy, hearty soup since morning.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "날씨가 많이 쌀쌀해졌는데 얼큰한 전골로 몸 좀 녹이시길 바랍니다.",
+        "en": "The weather has turned quite chilly, so I hope you warm up with this spicy hot pot.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-005",
+    "korean": "칼칼하다",
+    "pos": "Adjective",
+    "english": "sharply spicy, peppery and crisp",
+    "nuance": "Refers to a clean, throat-tingling spice—often from cheongyang chili peppers or black pepper—rather than a heavy or greasy heat.",
+    "sentences": [
+      {
+        "ko": "청양고추를 살짝 넣어서 국물이 느끼하지 않고 칼칼해요.",
+        "en": "They added a touch of Cheongyang chili, so the broth isn't greasy and has a crisp, peppery kick.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "이 집 어묵탕은 끝 맛이 칼칼해서 소주 한잔하기 딱 좋아.",
+        "en": "The fish cake soup here has a sharp, peppery finish that goes great with a glass of soju.",
+        "context": "Social / Casual (-아)"
+      },
+      {
+        "ko": "해장에는 칼칼한 콩나물국밥만 한 메뉴가 없습니다.",
+        "en": "For a hangover, there is nothing quite like a crisp, peppery bean sprout soup with rice.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-006",
+    "korean": "시원하다",
+    "pos": "Adjective",
+    "english": "deeply refreshing, soothing (broths & drinks)",
+    "nuance": "Uniquely in Korean, used not just for cold drinks but for piping hot, clear broths (clam soup, radish soup, pollack soup) that leave the stomach and throat feeling relieved.",
+    "sentences": [
+      {
+        "ko": "바지락이 듬뿍 들어가서 국물이 정말 시원하네요.",
+        "en": "It's packed with clams, so the hot broth tastes wonderfully refreshing.",
+        "context": "Dining / Polite (-네요)"
+      },
+      {
+        "ko": "퇴근하고 생맥주 한 잔 들이켜니까 속이 다 시원하다.",
+        "en": "Having a draft beer right after work feels so refreshing.",
+        "context": "Social / Casual (-다)"
+      },
+      {
+        "ko": "무와 황태를 오래 끓여서 국물 맛이 매우 시원합니다.",
+        "en": "The radish and dried pollack were simmered for a long time, giving the broth a remarkably refreshing taste.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-007",
+    "korean": "구수하다",
+    "pos": "Adjective",
+    "english": "earthy, deeply savory, comforting",
+    "nuance": "Evokes warm, traditional, homey flavors like aged doenjang stew, scorched rice (nurungji), roasted barley tea, or cheonggukjang.",
+    "sentences": [
+      {
+        "ko": "고기 먹고 나서 구수한 된장찌개에 밥 비벼 먹으면 마무리가 완벽하죠.",
+        "en": "After Korean BBQ, mixing rice into earthy doenjang stew makes the perfect finish.",
+        "context": "Dining / Polite (-죠)"
+      },
+      {
+        "ko": "집에 와서 누룽지 끓여 먹었는데 어찌나 구수하던지.",
+        "en": "I came home and boiled some scorched rice soup, and it was so comforting and savory.",
+        "context": "Social / Casual (-지)"
+      },
+      {
+        "ko": "식사 후에 드실 수 있도록 구수한 숭늉을 따로 준비해 드렸습니다.",
+        "en": "We have prepared warm, earthy scorched-rice tea separately for you after the meal.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-008",
+    "korean": "짭짤하다",
+    "pos": "Adjective",
+    "english": "pleasantly salty, savory-salty",
+    "nuance": "More positive than 짜다 (too salty); indicates a well-judged saltiness that stimulates the appetite, such as soy-marinated crab, salted roe, or prosciutto.",
+    "sentences": [
+      {
+        "ko": "명란이 적당히 짭짤해서 따끈한 밥에 올려 먹기 좋네요.",
+        "en": "The pollock roe is pleasantly salty, making it great on top of warm rice.",
+        "context": "Dining / Polite (-네요)"
+      },
+      {
+        "ko": "이 올리브랑 하몽이 짭짤해서 샴페인이 술술 들어가네.",
+        "en": "These olives and jamón are nicely salty, so the champagne goes down effortlessly.",
+        "context": "Social / Casual (-네)"
+      },
+      {
+        "ko": "간장게장이 과하게 짜지 않고 짭짤해서 어르신들도 좋아하십니다.",
+        "en": "The soy-marinated crab is pleasantly savory rather than overly salty, so even older guests enjoy it.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-009",
+    "korean": "싱겁다",
+    "pos": "Adjective",
+    "english": "bland, under-seasoned, lacking salt",
+    "nuance": "Directly refers to a lack of saltiness. Can be a gentle critique or a personal health preference (싱겁게 먹다 = to eat low-sodium).",
+    "sentences": [
+      {
+        "ko": "설렁탕이 조금 싱거우시면 테이블에 있는 천일염을 넣어 드세요.",
+        "en": "If the ox bone soup is a bit bland for you, please add some sea salt from the table.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "건강검진 이후로 집에서는 일부러 좀 싱겁게 먹으려고 해.",
+        "en": "Ever since my health checkup, I've been intentionally trying to eat less salty food at home.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "평소 간을 싱겁게 드시는 편이라 소스는 따로 부탁드렸습니다.",
+        "en": "Since you prefer lighter seasoning, I asked for the sauce on the side.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-010",
+    "korean": "밍밍하다",
+    "pos": "Adjective",
+    "english": "watery, flat, lacking depth of flavor",
+    "nuance": "Stronger and more critical than 싱겁다; suggests a dish, coffee, or broth has been diluted or lacks character altogether.",
+    "sentences": [
+      {
+        "ko": "얼음이 다 녹아서 그런지 아이스 아메리카노가 너무 밍밍해요.",
+        "en": "Maybe because all the ice melted, this iced Americano tastes way too watery.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "유명한 집이라고 해서 가 봤는데 국물이 생각보다 밍밍하더라.",
+        "en": "I went because it's supposedly famous, but the broth was surprisingly flat.",
+        "context": "Social / Casual (-더라)"
+      },
+      {
+        "ko": "육수를 충분히 우려내지 않으면 국물 맛이 밍밍해지기 쉽습니다.",
+        "en": "If the stock isn't simmered long enough, the soup tends to turn out flat and watery.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-011",
+    "korean": "새콤달콤하다",
+    "pos": "Adjective",
+    "english": "sweet and tangy",
+    "nuance": "Describes a bright, appetite-waking balance of sweetness and acidity—common in chilled cold noodles, vinegar salads, or fruit dressings.",
+    "sentences": [
+      {
+        "ko": "입맛 없을 때 새콤달콤한 골뱅이무침 먹으면 기운이 좀 나요.",
+        "en": "When I have no appetite, eating sweet and tangy spicy sea snail salad perks me right up.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "이 집 파채 무침이 새콤달콤해서 삼겹살이랑 찰떡이야.",
+        "en": "The scallion salad here is sweet and tangy—it's a match made in heaven with pork belly.",
+        "context": "Social / Casual (-야)"
+      },
+      {
+        "ko": "애피타이저로 새콤달콤한 유자 드레싱 샐러드가 먼저 나옵니다.",
+        "en": "A salad with sweet and tangy yuja dressing is served first as an appetizer.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-012",
+    "korean": "매콤하다",
+    "pos": "Adjective",
+    "english": "pleasantly spicy, mildly piquant",
+    "nuance": "Softer and more inviting than 맵다 (hot/spicy); describes an appetizing kick of heat that enhances flavor without overpowering the dish.",
+    "sentences": [
+      {
+        "ko": "너무 맵지는 않고 은은하게 매콤해서 누구나 편하게 먹을 수 있어요.",
+        "en": "It's not overly hot—just mildly piquant, so anyone can enjoy it comfortably.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "오늘 저녁엔 을지로 가서 매콤한 낙지볶음에 막걸리 어때?",
+        "en": "How about heading to Euljiro tonight for pleasantly spicy stir-fried octopus and makgeolli?",
+        "context": "Social / Casual (-어)"
+      },
+      {
+        "ko": "해외 바이어분들도 부담 없이 드실 수 있는 매콤한 갈비찜으로 주문했습니다.",
+        "en": "I ordered mildly spicy braised short ribs that even our overseas buyers can enjoy without trouble.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-013",
+    "korean": "알싸하다",
+    "pos": "Adjective",
+    "english": "pungent, sharp and tingly",
+    "nuance": "Specifically captures the nasal-clearing, sharp bite of fresh wasabi, raw garlic, mustard, green onions, or ginger.",
+    "sentences": [
+      {
+        "ko": "생와사비를 살짝 올려 먹으니까 코끝이 알싸하면서도 고기 맛이 확 사네요.",
+        "en": "Putting a dab of fresh wasabi on top gives a sharp, tingly kick and really brings out the meat's flavor.",
+        "context": "Dining / Polite (-네요)"
+      },
+      {
+        "ko": "겨자 소스가 꽤 알싸하니까 처음엔 조금만 찍어 먹어 봐.",
+        "en": "The mustard sauce has quite a sharp kick, so try dipping just a little at first.",
+        "context": "Social / Casual (-아)"
+      },
+      {
+        "ko": "알싸한 갓김치가 기름진 보쌈의 맛을 깔끔하게 잡아 줍니다.",
+        "en": "The pungent mustard leaf kimchi cleanly balances the richness of the boiled pork.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-014",
+    "korean": "쌉싸름하다",
+    "pos": "Adjective",
+    "english": "pleasantly bitter, bittersweet",
+    "nuance": "Describes an adult, refined bitterness—appreciated in dark chocolate, espresso, hoppy IPA beer, matcha, or Korean spring mountain greens (봄나물).",
+    "sentences": [
+      {
+        "ko": "봄에 나오는 두릅은 특유의 쌉싸름한 맛이 있어서 정말 별미예요.",
+        "en": "Spring angelica shoots have a distinctive, pleasantly bitter taste that makes them a real delicacy.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "요즘은 단 맥주보다 끝 맛이 쌉싸름한 수제 맥주가 훨씬 좋더라.",
+        "en": "Lately I like craft beer with a pleasantly bitter finish much more than sweet beers.",
+        "context": "Social / Casual (-더라)"
+      },
+      {
+        "ko": "식사 후에는 쌉싸름한 다크 초콜릿과 에스프레소로 마무리하겠습니다.",
+        "en": "After the meal, we'll finish with bittersweet dark chocolate and espresso.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-015",
+    "korean": "텁텁하다",
+    "pos": "Adjective",
+    "english": "heavy, muddy, leaving a thick aftertaste",
+    "nuance": "Used when stew, broth, wine, or sauce feels overly thick, starchy, or heavily seasoned in a way that leaves the mouth feeling unclean.",
+    "sentences": [
+      {
+        "ko": "고추장을 너무 많이 넣으면 국물이 텁텁해져서 고춧가루 위주로 끓여요.",
+        "en": "If you put in too much gochujang, the soup gets muddy, so I simmer it mostly with chili flakes.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "양념이 과해서 먹고 나니 입안이 좀 텁텁하네, 따뜻한 차 한잔할까?",
+        "en": "The seasoning was heavy so my mouth feels a bit coated—shall we have a cup of warm tea?",
+        "context": "Social / Casual (-까)"
+      },
+      {
+        "ko": "조미료를 최소화해서 먹고 난 뒤에도 입안이 텁텁하지 않습니다.",
+        "en": "Because artificial seasonings are minimized, it leaves no heavy aftertaste in the mouth.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-016",
+    "korean": "비리다",
+    "pos": "Adjective",
+    "english": "fishy, gamey",
+    "nuance": "Refers to an unpleasant raw smell or taste from fish, shellfish, eggs, or under-cleaned seafood. Often used in the negative (비리지 않다) to praise fresh seafood.",
+    "sentences": [
+      {
+        "ko": "회 신선도가 좋아서 그런지 하나도 비리지 않고 단맛이 나네요.",
+        "en": "The sashimi must be really fresh—it isn't fishy at all and actually tastes sweet.",
+        "context": "Dining / Polite (-네요)"
+      },
+      {
+        "ko": "고등어 조릴 때 생강이랑 청주를 좀 넣어야 비린 맛이 안 나.",
+        "en": "When braising mackerel, you have to add a bit of ginger and cooking wine so it doesn't taste fishy.",
+        "context": "Social / Casual (-아)"
+      },
+      {
+        "ko": "산지에서 당일 직송된 굴이라 비리지 않고 아주 깔끔합니다.",
+        "en": "These oysters were shipped directly from the coast today, so they're completely free of fishiness and very clean.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-017",
+    "korean": "감칠맛",
+    "pos": "Noun",
+    "english": "umami, mouthwatering savory depth",
+    "nuance": "The irresistible savory richness (umami) that makes you keep reaching for another spoonful—often built with kelp, anchovies, mushrooms, or aging.",
+    "sentences": [
+      {
+        "ko": "다시마랑 표고버섯으로 육수를 내서 그런지 감칠맛이 살아 있네요.",
+        "en": "Making the broth with kelp and shiitake mushrooms really keeps the umami alive.",
+        "context": "Dining / Polite (-네요)"
+      },
+      {
+        "ko": "이 묵은지 김치찌개는 감칠맛이 대단해서 반찬이 따로 필요 없어.",
+        "en": "This aged kimchi stew has such incredible umami that you don't even need other side dishes.",
+        "context": "Social / Casual (-어)"
+      },
+      {
+        "ko": "숙성 과정을 거친 한우라 씹을수록 깊은 감칠맛이 느껴집니다.",
+        "en": "Because this Hanwoo beef has been aged, you feel a deeper umami the more you chew.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-018",
+    "korean": "깊은 맛",
+    "pos": "Phrase",
+    "english": "deep, well-developed flavor",
+    "nuance": "Praises complexity earned through time and craftsmanship—slow-simmered bone broth, vintage wine, long-fermented sauces, or decades-old recipes.",
+    "sentences": [
+      {
+        "ko": "확실히 사골을 오래 고아서 그런지 국물에서 깊은 맛이 나요.",
+        "en": "Because they simmered the beef bones for so long, the broth definitely has a deep flavor.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "이 와인은 디캔팅을 좀 하니까 훨씬 깊은 맛이 살아나네.",
+        "en": "After decanting this wine for a bit, a much deeper flavor comes through.",
+        "context": "Social / Casual (-네)"
+      },
+      {
+        "ko": "30년 넘게 이어 온 비법 간장 덕분에 장어구이에서 깊은 맛이 우러납니다.",
+        "en": "Thanks to their secret soy glaze passed down for over 30 years, the grilled eel has a remarkably deep flavor.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-019",
+    "korean": "깔끔하다",
+    "pos": "Adjective",
+    "english": "clean, crisp, neat finish",
+    "nuance": "Used for both food (clean, uncluttered taste without greasy aftertaste) and restaurant spaces (tidy, refined interior and presentation).",
+    "sentences": [
+      {
+        "ko": "음식도 깔끔하고 룸이 조용해서 비즈니스 미팅하기 딱 좋아요.",
+        "en": "The food is clean-tasting and the private rooms are quiet, making it ideal for business meetings.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "이 사케는 목 넘김이 깔끔해서 회랑 마시기 정말 좋네.",
+        "en": "This sake goes down so cleanly—it's really great with sashimi.",
+        "context": "Social / Casual (-네)"
+      },
+      {
+        "ko": "뒷맛이 깔끔한 화이트 와인으로 한 병 추천해 주시겠습니까?",
+        "en": "Could you recommend a bottle of white wine with a crisp, clean finish?",
+        "context": "Work / Formal (-습니까)"
+      }
+    ]
+  },
+  {
+    "id": "food-020",
+    "korean": "자극적이다",
+    "pos": "Adjective",
+    "english": "overly intense, harsh/heavily seasoned",
+    "nuance": "Describes food that relies on extreme spice, salt, or sweetness. Adults in their 50s frequently prefer meals that are 덜 자극적이다 (less harsh/intense).",
+    "sentences": [
+      {
+        "ko": "요즘은 외식할 때도 자극적이지 않은 메뉴를 먼저 찾게 돼요.",
+        "en": "These days, even when dining out, I find myself looking for less heavily seasoned menus first.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "야식으로 너무 자극적인 걸 먹으면 다음 날 아침에 속이 불편하더라.",
+        "en": "If I eat something too intense as a late-night snack, my stomach feels rough the next morning.",
+        "context": "Social / Casual (-더라)"
+      },
+      {
+        "ko": "손님께서 위가 약하신 편이라 자극적이지 않은 코스 요리로 예약했습니다.",
+        "en": "Since our guest has a sensitive stomach, I booked a course meal that isn't overly intense.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-021",
+    "korean": "간이 맞다",
+    "pos": "Phrase",
+    "english": "to be seasoned just right",
+    "nuance": "간 refers to salt/savory seasoning balance. Saying 간이 딱 맞다 is one of the most natural ways to praise a home cook or restaurant chef.",
+    "sentences": [
+      {
+        "ko": "소금을 따로 안 쳐도 될 만큼 간이 딱 맞네요.",
+        "en": "It's seasoned so well that I don't even need to add any extra salt.",
+        "context": "Dining / Polite (-네요)"
+      },
+      {
+        "ko": "오늘 끓인 미역국 간이 딱 맞아, 요리 실력이 많이 늘었네.",
+        "en": "The seaweed soup I made today is seasoned just right—my cooking skills have really improved.",
+        "context": "Social / Casual (-네)"
+      },
+      {
+        "ko": "반찬 하나하나 간이 과하지 않고 딱 맞아서 식사가 아주 즐거웠습니다.",
+        "en": "Every single side dish was seasoned just right without being overdone, making the meal very enjoyable.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-022",
+    "korean": "짜다",
+    "pos": "Adjective",
+    "english": "salty, too salty",
+    "nuance": "Generally implies excessive saltiness when commenting on a finished dish, whereas 짭짤하다 is the positive version.",
+    "sentences": [
+      {
+        "ko": "제 입맛에는 국물이 조금 짠 편인데 뜨거운 물 좀 주실 수 있을까요?",
+        "en": "The broth is a bit salty for my taste—could I get a little hot water?",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "이 집 찌개는 맛있긴 한데 조금 짜서 밥을 많이 먹게 돼.",
+        "en": "The stew here is delicious, though it's a bit salty so you end up eating a lot of rice.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "혈압 관리 때문에 평소 음식을 짜지 않게 섭취하려고 노력합니다.",
+        "en": "To manage my blood pressure, I try not to eat overly salty food in daily life.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-023",
+    "korean": "달달하다",
+    "pos": "Adjective",
+    "english": "pleasantly sweet, cozily sweet",
+    "nuance": "Warmer and softer than 달다 (sweet); used for comforting sweetness in café lattes, glazed dishes, roasted sweet potatoes, or dessert wine.",
+    "sentences": [
+      {
+        "ko": "오후에 당 떨어질 때 달달한 바닐라 라떼 한 잔 마시면 집중이 잘 돼요.",
+        "en": "When my energy dips in the afternoon, a pleasantly sweet vanilla latte helps me focus.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "이 떡갈비 양념이 은근히 달달해서 자꾸 손이 가네.",
+        "en": "The glaze on these grilled short rib patties is subtly sweet—I keep reaching for more.",
+        "context": "Social / Casual (-네)"
+      },
+      {
+        "ko": "디저트로 달달한 곶감 말이를 준비했으니 차와 함께 즐겨 주십시오.",
+        "en": "We prepared sweet dried persimmon rolls for dessert, so please enjoy them with your tea.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-024",
+    "korean": "시큼하다",
+    "pos": "Adjective",
+    "english": "sour, tart, tangy (fermented)",
+    "nuance": "Often describes well-fermented kimchi, vinegar-based dressings, or sharp acidity in wine or pickles.",
+    "sentences": [
+      {
+        "ko": "김치가 알맞게 시큼하게 익어서 돼지고기랑 볶으면 정말 맛있겠어요.",
+        "en": "The kimchi has fermented to just the right tartness—it would be amazing stir-fried with pork.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "이 막걸리는 단맛은 적고 시큼한 맛이 돌아서 어른 입맛에 딱이야.",
+        "en": "This makgeolli has little sweetness and a nice tart edge—perfect for an adult palate.",
+        "context": "Social / Casual (-야)"
+      },
+      {
+        "ko": "시큼한 발사믹 식초를 곁들이니 구운 채소의 풍미가 한층 살아납니다.",
+        "en": "Pairing it with tart balsamic vinegar really elevates the flavor of the roasted vegetables.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-025",
+    "korean": "불향",
+    "pos": "Noun",
+    "english": "smoky wok/charcoal aroma",
+    "nuance": "The prized charred aroma from high-heat wok stir-frying (wok hei) or charcoal grilling—a major mark of skill in Korean-Chinese and BBQ restaurants.",
+    "sentences": [
+      {
+        "ko": "이 집 짬뽕은 센 불에 바로 볶아서 그런지 불향이 제대로 나네요.",
+        "en": "They must stir-fry it fresh over high heat because the jjamppong here has an incredible smoky wok aroma.",
+        "context": "Dining / Polite (-네요)"
+      },
+      {
+        "ko": "제육볶음에 불향이 배어 있으니까 집에서 만든 거랑 차원이 달라.",
+        "en": "With that smoky char infused into the spicy pork, it's on a whole different level from homemade.",
+        "context": "Social / Casual (-아)"
+      },
+      {
+        "ko": "참숯 위에서 직접 구워 은은한 불향이 감도는 것이 이 식당의 특징입니다.",
+        "en": "Grilling directly over oak charcoal to impart a subtle smoky aroma is this restaurant's signature.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-026",
+    "korean": "잡내",
+    "pos": "Noun",
+    "english": "off-odor, gamey smell (in meat/fish)",
+    "nuance": "Unpleasant lingering odor in pork, lamb, chicken, or offal. Saying 잡내가 전혀 없다 (no gamey odor at all) is essential praise for meat dishes.",
+    "sentences": [
+      {
+        "ko": "순댓국인데도 잡내가 전혀 없어서 처음 드시는 분도 잘 드세요.",
+        "en": "Even though it's sundae soup, there's no gamey smell at all, so even first-timers enjoy it.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "양갈비 집 잘 못 가면 냄새나는데 여기는 잡내를 완벽하게 잡았네.",
+        "en": "If you pick the wrong lamb rib place it smells gamey, but this spot completely eliminated any off-odor.",
+        "context": "Social / Casual (-네)"
+      },
+      {
+        "ko": "허브와 와인으로 재워 고기 잡내를 깔끔하게 제거했습니다.",
+        "en": "We marinated the meat with herbs and wine to cleanly remove any gamey odor.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-027",
+    "korean": "바삭바삭하다",
+    "pos": "Adjective",
+    "english": "crispy, crunchy",
+    "nuance": "Mimetic word capturing the light, audible crunch of freshly fried tempura, savory pancakes (pajeon), roasted seaweed, or toasted baguette crust.",
+    "sentences": [
+      {
+        "ko": "해물파전 가장자리가 바삭바삭하게 구워져서 식감이 정말 좋아요.",
+        "en": "The edges of the seafood scallion pancake are grilled so crisp that the texture is wonderful.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "식기 전에 먹어 봐, 방금 튀겨 나와서 겉이 진짜 바삭바삭해.",
+        "en": "Try it before it cools—it just came out of the fryer so the outside is super crispy.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "겉은 바삭바삭하고 속은 부드러운 돈가스가 이 집의 대표 메뉴입니다.",
+        "en": "Pork cutlet that's crispy on the outside and tender inside is this restaurant's signature dish.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-028",
+    "korean": "쫄깃쫄깃하다",
+    "pos": "Adjective",
+    "english": "pleasantly chewy, springy",
+    "nuance": "A beloved texture in Korean cuisine—elastic and resilient without being tough, prized in thick-cut sashimi, hand-pulled noodles, jokbal, and mushrooms.",
+    "sentences": [
+      {
+        "ko": "숙성 광어회라 그런지 식감이 엄청 쫄깃쫄깃하네요.",
+        "en": "Because it's aged flounder sashimi, the texture is remarkably springy and chewy.",
+        "context": "Dining / Polite (-네요)"
+      },
+      {
+        "ko": "새송이버섯 통째로 구워 먹으면 고기처럼 쫄깃쫄깃해서 맛있어.",
+        "en": "When you grill king oyster mushrooms whole, they get springy and chewy like meat.",
+        "context": "Social / Casual (-어)"
+      },
+      {
+        "ko": "직접 반죽한 면을 사용해 면발이 끝까지 쫄깃쫄깃하게 유지됩니다.",
+        "en": "Using hand-kneaded dough keeps the noodles springy and chewy down to the last bite.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-029",
+    "korean": "부드럽다",
+    "pos": "Adjective",
+    "english": "tender, soft, smooth",
+    "nuance": "Applies to melt-in-your-mouth meat, silky steamed egg (gyeranjjim), creamy soups, and smooth wines or whiskeys with mellow tannins.",
+    "sentences": [
+      {
+        "ko": "안심 스테이크를 미디엄 레어로 구웠더니 칼이 쓱 들어갈 정도로 부드러워요.",
+        "en": "Grilled medium-rare, the tenderloin steak is so tender the knife glides right through.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "이 싱글몰트 위스키는 도수는 높은데 목 넘김이 참 부드럽네.",
+        "en": "This single malt whiskey is high proof, yet it goes down really smoothly.",
+        "context": "Social / Casual (-네)"
+      },
+      {
+        "ko": "오랜 시간 저온으로 조리하여 갈비 살이 매우 부드럽습니다.",
+        "en": "Cooked slowly at low temperature, the short rib meat is exceptionally tender.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-030",
+    "korean": "촉촉하다",
+    "pos": "Adjective",
+    "english": "moist, juicy",
+    "nuance": "Praises meat, fish, or baked goods that retain natural juices instead of drying out.",
+    "sentences": [
+      {
+        "ko": "고등어구이가 겉은 바삭한데 속살은 촉촉해서 밥도둑이 따로 없네요.",
+        "en": "The grilled mackerel is crisp outside and juicy inside—it makes the rice disappear.",
+        "context": "Dining / Polite (-네요)"
+      },
+      {
+        "ko": "에어프라이어에 너무 오래 돌리지 마, 딱 12분만 구워야 속이 촉촉해.",
+        "en": "Don't run the air fryer too long—bake it for just 12 minutes so the inside stays moist.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "수비드 방식으로 조리해 닭가슴살도 전혀 마르지 않고 촉촉합니다.",
+        "en": "Prepared sous-vide, even the chicken breast stays moist without drying out at all.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-031",
+    "korean": "퍽퍽하다",
+    "pos": "Adjective",
+    "english": "dry, dense, chalky",
+    "nuance": "The opposite of 촉촉하다; describes dry meat (like overcooked turkey or chicken breast), dry hard-boiled egg yolks, or dense steamed sweet potatoes that make you reach for water.",
+    "sentences": [
+      {
+        "ko": "닭가슴살 샐러드가 좀 퍽퍽해서 드레싱을 넉넉히 뿌려 먹어요.",
+        "en": "Chicken breast salad can be a bit dry, so I drizzle plenty of dressing on it.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "아침에 밤고구마 하나 먹었더니 목이 퍽퍽해서 커피부터 내렸어.",
+        "en": "I ate a chestnut sweet potato this morning and it was so dry I brewed coffee right away.",
+        "context": "Social / Casual (-어)"
+      },
+      {
+        "ko": "고기를 과하게 익히면 육즙이 빠져 퍽퍽해질 수 있습니다.",
+        "en": "If the meat is overcooked, the juices escape and it can turn dry.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-032",
+    "korean": "아삭아삭하다",
+    "pos": "Adjective",
+    "english": "crisp, crunchy (fresh produce)",
+    "nuance": "Specifically for fresh, watery crunch—like apples, cucumbers, bean sprouts, radish kimchi (kkakdugi), or lightly stir-fried vegetables.",
+    "sentences": [
+      {
+        "ko": "이 집 깍두기가 아삭아삭하게 잘 익어서 설렁탕이랑 정말 잘 어울려요.",
+        "en": "The radish kimchi here is fermented with a great crisp crunch—it pairs wonderfully with the ox bone soup.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "숙주는 숨이 죽기 전에 불을 꺼야 아삭아삭한 식감이 살아 있어.",
+        "en": "You have to turn off the heat before the mung bean sprouts wilt to keep that crisp crunch.",
+        "context": "Social / Casual (-어)"
+      },
+      {
+        "ko": "아침마다 아삭아삭한 사과 반 쪽으로 하루를 시작합니다.",
+        "en": "Every morning, I start the day with half a crisp apple.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-033",
+    "korean": "꼬들꼬들하다",
+    "pos": "Adjective",
+    "english": "firm, al dente, pleasantly dry-chewy",
+    "nuance": "Used for slightly firm, well-separated rice grains, al dente ramyeon/pasta, or dried radish strips (무말랭이) with a snappy chew.",
+    "sentences": [
+      {
+        "ko": "저는 퍼진 면보다 약간 꼬들꼬들하게 삶은 면을 좋아해요.",
+        "en": "I prefer noodles boiled slightly al dente rather than soft and soggy.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "밥을 너무 질게 하지 말고 꼬들꼬들하게 지어야 볶음밥이 맛있어.",
+        "en": "Don't make the rice too wet—it needs to be firm and separate for good fried rice.",
+        "context": "Social / Casual (-어)"
+      },
+      {
+        "ko": "파스타 면을 꼬들꼬들한 알 덴테 식감으로 정확하게 조리해 주셨습니다.",
+        "en": "They cooked the pasta precisely to a firm, al dente texture.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-034",
+    "korean": "쫀득하다",
+    "pos": "Adjective",
+    "english": "sticky-chewy, dense and elastic",
+    "nuance": "Slightly denser and stickier than 쫄깃하다; perfect for glutinous rice cakes, sourdough bread, aged yellowtail sashimi, or braised pork skin.",
+    "sentences": [
+      {
+        "ko": "방금 나온 사워도우 빵 속살이 쫀득해서 올리브유만 찍어 먹어도 맛있어요.",
+        "en": "The crumb of this freshly baked sourdough is so chewy and elastic that it's great just dipped in olive oil.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "겨울 대방어 뱃살은 기름지고 쫀득해서 일 년에 한 번은 꼭 먹어야 해.",
+        "en": "Winter yellowtail belly is rich and densely chewy—you have to have it at least once a year.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "국내산 찹쌀로 빚어 식어도 쫀득한 식감이 유지됩니다.",
+        "en": "Made with domestic glutinous rice, it keeps its chewy elasticity even after cooling.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-035",
+    "korean": "탱글탱글하다",
+    "pos": "Adjective",
+    "english": "plump, bouncy, firm with snap",
+    "nuance": "Describes food that bursts or bounces back against the teeth—fresh shrimp, plump oysters, fresh scallops, or glossy udon noodles.",
+    "sentences": [
+      {
+        "ko": "새우 살이 탱글탱글하게 씹히는 게 냉동이 아니라 생물 같네요.",
+        "en": "The shrimp meat snaps so plumply—it tastes fresh rather than frozen.",
+        "context": "Dining / Polite (-네요)"
+      },
+      {
+        "ko": "제철 굴이라 그런지 알이 굵고 탱글탱글하다.",
+        "en": "Since they're in-season oysters, they're large and plump.",
+        "context": "Social / Casual (-다)"
+      },
+      {
+        "ko": "면발이 탱글탱글하게 살아 있는 수타 우동으로 유명한 곳입니다.",
+        "en": "This place is famous for hand-cut udon with plump, bouncy noodles.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-036",
+    "korean": "질기다",
+    "pos": "Adjective",
+    "english": "tough, sinewy, hard to chew",
+    "nuance": "Unlike 쫄깃하다 (pleasantly chewy), 질기다 is negative—describing overcooked squid, fibrous vegetables, or tough cuts of beef.",
+    "sentences": [
+      {
+        "ko": "오징어를 너무 오래 데치면 질겨지니까 살짝만 익혀서 내야 해요.",
+        "en": "If you blanch squid too long it gets tough, so you have to serve it lightly cooked.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "비싼 스테이크 시켰는데 힘줄이 많아서 좀 질기더라.",
+        "en": "I ordered an expensive steak, but it had a lot of sinew and was pretty tough.",
+        "context": "Social / Casual (-더라)"
+      },
+      {
+        "ko": "질긴 근막을 미리 손질해 두었기 때문에 어르신들도 편하게 드실 수 있습니다.",
+        "en": "Because we trimmed off the tough connective tissue beforehand, older guests can eat it comfortably.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-037",
+    "korean": "눅눅하다",
+    "pos": "Adjective",
+    "english": "soggy, damp, stale-soft",
+    "nuance": "Used when something meant to be crisp—like fried chicken, roasted laver (김), crackers, or tempura—absorbs moisture or steam and loses its crunch.",
+    "sentences": [
+      {
+        "ko": "튀김을 배달시키면 오는 길에 눅눅해져서 가능하면 매장에서 먹어요.",
+        "en": "If you order fried food for delivery it gets soggy on the way, so I eat it at the restaurant whenever possible.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "장마철이라 밀봉 안 해 둔 김이 하루 만에 눅눅해졌네.",
+        "en": "Because it's monsoon season, the seaweed I left unsealed went soggy in a single day.",
+        "context": "Social / Casual (-네)"
+      },
+      {
+        "ko": "바삭한 식감이 눅눅해지지 않도록 소스를 따로 담아 드렸습니다.",
+        "en": "We packed the sauce separately so the crispy texture wouldn't turn soggy.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-038",
+    "korean": "걸쭉하다",
+    "pos": "Adjective",
+    "english": "thick, rich and viscous",
+    "nuance": "Describes hearty, creamy, or heavily reduced liquids—such as perilla seed soup (들깨탕), thick curry, slow-cooked gomtang, or unfiltered artisanal makgeolli.",
+    "sentences": [
+      {
+        "ko": "들깨가루를 듬뿍 넣어서 국물이 걸쭉하고 정말 고소해요.",
+        "en": "They put in plenty of perilla seed powder, so the soup is thick and wonderfully nutty.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "이 수제 막걸리는 꽤 걸쭉하니까 천천히 음미하면서 마셔 봐.",
+        "en": "This craft makgeolli is quite thick and rich, so savor it slowly.",
+        "context": "Social / Casual (-아)"
+      },
+      {
+        "ko": "오래 끓여 걸쭉해진 양파 수프는 겨울철에 인기가 많습니다.",
+        "en": "Onion soup simmered until thick and rich is very popular during winter.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-039",
+    "korean": "묽다",
+    "pos": "Adjective",
+    "english": "thin, watery, runny",
+    "nuance": "The opposite of 걸쭉하다/되직하다; describes consistency (texture) rather than flavor—a runny sauce, thin porridge, or watery soup.",
+    "sentences": [
+      {
+        "ko": "속이 안 좋을 때는 밥 대신 묽게 끓인 흰죽이 제일 편해요.",
+        "en": "When my stomach is upset, thin white rice porridge is the easiest thing to eat instead of regular rice.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "카레에 물을 너무 많이 부었나, 생각보다 좀 묽게 됐네.",
+        "en": "Maybe I poured too much water into the curry—it turned out runnier than I expected.",
+        "context": "Social / Casual (-네)"
+      },
+      {
+        "ko": "소스가 너무 묽으면 면에 잘 배지 않으므로 조금 더 졸여야 합니다.",
+        "en": "If the sauce is too thin it won't coat the noodles well, so it needs to be reduced a bit more.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-040",
+    "korean": "맛집",
+    "pos": "Noun",
+    "english": "renowned restaurant, great food spot",
+    "nuance": "Literally 'taste house' (맛있는 집). Used constantly in Seoul—from Michelin-listed fine dining to hidden alley stew shops—often paired with 투어 or 리스트.",
+    "sentences": [
+      {
+        "ko": "광화문 근처에 점심 식사하기 좋은 숨은 맛집 아시는 곳 있어요?",
+        "en": "Do you know any hidden gem restaurants around Gwanghwamun that are good for lunch?",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "주말에 성수동 말고 조용한 서촌 맛집이나 같이 찾아가 볼까?",
+        "en": "Instead of Seongsu-dong this weekend, should we check out a quiet great restaurant in Seochon?",
+        "context": "Social / Casual (-까)"
+      },
+      {
+        "ko": "거래처 대표님께서 좋아하실 만한 강남 한정식 맛집을 미리 알아봤습니다.",
+        "en": "I researched renowned Korean fine-dining spots in Gangnam in advance that the client's CEO would enjoy.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-041",
+    "korean": "단골집",
+    "pos": "Noun",
+    "english": "regular haunt, favorite neighborhood spot",
+    "nuance": "A restaurant, café, or bar you visit so consistently that the owner recognizes you, remembers your preferences, and sometimes slips you an extra dish (서비스).",
+    "sentences": [
+      {
+        "ko": "집 근처에 10년 넘게 다닌 단골집이 있는데 사장님 손맛이 여전해요.",
+        "en": "There's a regular spot near my place I've gone to for over ten years, and the owner's cooking is as good as ever.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "오늘은 새로운 데 모험하지 말고 그냥 내 단골집 가서 편하게 한잔하자.",
+        "en": "Let's not gamble on a new place today—let's just go to my regular haunt and have a relaxed drink.",
+        "context": "Social / Casual (-자)"
+      },
+      {
+        "ko": "오랜 단골집이라 미리 말씀드리면 조용한 안쪽 자리를 배정해 주십니다.",
+        "en": "Since I'm a longtime regular there, if I let them know in advance they assign us a quiet table in the back.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-042",
+    "korean": "노포",
+    "pos": "Noun",
+    "english": "long-standing traditional eatery",
+    "nuance": "Historic restaurants open for 30–60+ years, especially in Euljiro, Jongno, and Chungmuro. Beloved for unpretentious atmosphere, time-tested recipes, and authentic Seoul soul.",
+    "sentences": [
+      {
+        "ko": "화려한 레스토랑도 좋지만 가끔은 을지로 노포에서 먹는 국밥이 그리워요.",
+        "en": "Fancy restaurants are nice, but sometimes I miss eating soup and rice at an old-school Euljiro spot.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "종로 골목에 50년 된 노포가 하나 있는데 거기 민어전이 기가 막혀.",
+        "en": "There's a 50-year-old traditional eatery in a Jongno alley, and their croaker jeon is extraordinary.",
+        "context": "Social / Casual (-어)"
+      },
+      {
+        "ko": "서울의 정취를 느끼고 싶어 하셔서 유명한 한우 노포로 안내해 드렸습니다.",
+        "en": "Since they wanted to experience authentic Seoul character, I took them to a famous longtime Hanwoo eatery.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-043",
+    "korean": "웨이팅",
+    "pos": "Noun",
+    "english": "waiting line, wait time at a restaurant",
+    "nuance": "Konglish Loanword universally used in Seoul dining culture (often paired with 캐치테이블/테이블링 apps). Many busy professionals avoid places with heavy 웨이팅.",
+    "sentences": [
+      {
+        "ko": "금요일 저녁에는 웨이팅이 길어서 미리 앱으로 원격 줄서기를 걸어 뒀어요.",
+        "en": "The wait is long on Friday evenings, so I joined the queue remotely on the app in advance.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "아무리 맛있어도 30분 넘게 웨이팅하는 건 이제 좀 힘들더라.",
+        "en": "No matter how good a place is, waiting in line for over 30 minutes is tough for me now.",
+        "context": "Social / Casual (-더라)"
+      },
+      {
+        "ko": "점심시간에는 웨이팅이 심하므로 11시 반 전에 출발하는 편이 좋습니다.",
+        "en": "The lunch rush wait is heavy, so it's best to leave before 11:30.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-044",
+    "korean": "예약하다",
+    "pos": "Verb",
+    "english": "to make a reservation",
+    "nuance": "Essential for executive dinners, private rooms (룸), omakase, or popular wine bars in Gangnam, Yeouido, and Hannam-dong.",
+    "sentences": [
+      {
+        "ko": "목요일 저녁 7시로 창가 자리 네 명 예약하려고 하는데 가능할까요?",
+        "en": "I'd like to reserve a window table for four at 7 p.m. on Thursday—is that possible?",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "그 와인 바는 워크인으로 가기 힘드니까 내가 미리 예약해 둘게.",
+        "en": "It's hard to walk into that wine bar, so I'll book a table ahead of time.",
+        "context": "Social / Casual (-게)"
+      },
+      {
+        "ko": "다음 주 임원진 오찬은 여의도 호텔 중식당 프라이빗 룸으로 예약했습니다.",
+        "en": "For next week's executive lunch, I reserved a private room at the Chinese restaurant in the Yeouido hotel.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-045",
+    "korean": "포장하다",
+    "pos": "Verb",
+    "english": "to get takeout, pack food to go",
+    "nuance": "Used both when ordering takeout from the start and when asking to wrap up leftovers (남은 음식 포장). Very common for solo adults picking up dinner on the way home.",
+    "sentences": [
+      {
+        "ko": "퇴근길에 동네 김밥집에서 소고기 김밥이랑 떡볶이 좀 포장해 왔어요.",
+        "en": "On my way home from work, I picked up beef gimbap and tteokbokki to go from the neighborhood shop.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "배불러서 반밖에 못 먹었는데 남은 건 포장해 달라고 하자.",
+        "en": "I'm so full I only ate half—let's ask them to pack up the rest to go.",
+        "context": "Social / Casual (-자)"
+      },
+      {
+        "ko": "회의가 길어질 것 같아 인근 샌드위치 매장에서 점심을 포장해 왔습니다.",
+        "en": "Since the meeting looks like it will run long, I picked up takeout lunches from a nearby sandwich shop.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-046",
+    "korean": "배달시키다",
+    "pos": "Verb",
+    "english": "to order delivery",
+    "nuance": "Ubiquitous in Seoul apartment life (배민/쿠팡이츠). Used for lazy weekends at home or late-evening office overtime.",
+    "sentences": [
+      {
+        "ko": "비가 너무 많이 와서 나가기 귀찮길래 그냥 집에 샐러드 볼을 배달시켰어요.",
+        "en": "It was raining so hard I didn't feel like going out, so I just ordered a salad bowl delivered to my place.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "오늘 요리하기 싫은데 우리 그냥 치킨이나 보쌈 배달시켜 먹을까?",
+        "en": "I don't feel like cooking today—should we just order chicken or bossam delivery?",
+        "context": "Social / Casual (-까)"
+      },
+      {
+        "ko": "야근하는 팀원들을 위해 저녁 식사를 사무실로 배달시켰습니다.",
+        "en": "I ordered dinner delivered to the office for the team members working late.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-047",
+    "korean": "리필하다",
+    "pos": "Verb",
+    "english": "to get a refill",
+    "nuance": "Commonly used in Korean restaurants for complimentary side dishes (반찬), broth, or lettuce wraps, as well as coffee refills. Self-serve bars are called 셀프바.",
+    "sentences": [
+      {
+        "ko": "여기 밑반찬이 너무 맛있어서 잡채 한 번만 더 리필해도 될까요?",
+        "en": "The side dishes here are so good—may I get one more refill of the japchae?",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "쌈 채소 다 떨어졌는데 셀프바 가서 좀 리필해 올게.",
+        "en": "We're out of wrap greens, so I'll go grab a refill from the self-serve bar.",
+        "context": "Social / Casual (-게)"
+      },
+      {
+        "ko": "회의실 커피가 거의 다 떨어졌으니 따뜻한 아메리카노로 리필해 주시기 바랍니다.",
+        "en": "The coffee in the conference room is nearly out, so please refill it with hot Americano.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-048",
+    "korean": "밑반찬",
+    "pos": "Noun",
+    "english": "basic side dishes (banchan)",
+    "nuance": "The staple everyday side dishes served alongside a Korean meal (namul, kimchi, braised lotus root, anchovies). In Seoul, the quality of 밑반찬 often tells you whether a restaurant is truly good.",
+    "sentences": [
+      {
+        "ko": "메인 요리도 훌륭하지만 정갈한 밑반찬만 봐도 이 집 실력이 느껴져요.",
+        "en": "The main dish is excellent, and you can tell this restaurant's skill just from the neat side dishes.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "주말에 반찬가게 들러서 일주일 동안 먹을 밑반찬 몇 가지 사 뒀어.",
+        "en": "I stopped by a banchan shop over the weekend and bought a few basic side dishes for the week.",
+        "context": "Social / Casual (-어)"
+      },
+      {
+        "ko": "계절 나물 위주로 구성된 밑반찬이 깔끔해서 어른들 모시기 좋습니다.",
+        "en": "The basic side dishes, focused on seasonal greens, are neat and refined—great for hosting senior guests.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-049",
+    "korean": "안주",
+    "pos": "Noun",
+    "english": "food paired with alcohol",
+    "nuance": "A cornerstone of Korean drinking culture—drinking without food is rare. Different drinks call for specific 안주 (soju + stew, makgeolli + jeon, wine + cheese/charcuterie).",
+    "sentences": [
+      {
+        "ko": "저녁을 이미 먹고 와서 배부르니까 안주는 가벼운 마른안주로 시킬까요?",
+        "en": "Since we've already had dinner and are full, shall we order light dried snacks to go with our drinks?",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "안주가 너무 맛있어서 술보다 밥을 더 많이 먹게 생겼네.",
+        "en": "The bar food is so good that I'm going to end up eating more than drinking.",
+        "context": "Social / Casual (-네)"
+      },
+      {
+        "ko": "전통주와 잘 어울리는 제철 해산물 안주를 함께 주문했습니다.",
+        "en": "We also ordered seasonal seafood dishes that pair well with traditional Korean liquor.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-050",
+    "korean": "해장하다",
+    "pos": "Verb",
+    "english": "to cure/chase away a hangover (with food)",
+    "nuance": "Literally 'releasing the intestines.' Refers to eating a comforting soup—like 북엇국 (dried pollack soup), 콩나물국밥, 짬뽕, or 평양냉면—the morning after drinking.",
+    "sentences": [
+      {
+        "ko": "어제 회식 때 술을 좀 마셔서 점심은 북엇국으로 해장해야겠어요.",
+        "en": "I had quite a bit to drink at yesterday's team dinner, so I need to cure my hangover with dried pollack soup for lunch.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "속 괜찮아? 일어났으면 집 앞 순댓국집 가서 같이 해장하자.",
+        "en": "How's your stomach? If you're up, let's go to the sundae soup place outside for hangover soup.",
+        "context": "Social / Casual (-자)"
+      },
+      {
+        "ko": "전날 만찬이 늦게까지 이어져서 아침은 가벼운 맑은 국으로 해장했습니다.",
+        "en": "Since last night's banquet ran late, I recovered this morning with a light clear soup.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-051",
+    "korean": "입맛이 돌다",
+    "pos": "Phrase",
+    "english": "to work up an appetite, feel one's appetite return",
+    "nuance": "Literally 'the palate turns/stirs.' Used when appetizing aromas, seasonal delicacies, or refreshing weather suddenly awaken your desire to eat.",
+    "sentences": [
+      {
+        "ko": "참기름 향을 맡으니까 없던 입맛도 확 도네요.",
+        "en": "Smelling that sesame oil immediately wakes up an appetite I didn't even have.",
+        "context": "Dining / Polite (-네요)"
+      },
+      {
+        "ko": "아침에 한강 좀 뛰고 왔더니 확실히 입맛이 돈다.",
+        "en": "After going for a morning run along the Han River, I've definitely worked up an appetite.",
+        "context": "Social / Casual (-다)"
+      },
+      {
+        "ko": "새콤한 에피타이저를 먼저 드시면 식사 전에 입맛이 잘 돕니다.",
+        "en": "Having a tangy appetizer first helps stimulate your appetite before the main meal.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-052",
+    "korean": "입맛이 없다",
+    "pos": "Phrase",
+    "english": "to have no appetite",
+    "nuance": "Common during humid Seoul summers (더위 먹다), high-stress workweeks, or fatigue.",
+    "sentences": [
+      {
+        "ko": "날씨가 너무 습해서 그런지 요즘 통 입맛이 없어요.",
+        "en": "Maybe because it's so humid, I just haven't had any appetite lately.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "입맛이 없어도 끼니 거르지 말고 따뜻한 국에 밥이라도 조금 말아 먹어.",
+        "en": "Even if you don't have an appetite, don't skip meals—at least have a little rice in warm soup.",
+        "context": "Social / Casual (-어)"
+      },
+      {
+        "ko": "출장 피로로 입맛이 없으실 텐데 소화 잘되는 전복죽을 준비했습니다.",
+        "en": "You must lack an appetite from business trip fatigue, so we prepared easy-to-digest abalone porridge.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-053",
+    "korean": "배부르다",
+    "pos": "Adjective",
+    "english": "to be full (stomach)",
+    "nuance": "Straightforward physical fullness. Polite adults often say 배부르게 잘 먹었습니다 ('I ate well and am pleasantly full') as a warm compliment after a meal.",
+    "sentences": [
+      {
+        "ko": "코스 요리가 하나같이 알차서 디저트 나오기도 전에 벌써 배불러요.",
+        "en": "Every course was so substantial that I'm already full before dessert even arrives.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "너무 배부른데 청계천 따라 잠깐 산책 좀 하고 헤어질까?",
+        "en": "I'm so full—want to take a short walk along Cheonggyecheon before we head off?",
+        "context": "Social / Casual (-까)"
+      },
+      {
+        "ko": "귀한 음식 대접해 주셔서 정말 배부르게 잘 먹었습니다.",
+        "en": "Thank you for treating me to such wonderful food—I ate very well and am completely full.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-054",
+    "korean": "든든하다",
+    "pos": "Adjective",
+    "english": "hearty, filling, sustaining",
+    "nuance": "Warmer and more satisfying than simply 배부르다—implies a meal nourishes you deeply and keeps you going for hours (also used for reliable people).",
+    "sentences": [
+      {
+        "ko": "아침에 따뜻한 곰탕 한 그릇 먹고 나오니까 하루 종일 든든해요.",
+        "en": "Having a bowl of warm beef bone soup in the morning keeps me feeling well-fed and energized all day.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "점심에 샐러드만 먹으면 금방 배고픈데 역시 밥을 먹어야 든든해.",
+        "en": "If I only eat salad for lunch I get hungry fast—you really need rice to feel properly sustained.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "오후에 긴 일정이 예정되어 있으니 점심을 든든하게 드시기 바랍니다.",
+        "en": "We have a long schedule this afternoon, so please have a hearty lunch.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-055",
+    "korean": "소화가 안 되다",
+    "pos": "Phrase",
+    "english": "to have indigestion, not digest well",
+    "nuance": "Everyday health expression, especially when talking about late dinners, flour-based foods (밀가루), or eating under stress.",
+    "sentences": [
+      {
+        "ko": "저녁을 너무 급하게 먹었더니 속이 답답하고 소화가 잘 안 되네요.",
+        "en": "I ate dinner too quickly, so my stomach feels tight and isn't digesting well.",
+        "context": "Dining / Polite (-네요)"
+      },
+      {
+        "ko": "밤 9시 넘어서 밀가루 음식 먹으면 어김없이 소화가 안 되더라.",
+        "en": "Whenever I eat flour-based food past 9 p.m., I inevitably get indigestion.",
+        "context": "Social / Casual (-더라)"
+      },
+      {
+        "ko": "요즘 소화가 안 되는 편이라 가급적 부드러운 음식 위주로 식사합니다.",
+        "en": "My digestion hasn't been great lately, so I stick mostly to soft, gentle foods.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-056",
+    "korean": "더부룩하다",
+    "pos": "Adjective",
+    "english": "to feel bloated, heavy in the stomach",
+    "nuance": "Specifically describes that sluggish, overly weighted sensation in the stomach after heavy, greasy, or large meals.",
+    "sentences": [
+      {
+        "ko": "점심에 고기를 너무 많이 먹었는지 오후 내내 속이 더부룩해요.",
+        "en": "I must have eaten too much meat at lunch—my stomach has felt bloated and heavy all afternoon.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "속이 좀 더부룩할 때는 따뜻한 매실차 한 잔 마시면 금방 가라앉아.",
+        "en": "When your stomach feels heavy and bloated, a cup of warm plum tea settles it right down.",
+        "context": "Social / Casual (-아)"
+      },
+      {
+        "ko": "늦은 시간까지 식사를 하면 아침에 속이 더부룩해서 컨디션에 지장이 생깁니다.",
+        "en": "Eating late into the night leaves my stomach feeling heavy in the morning and affects my condition.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-057",
+    "korean": "과식하다",
+    "pos": "Verb",
+    "english": "to overeat",
+    "nuance": "Used matter-of-factly when reflecting on buffets, celebratory dinners, or delicious meals where you lost track of portions.",
+    "sentences": [
+      {
+        "ko": "음식이 너무 맛있어서 오랜만에 조절 못 하고 과식해 버렸어요.",
+        "en": "The food was so delicious that for the first time in a while I lost control and overate.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "어제 모임에서 과식했으니까 오늘 저녁은 가볍게 요거트만 먹으려고 해.",
+        "en": "I overate at yesterday's gathering, so I'm planning to just have light yogurt for dinner tonight.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "건강 관리를 위해 저녁 약속에서도 되도록 과식하지 않으려 주의합니다.",
+        "en": "For my health, I'm careful not to overeat even at evening dinner appointments.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-058",
+    "korean": "가성비",
+    "pos": "Noun",
+    "english": "value for money, cost-performance ratio",
+    "nuance": "Short for 가격 대비 성능. Huge part of Seoul dining vocabulary—doesn't just mean 'cheap,' it means impressive quality relative to the price (even for a 50,000 KRW lunch omakase).",
+    "sentences": [
+      {
+        "ko": "강남 한복판에서 이 정도 구성이면 가성비가 정말 훌륭하네요.",
+        "en": "Right in the middle of Gangnam, getting this lineup at this price is amazing value for money.",
+        "context": "Dining / Polite (-네요)"
+      },
+      {
+        "ko": "내가 아는 이태원 와인 숍에 가성비 끝내주는 칠레 와인 들어왔어.",
+        "en": "A wine shop I know in Itaewon just got a Chilean wine with unbeatable value for money.",
+        "context": "Social / Casual (-어)"
+      },
+      {
+        "ko": "직원 복지 차원에서 근처 가성비 좋은 구내식당과 제휴를 맺었습니다.",
+        "en": "As an employee benefit, we partnered with a nearby cafeteria that offers great value for money.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-059",
+    "korean": "분위기 좋다",
+    "pos": "Phrase",
+    "english": "to have a great ambiance / atmosphere",
+    "nuance": "Describes lighting, acoustics, spacing between tables, and mood—vital when choosing a place for a date, wine with close friends, or a quiet conversation.",
+    "sentences": [
+      {
+        "ko": "조명도 은은하고 음악 소리도 적당해서 분위기 좋은 식당이네요.",
+        "en": "The lighting is soft and the music volume is just right—this restaurant has a great ambiance.",
+        "context": "Dining / Polite (-네요)"
+      },
+      {
+        "ko": "한남동에 분위기 좋은 재즈 바 하나 찾았는데 다음 주에 같이 갈래?",
+        "en": "I found a jazz bar with a great vibe in Hannam-dong—want to go together next week?",
+        "context": "Social / Casual (-래)"
+      },
+      {
+        "ko": "대화에 집중할 수 있는 분위기 좋은 레스토랑으로 장소를 선정했습니다.",
+        "en": "We selected a restaurant with a pleasant atmosphere where we can focus on conversation.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-060",
+    "korean": "혼밥",
+    "pos": "Noun",
+    "english": "eating alone, solo dining",
+    "nuance": "Short for 혼자 먹는 밥. Completely normal and embraced in modern Seoul—many restaurants even have bar seating tailored for solo diners.",
+    "sentences": [
+      {
+        "ko": "여기는 바 테이블이 잘 되어 있어서 퇴근 후 혼밥하기 부담 없어요.",
+        "en": "They have great bar seating here, so dining solo after work feels completely comfortable.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "가끔은 누구 눈치 안 보고 내가 먹고 싶은 거 천천히 혼밥하는 게 제일 편해.",
+        "en": "Sometimes eating solo at my own pace without worrying about anyone else is the most relaxing thing.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "바쁜 일정 사이에는 사무실 근처에서 간단히 혼밥으로 점심을 해결합니다.",
+        "en": "Between busy appointments, I take care of lunch with a quick solo meal near the office.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-061",
+    "korean": "회식",
+    "pos": "Noun",
+    "english": "company/team dinner",
+    "nuance": "Traditional workplace gathering over food and drinks. Today in Seoul, modern 회식 often trends toward lunch gatherings (점심 회식) or early-ending wine/BBQ dinners.",
+    "sentences": [
+      {
+        "ko": "이번 달 팀 회식은 술자리 대신 맛있는 점심 뷔페로 하기로 했어요.",
+        "en": "For this month's team gathering, we decided to do a nice lunch buffet instead of a drinking session.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "오늘 회사 회식 잡혀 있어서 저녁 약속은 내일로 미뤄야 할 것 같아.",
+        "en": "A company dinner came up today, so I think we'll have to push our dinner plans to tomorrow.",
+        "context": "Social / Casual (-아)"
+      },
+      {
+        "ko": "프로젝트를 성공적으로 마친 기념으로 다음 주 금요일에 간단한 회식을 진행하겠습니다.",
+        "en": "To celebrate completing the project successfully, we will hold a brief team dinner next Friday.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-062",
+    "korean": "2차 가다",
+    "pos": "Phrase",
+    "english": "to go to a second round (after dinner)",
+    "nuance": "Classic Korean social flow: 1차 is dinner (e.g., BBQ or sashimi), 2차 moves to a quieter pub, wine bar, or hof for lighter snacks and deeper conversation.",
+    "sentences": [
+      {
+        "ko": "여기서 식사는 다 마쳤으니 2차는 근처 조용한 위스키 바로 갈까요?",
+        "en": "Since we've finished dinner here, shall we head to a quiet whiskey bar nearby for round two?",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "내일 아침에 일찍 골프 약속 있어서 오늘은 2차 안 가고 먼저 들어갈게.",
+        "en": "I have an early golf tee time tomorrow morning, so I'll skip round two and head home first.",
+        "context": "Social / Casual (-게)"
+      },
+      {
+        "ko": "원하시는 분들만 가볍게 2차 가시고 피곤하신 분들은 편히 귀가하시기 바랍니다.",
+        "en": "Only those who wish to may join for a light second round; if you're tired, please feel free to head home.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-063",
+    "korean": "건배하다",
+    "pos": "Verb",
+    "english": "to toast, clink glasses",
+    "nuance": "Used at both formal banquets (with 건배사, a short toast speech) and casual gatherings with friends. Remember to lower your glass rim slightly below a senior's.",
+    "sentences": [
+      {
+        "ko": "다들 잔 채우셨으면 우리 건강을 위해서 가볍게 건배해요.",
+        "en": "If everyone's glass is filled, let's raise a light toast to our health.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "오랜만에 다 모였는데 잔 부딪치면서 시원하게 건배하자!",
+        "en": "We're all together for the first time in ages—let's clink glasses and make a proper toast!",
+        "context": "Social / Casual (-자)"
+      },
+      {
+        "ko": "양사의 성공적인 협력을 기원하며 다 함께 건배하겠습니다.",
+        "en": "Let us all toast together to the successful partnership between our two companies.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-064",
+    "korean": "덜어 먹다",
+    "pos": "Verb",
+    "english": "to portion food onto individual plates",
+    "nuance": "Essential modern Seoul dining etiquette when sharing stews, side dishes, or platters—using a serving ladle or clean tongs to move food to your 앞접시 (personal plate).",
+    "sentences": [
+      {
+        "ko": "찌개가 한 냄비로 나왔으니 앞접시에 각자 덜어 드세요.",
+        "en": "The stew came in one pot, so please portion it onto your individual plates.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "국자 여기 있으니까 편하게 덜어 먹어, 눈치 보지 말고.",
+        "en": "The ladle is right here, so help yourself and scoop some onto your plate.",
+        "context": "Social / Casual (-어)"
+      },
+      {
+        "ko": "위생을 고려해 모든 공유 요리는 집게로 덜어 드실 수 있게 세팅했습니다.",
+        "en": "For hygiene, all shared dishes are set up with tongs so everyone can serve themselves onto individual plates.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-065",
+    "korean": "계산하다",
+    "pos": "Verb",
+    "english": "to pay the bill, settle the check",
+    "nuance": "In Korea, you usually walk up to the counter near the exit to pay rather than waiting at the table, unless it's fine dining or a hotel restaurant.",
+    "sentences": [
+      {
+        "ko": "잠시만요, 화장실 다녀오는 길에 카운터에서 먼저 계산하고 올게요.",
+        "en": "Excuse me a moment—I'll settle the bill at the counter on my way back from the restroom.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "지난번에 네가 샀으니까 오늘 저녁은 내가 계산할게.",
+        "en": "You treated last time, so I'm picking up the check tonight.",
+        "context": "Social / Casual (-게)"
+      },
+      {
+        "ko": "법인 카드로 계산할 예정이니 영수증 함께 챙겨 주십시오.",
+        "en": "I will be paying with a corporate card, so please make sure to include the receipt.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-066",
+    "korean": "더치페이",
+    "pos": "Noun",
+    "english": "splitting the bill, going Dutch",
+    "nuance": "Increasingly common among peers in Seoul (also called N빵 casually, though 더치페이 sounds cleaner and more mature for professionals in their 50s).",
+    "sentences": [
+      {
+        "ko": "부담 없이 자주 보려면 우리 모임은 깔끔하게 더치페이로 해요.",
+        "en": "So we can meet often without pressure, let's keep our group cleanly Dutch-treat.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "내가 한 번에 결제하고 단톡방에 올릴 테니까 나중에 더치페이로 보내 줘.",
+        "en": "I'll pay in one go and post it in the group chat, so just send your share later.",
+        "context": "Social / Casual (-어)"
+      },
+      {
+        "ko": "사적인 동호회 식사 자리는 원칙적으로 더치페이로 정산합니다.",
+        "en": "For our private club dinners, we settle the bill by splitting it evenly as a rule.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-067",
+    "korean": "제철 음식",
+    "pos": "Noun",
+    "english": "seasonal food",
+    "nuance": "Koreans take seasonal eating very seriously—spring greens and webfoot octopus (주꾸미), summer croaker (민어), autumn gizzard shad (전어) and blue crab, winter yellowtail (방어) and oysters.",
+    "sentences": [
+      {
+        "ko": "가을엔 역시 제철 음식인 꽃게찜을 한 번 먹어 줘야 계절이 실감 나요.",
+        "en": "In autumn, you really have to eat steamed blue crab in season to feel the time of year.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "보약 따로 챙겨 먹을 필요 없어, 그때그때 제철 음식 잘 먹는 게 최고야.",
+        "en": "You don't need fancy tonics—eating seasonal food at its peak is the best medicine.",
+        "context": "Social / Casual (-야)"
+      },
+      {
+        "ko": "이 식당은 매달 제철 음식을 중심으로 코스 메뉴를 새롭게 구성합니다.",
+        "en": "This restaurant redesigns its course menu every month around peak seasonal ingredients.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-068",
+    "korean": "양이 푸짐하다",
+    "pos": "Phrase",
+    "english": "portions are generous / abundant",
+    "nuance": "A warm expression of Korean hospitality (인심)—praising hearty servings that leave no one hungry.",
+    "sentences": [
+      {
+        "ko": "해물탕에 전복이랑 낙지가 아낌없이 들어가서 양이 정말 푸짐하네요.",
+        "en": "They didn't hold back on the abalone and octopus in the seafood stew—the portion is so generous.",
+        "context": "Dining / Polite (-네요)"
+      },
+      {
+        "ko": "여기는 2인분만 시켜도 양이 푸짐해서 셋이 먹고도 남을 거야.",
+        "en": "Even if we only order two servings here, the portions are so generous there'll be leftovers for three of us.",
+        "context": "Social / Casual (-야)"
+      },
+      {
+        "ko": "가격 대비 양이 푸짐하고 구성도 알차서 팀원들 만족도가 높습니다.",
+        "en": "The portions are generous for the price and well-rounded, so team satisfaction is high.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-069",
+    "korean": "식재료가 신선하다",
+    "pos": "Phrase",
+    "english": "ingredients are fresh",
+    "nuance": "One of the highest compliments for refined dining in Seoul, emphasizing quality produce, live seafood, or daily-sourced meats over heavy sauces.",
+    "sentences": [
+      {
+        "ko": "양념을 거의 안 했는데도 맛있는 걸 보니 식재료가 정말 신선해요.",
+        "en": "It tastes great with barely any seasoning—the ingredients must be really fresh.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "아침에 동네 마트 일찍 가면 식재료가 신선해서 장 볼 맛이 나더라.",
+        "en": "If you hit the neighborhood market early in the morning, the ingredients are so fresh it makes grocery shopping fun.",
+        "context": "Social / Casual (-더라)"
+      },
+      {
+        "ko": "모든 식재료가 신선하여 요리 본연의 풍미를 온전히 즐기실 수 있습니다.",
+        "en": "All the ingredients are so fresh that you can fully appreciate each dish's natural flavor.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-070",
+    "korean": "곁들이다",
+    "pos": "Verb",
+    "english": "to accompany, pair with",
+    "nuance": "Slightly elevated, culinary verb for serving a garnish, condiment, side dish, or drink alongside a main dish to complete the flavor.",
+    "sentences": [
+      {
+        "ko": "구운 채소를 곁들여 먹으니까 스테이크가 훨씬 균형 있게 느껴져요.",
+        "en": "Pairing it with roasted vegetables makes the steak feel much more balanced.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "이 수육에는 갓 담근 겉절이를 곁들여야 제맛이지.",
+        "en": "Freshly tossed geotjeori kimchi has to accompany this boiled pork for the true flavor.",
+        "context": "Social / Casual (-지)"
+      },
+      {
+        "ko": "메인 요리에 맞춰 드라이한 레드와인을 함께 곁들여 드시면 좋습니다.",
+        "en": "It pairs wonderfully with a dry red wine alongside the main course.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-071",
+    "korean": "찍어 먹다",
+    "pos": "Verb",
+    "english": "to dip and eat",
+    "nuance": "Used everywhere in Korean dining—dipping Hanwoo in Maldon salt, sashimi in soy sauce/chojang, or jeon in seasoned soy vinegar.",
+    "sentences": [
+      {
+        "ko": "좋은 한우는 쌈장보다 굵은 소금만 살짝 찍어 먹는 게 제일 맛있어요.",
+        "en": "With top-grade Hanwoo beef, just a light dip in coarse salt tastes far better than ssamjang.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "오징어 숙회는 초장에 듬뿍 찍어 먹어야 입에 착 붙지.",
+        "en": "Blanched squid really hits the spot when you dip it generously in spicy vinegar chili paste.",
+        "context": "Social / Casual (-지)"
+      },
+      {
+        "ko": "함께 제공되는 트러플 소스에 가볍게 찍어 드시는 것을 권장합니다.",
+        "en": "We recommend lightly dipping it into the truffle sauce served alongside.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-072",
+    "korean": "싸 먹다",
+    "pos": "Verb",
+    "english": "to wrap and eat",
+    "nuance": "Describes Korea's iconic ssam culture—wrapping grilled meat, bossam, or sashimi in lettuce, perilla leaves (깻잎), pickled radish slices, or toasted seaweed (김).",
+    "sentences": [
+      {
+        "ko": "삼겹살에 구운 마늘이랑 파채 올려서 깻잎에 싸 먹으면 정말 맛있어요.",
+        "en": "Wrapping pork belly with roasted garlic and scallion salad in a perilla leaf is delicious.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "대방어 회는 그냥 먹는 것보다 김에 묵은지 올려서 싸 먹어 봐.",
+        "en": "Instead of eating yellowtail sashimi plain, try wrapping it in seaweed with aged kimchi.",
+        "context": "Social / Casual (-아)"
+      },
+      {
+        "ko": "유기농 쌈 채소를 넉넉히 준비했으니 취향껏 싸 드시기 바랍니다.",
+        "en": "We prepared plenty of organic wrap greens, so please wrap and enjoy them however you like.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-073",
+    "korean": "볶다",
+    "pos": "Verb",
+    "english": "to stir-fry, sauté, roast (beans/sesame)",
+    "nuance": "Covers wok stir-frying (낙지볶음, 볶음밥), pan-sautéing vegetables, and also roasting coffee beans or sesame seeds.",
+    "sentences": [
+      {
+        "ko": "다 드셨으면 남은 양념에 김가루랑 참기름 넣어서 밥 좀 볶아 주세요.",
+        "en": "Since we're finished, could you stir-fry some rice in the remaining sauce with seaweed flakes and sesame oil?",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "냉장고에 남은 채소들 올리브유에 마늘 넣고 볶기만 해도 근사한 안주가 돼.",
+        "en": "Just sautéing leftover fridge veggies in olive oil with garlic makes a great snack for wine.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "매일 아침 매장에서 직접 볶은 신선한 원두로 커피를 추출합니다.",
+        "en": "We brew our coffee using fresh beans roasted in-house every morning.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-074",
+    "korean": "굽다",
+    "pos": "Verb",
+    "english": "to grill, roast, bake",
+    "nuance": "An irregular ㅂ verb (구워요, 구운). Used for charcoal BBQ, pan-grilling fish, roasting vegetables, and baking bread or pastries.",
+    "sentences": [
+      {
+        "ko": "여기서는 직원분이 고기를 처음부터 끝까지 딱 알맞게 구워 주셔서 편해요.",
+        "en": "Here the staff grills the meat to perfection from start to finish, which is so convenient.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "주말 아침에 사워도우 바삭하게 구워서 버터 발라 먹는 게 소소한 낙이야.",
+        "en": "Toasting sourdough crisp and spreading butter on weekend mornings is one of my simple pleasures.",
+        "context": "Social / Casual (-야)"
+      },
+      {
+        "ko": "대표님께서 선호하시는 미디엄 레어 굽기로 정성껏 구워 드리겠습니다.",
+        "en": "We will carefully grill it to your preferred medium-rare doneness.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-075",
+    "korean": "찌다",
+    "pos": "Verb",
+    "english": "to steam",
+    "nuance": "A clean, oil-free cooking method treasured for preserving natural sweetness in seafood (대게찜, 조개찜), dumplings, vegetables, and sweet potatoes.",
+    "sentences": [
+      {
+        "ko": "기름에 볶는 것보다 편백나무 찜기에 쪄 먹으니까 속이 훨씬 편해요.",
+        "en": "Steaming it in a cypress steamer rather than stir-frying in oil feels much lighter on the stomach.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "노량진에서 대게 사 와서 집에서 바로 쪄 먹었는데 살이 꽉 찼더라.",
+        "en": "I bought snow crab at Noryangjin and steamed it right away at home—it was packed with meat.",
+        "context": "Social / Casual (-더라)"
+      },
+      {
+        "ko": "영양 손실을 최소화하기 위해 신선한 제철 채소를 살짝 쪄서 제공합니다.",
+        "en": "To minimize nutrient loss, we lightly steam fresh seasonal vegetables before serving.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-076",
+    "korean": "삶다",
+    "pos": "Verb",
+    "english": "to boil (solid food in water)",
+    "nuance": "Distinct from 끓이다 (to boil soup/water). 삶다 is used for boiling solid items like pork for bossam (수육), noodles, eggs, octopus, or potatoes.",
+    "sentences": [
+      {
+        "ko": "돼지고기를 된장과 월계수 잎 넣고 푹 삶아서 냄새가 하나도 안 나요.",
+        "en": "They boiled the pork thoroughly with doenjang and bay leaves, so there's no off-odor at all.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "점심에 시간 없을 땐 달걀 두 개 삶아서 샐러드랑 간단하게 먹어.",
+        "en": "When I'm short on time at lunch, I just boil two eggs and have a simple salad.",
+        "context": "Social / Casual (-어)"
+      },
+      {
+        "ko": "주문 즉시 생면을 삶기 때문에 음식이 나오는 데 10분 정도 소요됩니다.",
+        "en": "Because we boil fresh noodles to order, it takes about ten minutes for your dish to arrive.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-077",
+    "korean": "절이다",
+    "pos": "Verb",
+    "english": "to pickle, salt-cure, marinate",
+    "nuance": "Used for salting cabbage for kimchi, making soy-pickled vegetables (장아찌), or curing olives/lemons—key to Korean banchan craftsmanship.",
+    "sentences": [
+      {
+        "ko": "간장에 삭혀 절인 명이나물이 기름진 삼겹살과 기막히게 잘 어울려요.",
+        "en": "Soy-pickled wild garlic leaves pair amazingly well with rich pork belly.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "배추를 소금에 너무 오래 절이면 아삭함이 죽으니까 시간 잘 봐야 해.",
+        "en": "If you salt-cure the cabbage too long it loses its crunch, so you have to watch the timing.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "직접 담가 절인 유자청으로 만든 따뜻한 차를 식후에 제공해 드립니다.",
+        "en": "We serve warm tea made from our house-preserved yuja syrup after the meal.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-078",
+    "korean": "숙성하다",
+    "pos": "Verb",
+    "english": "to age, mature, ferment",
+    "nuance": "Widely admired in Seoul's modern food scene—from dry-aged beef (드라이 에이징/숙성 한우) and aged sashimi (숙성회) to aged kimchi and fine wine.",
+    "sentences": [
+      {
+        "ko": "이 고깃집은 3주 동안 저온에서 숙성한 등심만 취급해서 육향이 남달라요.",
+        "en": "This grill house only serves sirloin aged at low temperature for three weeks, so the beef aroma is extraordinary.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "요즘은 활어회보다 감칠맛이 진한 숙성회가 훨씬 입에 잘 맞더라.",
+        "en": "Lately, aged sashimi with rich umami suits my palate much better than freshly sliced live fish.",
+        "context": "Social / Casual (-더라)"
+      },
+      {
+        "ko": "오크통에서 오래 숙성한 와인이라 부드러운 타닌과 복합적인 향이 돋보입니다.",
+        "en": "Aged extensively in oak barrels, this wine stands out for its smooth tannins and complex aroma.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-079",
+    "korean": "우러나다",
+    "pos": "Verb",
+    "english": "to steep, draw out flavor deeply",
+    "nuance": "Describes deep flavor slowly infusing into broth, stew, or tea through patience and simmering.",
+    "sentences": [
+      {
+        "ko": "사골 국물이 뽀얗게 우러나서 보기만 해도 보양되는 기분이에요.",
+        "en": "The ox bone broth has simmered to such a rich milky white that it feels restorative just looking at it.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "오래 끓일수록 김치랑 돼지고기 맛이 진하게 우러나서 훨씬 맛있어져.",
+        "en": "The longer you simmer it, the more deeply the kimchi and pork flavors infuse, making it way tastier.",
+        "context": "Social / Casual (-어)"
+      },
+      {
+        "ko": "차 향이 은은하게 우러날 때까지 2분 정도 기다리신 뒤 드시면 됩니다.",
+        "en": "Please wait about two minutes until the tea aroma steeps gently, and then enjoy.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "food-080",
+    "korean": "입에 맞다",
+    "pos": "Phrase",
+    "english": "to suit one's palate / taste",
+    "nuance": "The go-to polite phrase hosts ask guests (음식이 입에 맞으세요? — 'Does the food suit your taste?') and guests use to express genuine appreciation.",
+    "sentences": [
+      {
+        "ko": "처음 와 본 식당인데 음식들이 하나같이 제 입에 딱 맞네요.",
+        "en": "It's my first time at this restaurant, and every single dish suits my palate perfectly.",
+        "context": "Dining / Polite (-네요)"
+      },
+      {
+        "ko": "네 입에 맞을지 몰라서 안 맵고 깔끔한 걸로 골라 봤어.",
+        "en": "I wasn't sure what would suit your taste, so I picked something mild and clean-tasting.",
+        "context": "Social / Casual (-어)"
+      },
+      {
+        "ko": "준비한 저녁 식사가 대표님 입에 잘 맞으셨기를 바랍니다.",
+        "en": "I hope the dinner we prepared suited your palate well.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  }
+]

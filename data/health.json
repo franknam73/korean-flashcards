@@ -1,0 +1,1922 @@
+[
+  {
+    "id": "health-001",
+    "korean": "건강검진",
+    "pos": "Noun",
+    "english": "Comprehensive health checkup",
+    "nuance": "Routine medical screening—very common annually in Korea at major hospital checkup centers (종합검진), especially after 50",
+    "sentences": [
+      {
+        "ko": "올해도 삼성서울병원 건강검진 센터에 미리 예약을 잡아 뒀어요.",
+        "en": "I booked my annual checkup at the Samsung Medical Center screening center in advance this year too.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "나이가 드니까 매년 건강검진 결과지 받아 볼 때마다 은근히 긴장돼.",
+        "en": "As you get older, you can't help feeling a little tense every time you open your annual checkup results.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "임원 정기 건강검진 일정이 10월로 확정되어 오전에 반차를 사용하겠습니다.",
+        "en": "My regular executive health checkup is confirmed for October, so I will be taking a morning half-day off.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-002",
+    "korean": "내시경",
+    "pos": "Noun",
+    "english": "Endoscopy",
+    "nuance": "Internal camera exam (위내시경 for stomach, 대장내시경 for colonoscopy); Koreans often specify 수면 내시경 (sedated endoscopy)",
+    "sentences": [
+      {
+        "ko": "올해는 위내시경이랑 대장내시경을 같이 받으려고 전날 저녁부터 금식했어요.",
+        "en": "I'm doing both a gastroscopy and colonoscopy this year, so I fasted from the evening before.",
+        "context": "Clinic / Polite (-해요)"
+      },
+      {
+        "ko": "수면 내시경 하고 나면 하루 종일 몽롱하니까 그날은 운전하지 말고 택시 타.",
+        "en": "You feel groggy all day after a sedated endoscopy, so don't drive that day—take a taxi.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "오전에 내시경 검사가 예정되어 있어 오후 두 시 이후 미팅부터 참석하겠습니다.",
+        "en": "I have an endoscopy scheduled for the morning, so I will join meetings starting from 2 p.m.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-003",
+    "korean": "혈압",
+    "pos": "Noun",
+    "english": "Blood pressure",
+    "nuance": "Monitored closely in one's 50s; often paired with 높다 (high), 낮다 (low), 재다 (measure), or 약을 먹다 (take medication)",
+    "sentences": [
+      {
+        "ko": "요즘은 아침에 일어나자마자 집에서 혈압부터 재는 게 습관이 됐어요.",
+        "en": "Lately, measuring my blood pressure at home first thing in the morning has become a habit.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "짠 음식 줄이고 매일 걸었더니 혈압이 예전보다 훨씬 안정됐어.",
+        "en": "After cutting back on salty food and walking every day, my blood pressure has stabilized a lot compared to before.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "해외 출장 중에도 혈압 변동이 없도록 처방약을 빠짐없이 챙겨 다니고 있습니다.",
+        "en": "I make sure to carry my prescribed medication without fail so my blood pressure stays steady even during overseas business trips.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-004",
+    "korean": "혈당",
+    "pos": "Noun",
+    "english": "Blood sugar, blood glucose",
+    "nuance": "Frequently discussed around 공복 혈당 (fasting blood sugar) and 혈당 스파이크 (blood sugar spike) after meals",
+    "sentences": [
+      {
+        "ko": "점심 먹고 바로 앉아 있지 않고 20분쯤 걸으면 혈당이 급격히 오르는 걸 막아 준대요.",
+        "en": "They say walking for about twenty minutes instead of sitting right after lunch helps prevent sharp blood sugar spikes.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "이번 검진에서 공복 혈당이 경계선이라서 이제 탄수화물 좀 줄여야겠어.",
+        "en": "My fasting blood sugar came back borderline on this checkup, so I really need to cut back on carbs now.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "회식 자리에서도 혈당 관리를 위해 가급적 채소와 단백질 위주로 식사하고 있습니다.",
+        "en": "Even at company dinners, I try to eat mostly vegetables and protein to manage my blood sugar.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-005",
+    "korean": "콜레스테롤",
+    "pos": "Noun",
+    "english": "Cholesterol",
+    "nuance": "Loanword used universally in Korean clinics; often discussed alongside LDL/HDL levels and dietary habits",
+    "sentences": [
+      {
+        "ko": "기름진 회식 메뉴를 줄였더니 콜레스테롤 수치가 반년 만에 많이 내려갔어요.",
+        "en": "After cutting back on greasy dinner-party foods, my cholesterol dropped significantly in six months.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "말랐다고 방심했는데 나도 콜레스테롤이 높게 나와서 좀 놀랐어.",
+        "en": "I let my guard down because I'm lean, so I was pretty surprised when my cholesterol came back high too.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "주치의 권고에 따라 콜레스테롤 관리와 유산소 운동을 병행하고 있습니다.",
+        "en": "Following my doctor's advice, I am combining cholesterol management with regular aerobic exercise.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-006",
+    "korean": "수치",
+    "pos": "Noun",
+    "english": "Numerical level, lab reading, figure",
+    "nuance": "Used for medical test readings (간 수치, 혈압 수치) as well as business metrics; sounds natural and precise",
+    "sentences": [
+      {
+        "ko": "술을 두 달만 쉬어도 간 수치가 확 달라진다는 말이 진짜더라고요.",
+        "en": "What they say about liver values changing dramatically after just two months off alcohol turned out to be true.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "작년보다 염증 수치가 떨어졌다고 하니까 마음이 한결 놓이네.",
+        "en": "Hearing that my inflammation numbers are lower than last year really puts my mind at ease.",
+        "context": "Friends / Casual (-네요)"
+      },
+      {
+        "ko": "재검사 결과 주요 혈액 수치가 모두 안정적으로 확인되었습니다.",
+        "en": "The follow-up test confirmed that all key blood readings are stable.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-007",
+    "korean": "정상 범위",
+    "pos": "Phrase",
+    "english": "Normal range",
+    "nuance": "Standard clinical expression heard when reviewing checkup reports (정상 범위 안에 들다 / 벗어나다)",
+    "sentences": [
+      {
+        "ko": "다행히 이번 검진에서는 모든 항목이 정상 범위 안에 들어왔어요.",
+        "en": "Thankfully, every item on this checkup fell within the normal range.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "간 수치가 정상 범위를 살짝 넘어서 한동안 야근이랑 술자리를 좀 줄이려고 해.",
+        "en": "My liver values nudged slightly over the normal range, so I'm planning to cut back on overtime and drinking for a while.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "현재 혈압과 혈당 모두 정상 범위를 유지하고 있어 별도 처방은 필요하지 않습니다.",
+        "en": "Both your blood pressure and blood sugar are currently within the normal range, so no separate prescription is needed.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-008",
+    "korean": "염증",
+    "pos": "Noun",
+    "english": "Inflammation",
+    "nuance": "Covers anything from chronic systemic inflammation and joint pain to sore throats or gum irritation",
+    "sentences": [
+      {
+        "ko": "어깨에 염증이 생겼는지 팔을 위로 들 때마다 찌릿하게 아파요.",
+        "en": "I think there's inflammation in my shoulder—I get a sharp pain every time I raise my arm.",
+        "context": "Clinic / Polite (-해요)"
+      },
+      {
+        "ko": "요즘 몸에 염증이 잘 안 가라앉는 것 같아서 단 음식이랑 밀가루를 좀 끊었어.",
+        "en": "It feels like inflammation hasn't been settling down easily lately, so I cut out sweets and refined flour.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "관절 염증이 가라앉을 때까지 당분간 무리한 골프 스윙은 피하시는 것이 좋습니다.",
+        "en": "Until the joint inflammation subsides, it is best to avoid strenuous golf swings for the time being.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-009",
+    "korean": "면역력",
+    "pos": "Noun",
+    "english": "Immunity, immune strength",
+    "nuance": "A top everyday health concern in Korea, linked with seasonal changes (환절기), stress, sleep, and gut health",
+    "sentences": [
+      {
+        "ko": "환절기만 되면 면역력이 떨어지는지 꼭 목부터 먼저 잠기더라고요.",
+        "en": "Whenever the seasons change, my immunity seems to dip and my throat is always the first thing to tighten up.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "무리한 일정 끝나고 나면 면역력 떨어져서 입병 나기 쉬우니까 푹 쉬어.",
+        "en": "After a grueling schedule, your immunity drops and it's easy to get mouth ulcers, so get plenty of rest.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "장거리 출장이 잦은 시기일수록 수면과 영양으로 면역력을 유지하는 것이 중요합니다.",
+        "en": "Especially during periods of frequent long-haul travel, maintaining immunity through sleep and nutrition is essential.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-010",
+    "korean": "신진대사",
+    "pos": "Noun",
+    "english": "Metabolism",
+    "nuance": "Often mentioned in one's 50s to explain slower recovery, weight management, or the benefits of walking and muscle training",
+    "sentences": [
+      {
+        "ko": "예전과 똑같이 먹는데도 신진대사가 느려져서인지 살이 훨씬 쉽게 찌네요.",
+        "en": "Even though I eat the same as before, maybe because my metabolism has slowed down, I gain weight much more easily.",
+        "context": "Health / Polite (-네요)"
+      },
+      {
+        "ko": "아침에 따뜻한 물 한 잔 마시고 스트레칭하면 신진대사가 확 깨어나는 느낌이야.",
+        "en": "Drinking a glass of warm water and stretching in the morning really feels like it wakes up your metabolism.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "근육량을 유지해야 기초 신진대사가 떨어지지 않고 체력 회복도 빨라집니다.",
+        "en": "Maintaining muscle mass keeps your basal metabolism from dropping and speeds up physical recovery.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-011",
+    "korean": "피로",
+    "pos": "Noun",
+    "english": "Fatigue, tiredness",
+    "nuance": "More descriptive and health-oriented than simply saying 졸리다 (sleepy); pairs with 쌓이다 (build up) and 풀다 (relieve)",
+    "sentences": [
+      {
+        "ko": "유럽 출장 시차가 아직 덜 풀려서 오후만 되면 피로가 몰려와요.",
+        "en": "I still haven't fully shaken off the jet lag from my Europe trip, so fatigue hits me every afternoon.",
+        "context": "Travel / Polite (-해요)"
+      },
+      {
+        "ko": "주말에는 약속 잡지 말고 쌓인 피로부터 좀 풀면서 쉬어.",
+        "en": "Don't make plans this weekend—just rest and shake off the fatigue that's built up.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "연속된 회의와 보고서 검토로 팀 전체에 피로가 누적되어 있어 일정 조율이 필요합니다.",
+        "en": "Fatigue has accumulated across the entire team from back-to-back meetings and report reviews, so we need to adjust the schedule.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-012",
+    "korean": "만성 피로",
+    "pos": "Noun",
+    "english": "Chronic fatigue",
+    "nuance": "Persistent exhaustion that does not go away after a single night of rest; very common among busy Seoul professionals",
+    "sentences": [
+      {
+        "ko": "주말에 몰아서 자도 개운하지 않은 걸 보니 만성 피로가 쌓인 것 같아요.",
+        "en": "Seeing as I still don't feel refreshed even after sleeping in on weekends, I think chronic fatigue has built up.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "커피로 버티는 것도 한계가 있어, 만성 피로 같으면 병원 가서 검사 한번 받아 봐.",
+        "en": "Pushing through on coffee only goes so far—if it feels like chronic fatigue, go get checked at a clinic.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "만성 피로가 지속되면 집중력 저하뿐 아니라 심혈관 건강에도 부담을 줄 수 있습니다.",
+        "en": "If chronic fatigue persists, it can strain not only your concentration but also your cardiovascular health.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-013",
+    "korean": "과로",
+    "pos": "Noun",
+    "english": "Overwork",
+    "nuance": "Working beyond healthy physical limits; frequently cited as a direct cause of collapse, shingles, or severe body aches",
+    "sentences": [
+      {
+        "ko": "요즘 너무 무리해서 일하시던데 과로로 쓰러지기 전에 하루라도 쉬세요.",
+        "en": "You've been pushing yourself so hard at work lately—please take at least a day off before you collapse from overwork.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "작년에 과로로 대상포진 한번 앓고 나서는 절대 무리 안 해.",
+        "en": "After coming down with shingles from overwork last year, I never push myself past my limit anymore.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "분기 마감 기간이라 하더라도 직원들이 과로에 노출되지 않도록 업무량을 배분하겠습니다.",
+        "en": "Even during the quarter-end close, we will distribute workloads so staff are not exposed to overwork.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-014",
+    "korean": "번아웃",
+    "pos": "Noun",
+    "english": "Burnout",
+    "nuance": "Physical and emotional depletion from prolonged high-stakes work; widely used in modern Korean workplaces",
+    "sentences": [
+      {
+        "ko": "큰 프로젝트 하나 끝내고 나니까 성취감보다 번아웃이 먼저 찾아오더라고요.",
+        "en": "Right after wrapping up a major project, burnout hit me before any sense of accomplishment did.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "아무 의욕도 없고 다 귀찮으면 번아웃 신호니까 잠깐이라도 서울 벗어나서 쉬고 와.",
+        "en": "If you have zero drive and everything feels like a chore, that's a sign of burnout—get out of Seoul and recharge even briefly.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "핵심 인력의 번아웃을 예방하기 위해 장기 프로젝트 종료 후 리프레시 휴가를 권장하고 있습니다.",
+        "en": "To prevent burnout among key personnel, we encourage taking refresh leave after major projects conclude.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-015",
+    "korean": "기력이 떨어지다",
+    "pos": "Phrase",
+    "english": "To lose vitality, feel drained of energy",
+    "nuance": "Describes a deeper, constitutional drop in life force/energy (기력), especially during summer heat, illness, or aging",
+    "sentences": [
+      {
+        "ko": "장마철 습도가 높아서 그런지 요즘 유독 기력이 떨어지는 느낌이 들어요.",
+        "en": "Maybe it's the high humidity during monsoon season, but I feel noticeably drained of energy lately.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "감기 한번 세게 앓고 나니까 한동안 기력이 떨어져서 산책하기도 힘들더라.",
+        "en": "After catching a bad cold, my energy dropped so much for a while that even going for a walk was tough.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "연일 계속된 폭염으로 기력이 떨어지기 쉬운 시기이니 건강 관리에 각별히 유의하시기 바랍니다.",
+        "en": "It is easy to lose vitality during this stretch of continuous heat waves, so please take extra care of your health.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-016",
+    "korean": "체력이 달리다",
+    "pos": "Phrase",
+    "english": "To run short on stamina, feel physically taxed",
+    "nuance": "Idiomatic expression for realizing your physical reserves are no longer keeping up with the pace of a schedule or activity",
+    "sentences": [
+      {
+        "ko": "예전엔 출장 다녀와서 바로 출근해도 괜찮았는데 이제는 확실히 체력이 달려요.",
+        "en": "I used to be fine going straight to the office after a business trip, but now my stamina definitely runs short.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "후반 아홉 홀 돌 때쯤 되니까 슬슬 체력이 달리는 게 느껴지더라.",
+        "en": "Around the back nine holes, I could feel my stamina starting to give out.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "일정이 과도하게 겹치면 후반부에 체력이 달릴 수 있으므로 하루 정도 여유를 두겠습니다.",
+        "en": "If schedules overlap too heavily, stamina can flag in the latter half, so I will build in a day of buffer.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-017",
+    "korean": "컨디션 난조",
+    "pos": "Noun",
+    "english": "Poor physical condition, being off one's game",
+    "nuance": "Polite, polished way to describe feeling under the weather or below peak form without giving graphic medical details",
+    "sentences": [
+      {
+        "ko": "어제 잠을 설쳐서 오늘 약간의 컨디션 난조가 있는데 저녁 약속은 가볍게만 할까요?",
+        "en": "I didn't sleep well last night so I'm slightly off form today—shall we keep tonight's dinner light?",
+        "context": "Social / Polite (-해요)"
+      },
+      {
+        "ko": "컨디션 난조일 때는 억지로 운동하지 말고 스트레칭만 하고 일찍 자는 게 나아.",
+        "en": "When you're in poor condition, don't force a workout—just stretch and go to bed early.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "갑작스러운 컨디션 난조로 인해 오늘 오후 외부 일정은 화상 회의로 전환하겠습니다.",
+        "en": "Due to a sudden dip in physical condition, I will switch this afternoon's external meeting to a video call.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-018",
+    "korean": "숙면",
+    "pos": "Noun",
+    "english": "Deep, sound sleep",
+    "nuance": "Refers to high-quality restorative sleep (숙면을 취하다), not just hours spent in bed",
+    "sentences": [
+      {
+        "ko": "자기 전 한 시간 동안 휴대폰을 멀리 두니까 확실히 숙면에 도움이 돼요.",
+        "en": "Keeping my phone away for an hour before bed definitely helps me get deeper sleep.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "어젯밤에 간만에 한 번도 안 깨고 숙면했더니 아침 공기가 다르게 느껴지네.",
+        "en": "After finally getting a deep, uninterrupted night's sleep last night, even the morning air feels different.",
+        "context": "Friends / Casual (-네요)"
+      },
+      {
+        "ko": "충분한 숙면을 취하지 못하면 다음 날 업무 판단력과 회복력이 크게 저하됩니다.",
+        "en": "Without adequate deep sleep, both next-day judgment at work and physical recovery decline sharply.",
+        "context": "Health / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-019",
+    "korean": "불면증",
+    "pos": "Noun",
+    "english": "Insomnia",
+    "nuance": "Chronic difficulty falling asleep or staying asleep; often triggered by work stress, travel, or late caffeine",
+    "sentences": [
+      {
+        "ko": "중요한 계약을 앞두고 신경을 너무 썼는지 며칠째 불면증에 시달리고 있어요.",
+        "en": "I must be too stressed ahead of the major contract—I've been struggling with insomnia for several days.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "오후 세 시 넘어서 커피 마시면 불면증 바로 오니까 이제 디카페인으로 바꿨어.",
+        "en": "If I drink coffee after 3 p.m. my insomnia flares right up, so I switched to decaf.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "불면증이 2주 이상 이어질 경우 수면 클리닉에서 정확한 원인을 진단받으시는 것이 좋습니다.",
+        "en": "If insomnia persists for more than two weeks, it is advisable to get an accurate diagnosis at a sleep clinic.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-020",
+    "korean": "선잠",
+    "pos": "Noun",
+    "english": "Light, fitful sleep",
+    "nuance": "Shallow sleep where you wake at the slightest noise or drift in and out (선잠을 자다 / 선잠에서 깨다)",
+    "sentences": [
+      {
+        "ko": "새벽 비행기 놓칠까 봐 신경 쓰여서 밤새 선잠만 잤어요.",
+        "en": "I was worried about missing my early-morning flight, so I only slept fitfully all night.",
+        "context": "Travel / Polite (-해요)"
+      },
+      {
+        "ko": "낯선 호텔 침대에서는 첫날 꼭 선잠을 자게 되더라.",
+        "en": "I always end up getting light, fitful sleep the first night in an unfamiliar hotel bed.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "간밤에 선잠을 자서 피곤하지만 오전 브리핑 준비는 모두 마쳤습니다.",
+        "en": "I am a bit tired after sleeping fitfully last night, though all preparations for the morning briefing are complete.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-021",
+    "korean": "뒤척이다",
+    "pos": "Verb",
+    "english": "To toss and turn",
+    "nuance": "Vivid everyday verb for failing to settle comfortably into sleep",
+    "sentences": [
+      {
+        "ko": "어제 저녁에 야식을 조금 먹었더니 속이 불편해서 한참을 뒤척였어요.",
+        "en": "I had a bit of a late snack last night and my stomach felt uncomfortable, so I tossed and turned for ages.",
+        "context": "Daily / Polite (-해요)"
+      },
+      {
+        "ko": "시차 적응이 안 돼서 새벽 세 시까지 침대에서 계속 뒤척였어.",
+        "en": "I couldn't adjust to the time difference, so I kept tossing and turning in bed until 3 a.m.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "잠자리에 든 뒤 30분 이상 뒤척일 때는 차라리 일어나서 조용히 호흡을 가다듬는 편이 낫습니다.",
+        "en": "When you toss and turn for over thirty minutes after getting into bed, it is better to get up and quietly steady your breathing.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-022",
+    "korean": "수면 부족",
+    "pos": "Noun",
+    "english": "Sleep deprivation, lack of sleep",
+    "nuance": "Formal yet everyday term used both casually and in medical/work contexts",
+    "sentences": [
+      {
+        "ko": "이번 주 내내 수면 부족 상태라 주말에는 알람을 아예 꺼 두고 자려고요.",
+        "en": "I've been sleep-deprived all week, so I'm going to turn my alarm off completely and sleep in this weekend.",
+        "context": "Daily / Polite (-해요)"
+      },
+      {
+        "ko": "수면 부족이 며칠만 이어져도 얼굴이 확 푸석해지고 예민해지더라.",
+        "en": "Even a few straight days of sleep deprivation make your face look dull and leave you on edge.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "장기간의 수면 부족은 혈압 상승과 면역 기능 저하의 주요 원인이 됩니다.",
+        "en": "Prolonged sleep deprivation is a major cause of elevated blood pressure and weakened immune function.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-023",
+    "korean": "푹 자다",
+    "pos": "Phrase",
+    "english": "To sleep deeply and soundly",
+    "nuance": "Warm, idiomatic expression everyone uses to wish someone good rest or describe waking up genuinely restored",
+    "sentences": [
+      {
+        "ko": "출장 다녀오시느라 고생 많으셨는데 오늘 밤에는 아무 생각 말고 푹 주무세요.",
+        "en": "You worked hard on the business trip—put everything out of your mind and sleep soundly tonight.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "어제 반신욕하고 일찍 누웠더니 오랜만에 8시간 내내 푹 잤어.",
+        "en": "I took a half-body bath and turned in early yesterday, and for the first time in ages I slept soundly for eight straight hours.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "어젯밤 푹 잔 덕분에 오늘은 시차 피로 없이 일정을 소화할 수 있었습니다.",
+        "en": "Thanks to getting a deep night's sleep last night, I was able to handle today's schedule without jet lag fatigue.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-024",
+    "korean": "낮잠",
+    "pos": "Noun",
+    "english": "Nap, daytime nap",
+    "nuance": "Short restorative afternoon rest (토막잠 / 20분 낮잠); sleeping too long is cautioned against for nighttime sleep",
+    "sentences": [
+      {
+        "ko": "점심 먹고 15분 정도 짧게 낮잠을 자면 오후 집중력이 훨씬 살아나요.",
+        "en": "Taking a quick fifteen-minute nap after lunch really revives my afternoon focus.",
+        "context": "Daily / Polite (-해요)"
+      },
+      {
+        "ko": "일요일 오후에 소파에서 낮잠을 너무 길게 잤더니 밤에 잠이 안 오네.",
+        "en": "I took way too long a nap on the sofa Sunday afternoon, and now I can't fall asleep at night.",
+        "context": "Friends / Casual (-네요)"
+      },
+      {
+        "ko": "낮잠은 30분 이내로 제한하셔야 야간 수면 리듬에 지장을 주지 않습니다.",
+        "en": "You should limit naps to under thirty minutes so they do not disrupt your nighttime sleep rhythm.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-025",
+    "korean": "회복하다",
+    "pos": "Verb",
+    "english": "To recover, recuperate",
+    "nuance": "Used for bouncing back from illness, injury, fatigue, or surgery (컨디션을 회복하다 / 체력을 회복하다)",
+    "sentences": [
+      {
+        "ko": "며칠 푹 쉬면서 약 챙겨 먹었더니 컨디션을 거의 다 회복했어요.",
+        "en": "After resting properly for a few days and keeping up with my medication, I've almost fully recovered.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "쉰이 넘으니까 한 번 무리하면 예전처럼 하루 만에 회복하는 건 어렵더라.",
+        "en": "Once you're past fifty, if you overdo it once, it's hard to bounce back in a single day like we used to.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "충분한 휴식을 통해 건강을 완전히 회복하신 뒤 업무에 복귀하시기 바랍니다.",
+        "en": "Please return to work after you have fully recovered your health through sufficient rest.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-026",
+    "korean": "기운을 차리다",
+    "pos": "Phrase",
+    "english": "To regain one's strength, perk back up",
+    "nuance": "Warm, natural expression for getting your energy and spirits back after illness, heat, or exhaustion",
+    "sentences": [
+      {
+        "ko": "따뜻한 전복죽 한 그릇 먹고 나니까 이제야 조금 기운을 차리는 것 같아요.",
+        "en": "After having a warm bowl of abalone porridge, I finally feel like I'm getting my strength back.",
+        "context": "Daily / Polite (-해요)"
+      },
+      {
+        "ko": "몸살 때문에 이틀 내내 누워 있다가 오늘 아침에야 겨우 기운을 차렸어.",
+        "en": "I was laid up for two whole days with body aches and only managed to regain my strength this morning.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "휴가 기간 동안 잘 쉬면서 기운을 차리고 다음 주부터 새 프로젝트에 집중하겠습니다.",
+        "en": "I will rest well over the break to regain my strength and focus on the new project starting next week.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-027",
+    "korean": "몸살",
+    "pos": "Noun",
+    "english": "Body aches and feverish exhaustion",
+    "nuance": "Uniquely Korean health concept describing flu-like whole-body soreness, chills, and heavy fatigue brought on by overwork or stress (몸살이 나다 / 감기몸살)",
+    "sentences": [
+      {
+        "ko": "긴장이 풀리면서 몸살이 왔는지 온몸이 두드려 맞은 것처럼 쑤셔요.",
+        "en": "I think body aches hit as soon as the tension wore off—my whole body aches like I've been beaten up.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "어제 비 맞고 돌아다녔더니 바로 감기몸살 기운이 올라오네.",
+        "en": "Walking around in the rain yesterday brought on a feverish body-ache cold right away.",
+        "context": "Friends / Casual (-네요)"
+      },
+      {
+        "ko": "갑작스러운 몸살로 인해 금일 출근이 어려워 재택근무로 대체하고자 합니다.",
+        "en": "Due to sudden body aches and feverish exhaustion, it is difficult to commute today, so I would like to work from home instead.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-028",
+    "korean": "감기 기운",
+    "pos": "Phrase",
+    "english": "Signs of a cold coming on",
+    "nuance": "The early warning stage before a full-blown cold (감기 기운이 있다 / 돌다)—great for excusing yourself early or pacing down",
+    "sentences": [
+      {
+        "ko": "아침부터 살짝 감기 기운이 있어서 오늘은 따뜻한 생강차만 마시고 있어요.",
+        "en": "I've felt a slight cold coming on since this morning, so I'm just drinking warm ginger tea today.",
+        "context": "Daily / Polite (-해요)"
+      },
+      {
+        "ko": "감기 기운 있을 때 초기 약 먹고 일찍 자면 크게 안 앓고 넘어가더라.",
+        "en": "If you take early cold medicine and go to bed early when you first feel it coming on, you usually get past it without getting really sick.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "약간의 감기 기운이 있어 다른 분들께 옮기지 않도록 마스크를 착용하고 회의에 참석하겠습니다.",
+        "en": "I feel a slight cold coming on, so I will wear a mask during the meeting to avoid passing it on to others.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-029",
+    "korean": "오한",
+    "pos": "Noun",
+    "english": "Chills, shivering",
+    "nuance": "Deep internal coldness and shivering accompanied by fever or onset of flu/body aches",
+    "sentences": [
+      {
+        "ko": "방이 따뜻한데도 등줄기가 서늘하고 오한이 들어서 바로 병원에 다녀왔어요.",
+        "en": "Even though the room was warm, I felt chills running down my spine, so I went straight to the clinic.",
+        "context": "Clinic / Polite (-해요)"
+      },
+      {
+        "ko": "오한이 나기 시작하면 그냥 감기가 아니라 독감일 수도 있으니까 검사 받아 봐.",
+        "en": "If chills start setting in, it might be the flu rather than a simple cold, so go get tested.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "고열과 함께 오한이 동반될 경우에는 해열제를 복용하시고 즉시 내원하셔야 합니다.",
+        "en": "If chills accompany a high fever, you should take a fever reducer and visit the clinic promptly.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-030",
+    "korean": "미열",
+    "pos": "Noun",
+    "english": "Low-grade fever",
+    "nuance": "A mild elevation in temperature (typically around 37.3–37.8°C) that leaves you sluggish without high fever",
+    "sentences": [
+      {
+        "ko": "체온을 재 보니 37도 중반 정도 미열이 있어서 저녁 약속을 미뤘어요.",
+        "en": "I checked my temperature and had a low-grade fever in the mid-37s, so I postponed my dinner plans.",
+        "context": "Social / Polite (-해요)"
+      },
+      {
+        "ko": "고열은 아닌데 미열이 계속 남아 있으니까 머리가 멍하고 집중이 안 돼.",
+        "en": "It's not a high fever, but with this lingering low-grade fever my head feels foggy and I can't focus.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "어제 저녁부터 미열이 지속되어 오전에 인근 내과에서 진료를 받을 예정입니다.",
+        "en": "A low-grade fever has persisted since last evening, so I plan to see an internal medicine doctor nearby this morning.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-031",
+    "korean": "인후통",
+    "pos": "Noun",
+    "english": "Sore throat",
+    "nuance": "Slightly more clinical than 목이 아프다; standard term used at pharmacies, clinics, and polite adult conversation",
+    "sentences": [
+      {
+        "ko": "에어컨 바람을 오래 쐰 데다 발표까지 길어졌더니 인후통이 심해졌어요.",
+        "en": "Between sitting in the AC too long and giving a long presentation, my sore throat has gotten worse.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "인후통 있을 때는 찬물보다 미지근한 물 자주 마시고 가글하는 게 확실히 편해.",
+        "en": "When you have a sore throat, sipping lukewarm water often and gargling feels way better than cold water.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "인후통과 기침 증상이 동반되어 소염진통제와 인후 스프레이를 함께 처방해 드렸습니다.",
+        "en": "Since your sore throat is accompanied by a cough, I have prescribed an anti-inflammatory pain reliever along with a throat spray.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-032",
+    "korean": "비염",
+    "pos": "Noun",
+    "english": "Rhinitis, chronic nasal allergies",
+    "nuance": "Extremely common in Seoul due to fine dust (미세먼지), pollen, and seasonal temperature swings",
+    "sentences": [
+      {
+        "ko": "서울 봄철에 미세먼지랑 꽃가루가 겹치면 비염 때문에 하루 종일 코가 막혀요.",
+        "en": "In Seoul during spring, when fine dust overlaps with pollen, my rhinitis leaves my nose blocked all day.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "비염 심한 날에는 아침에 식염수로 코 세척만 해도 숨쉬기가 훨씬 수월해져.",
+        "en": "On bad rhinitis days, just doing a saline nasal rinse in the morning makes breathing so much easier.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "알레르기성 비염 환자의 경우 침구 관리와 실내 습도 유지가 증상 완화에 큰 도움이 됩니다.",
+        "en": "For patients with allergic rhinitis, bedding care and maintaining indoor humidity help significantly in relieving symptoms.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-033",
+    "korean": "알레르기",
+    "pos": "Noun",
+    "english": "Allergy",
+    "nuance": "Covers food, drug, pollen, pet, and metal allergies; always asked before prescriptions or fine-dining courses",
+    "sentences": [
+      {
+        "ko": "갑각류 알레르기가 있어서 식당 예약할 때 미리 말씀드리는 편이에요.",
+        "en": "I have a shellfish allergy, so I make sure to mention it in advance when booking a restaurant.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "예전엔 없던 꽃가루 알레르기가 마흔 넘어서 갑자기 생기기도 하더라.",
+        "en": "A pollen allergy you never had before can suddenly show up after your forties.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "처방 전 특정 항생제나 진통제에 대한 약물 알레르기가 있으신지 확인 부탁드립니다.",
+        "en": "Before prescribing, please let us know if you have any drug allergies to specific antibiotics or pain relievers.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-034",
+    "korean": "두통",
+    "pos": "Noun",
+    "english": "Headache",
+    "nuance": "General term for tension, fatigue, hangover, or dehydration headaches; pairs with 오다 (come on) and 가라앉다 (subside)",
+    "sentences": [
+      {
+        "ko": "오후 내내 모니터만 보고 있었더니 뒷목이 굳으면서 두통이 올라와요.",
+        "en": "I've been staring at monitors all afternoon, and my neck stiffened up and triggered a headache.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "두통 참지 말고 물 한 컵 마시고 진통제 한 알 먹는 게 나아.",
+        "en": "Don't try to tough out a headache—drink a glass of water and take a painkiller.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "지속적인 두통과 시야 흐림이 함께 나타난다면 정밀 검사를 받아 보실 것을 권합니다.",
+        "en": "If persistent headaches occur alongside blurred vision, I recommend undergoing a thorough examination.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-035",
+    "korean": "편두통",
+    "pos": "Noun",
+    "english": "Migraine",
+    "nuance": "Throbbing, often one-sided headache frequently linked to pressure changes, stress, red wine, or bright light",
+    "sentences": [
+      {
+        "ko": "비 오기 전날 기압이 떨어지면 꼭 오른쪽 관자놀이 쪽으로 편두통이 와요.",
+        "en": "Whenever the barometric pressure drops the day before rain, I always get a migraine around my right temple.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "편두통 올라올 때는 불 끄고 조용한 방에서 잠깐 눈 감고 있어야 좀 가라앉아.",
+        "en": "When a migraine flares up, I have to turn off the lights and close my eyes in a quiet room for a bit before it settles.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "편두통은 통증이 심해지기 전 전조 증상이 있을 때 약을 복용하는 것이 가장 효과적입니다.",
+        "en": "For migraines, taking medication at the first warning signs before the pain intensifies is most effective.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-036",
+    "korean": "어지럼증",
+    "pos": "Noun",
+    "english": "Dizziness, vertigo",
+    "nuance": "Used for lightheadedness upon standing (기립성 어지럼증), inner-ear vertigo (이석증), or exhaustion-related dizziness",
+    "sentences": [
+      {
+        "ko": "아침에 침대에서 급하게 일어나면 가끔 핑 도는 어지럼증이 느껴져요.",
+        "en": "If I get out of bed too quickly in the morning, I occasionally feel a spinning dizziness.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "어지럼증이 계속되면 빈혈이나 이석증일 수도 있으니까 그냥 넘기지 마.",
+        "en": "If the dizziness keeps happening, it could be anemia or BPPV vertigo, so don't brush it off.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "갑작스러운 어지럼증이 발생했을 때는 즉시 자리에 앉아 안정을 취하셔야 합니다.",
+        "en": "When sudden dizziness occurs, you should sit down immediately and rest until it passes.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-037",
+    "korean": "속 쓰림",
+    "pos": "Noun",
+    "english": "Heartburn, burning stomach",
+    "nuance": "Acidic, stinging discomfort in the stomach—often blamed on empty-stomach coffee, spicy food, or late drinking",
+    "sentences": [
+      {
+        "ko": "아침 빈속에 진한 아메리카노를 마셨더니 오전 내내 속 쓰림이 가시질 않네요.",
+        "en": "I drank a strong Americano on an empty stomach this morning, and the heartburn hasn't gone away all morning.",
+        "context": "Daily / Polite (-네요)"
+      },
+      {
+        "ko": "회식 다음 날 속 쓰림 심할 때는 해장국보다 부드러운 북엇국이나 미음이 훨씬 낫더라.",
+        "en": "When your stomach is burning the day after a drinking dinner, mild dried-pollack soup or rice gruel is way better than spicy hangover soup.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "공복 시 속 쓰림이 반복된다면 위점막 보호제 복용과 함께 위내시경 검사를 권장합니다.",
+        "en": "If burning stomach pain recurs on an empty stomach, we recommend taking a stomach-lining protectant along with a gastroscopy.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-038",
+    "korean": "역류성 식도염",
+    "pos": "Noun",
+    "english": "Acid reflux, GERD",
+    "nuance": "Extremely common among Korean office workers due to late dinners, coffee, and lying down soon after eating",
+    "sentences": [
+      {
+        "ko": "역류성 식도염 진단받은 뒤로는 저녁 먹고 최소 세 시간은 지나서 누워요.",
+        "en": "Ever since being diagnosed with acid reflux, I wait at least three hours after dinner before lying down.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "야식 먹고 바로 자는 버릇 못 고치면 역류성 식도염은 금방 재발해.",
+        "en": "If you don't break the habit of eating late and going straight to sleep, acid reflux comes right back.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "역류성 식도염 예방을 위해 카페인과 탄산음료 섭취를 줄이고 과식을 피하시는 것이 좋습니다.",
+        "en": "To prevent acid reflux, it is best to reduce caffeine and carbonated drinks and avoid overeating.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-039",
+    "korean": "소화불량",
+    "pos": "Noun",
+    "english": "Indigestion, dyspepsia",
+    "nuance": "Feeling heavy, bloated, or blocked after eating—often stress-induced (신경성 소화불량)",
+    "sentences": [
+      {
+        "ko": "요즘 스트레스를 받아서인지 조금만 먹어도 더부룩하고 소화불량이 자주 와요.",
+        "en": "Maybe because I've been stressed lately, even a small meal leaves me bloated with frequent indigestion.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "급하게 먹으면 꼭 소화불량 오니까 바빠도 점심은 천천히 꼭꼭 씹어 먹어.",
+        "en": "Eating in a rush always brings on indigestion, so even when you're busy, chew your lunch slowly.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "만성적인 소화불량은 단순 위장 장애뿐 아니라 담낭 질환의 신호일 수도 있어 확인이 필요합니다.",
+        "en": "Chronic indigestion can be a sign of gallbladder issues rather than a simple stomach upset, so it needs to be checked.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-040",
+    "korean": "장 건강",
+    "pos": "Noun",
+    "english": "Gut health, intestinal health",
+    "nuance": "A major wellness focus in Korea, closely linked to digestion, immunity, and daily dietary fiber/probiotics",
+    "sentences": [
+      {
+        "ko": "장 건강이 좋아져야 피부랑 면역력도 같이 좋아진다고 해서 식이섬유를 신경 써서 먹어요.",
+        "en": "They say gut health has to be good for your skin and immunity to improve too, so I make a point of eating dietary fiber.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "해외 출장 가면 물이랑 음식이 바뀌어서 장 건강 관리하기가 제일 까다롭더라.",
+        "en": "When you travel abroad, the change in water and food makes keeping your gut healthy the trickiest part.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "규칙적인 식습관과 충분한 수분 섭취가 장 건강을 지키는 가장 기본적인 방법입니다.",
+        "en": "Regular meal habits and adequate fluid intake are the most fundamental ways to maintain gut health.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-041",
+    "korean": "유산균",
+    "pos": "Noun",
+    "english": "Probiotics",
+    "nuance": "A staple daily supplement in Korean households, typically taken first thing in the morning on an empty stomach",
+    "sentences": [
+      {
+        "ko": "아침에 일어나자마자 물 한 잔이랑 유산균 한 포 먹는 걸 몇 년째 지키고 있어요.",
+        "en": "I've kept up the routine of taking a packet of probiotics with a glass of water first thing every morning for years.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "유산균도 사람마다 맞는 균주가 다르니까 한 달 먹어 보고 효과 없으면 바꿔 봐.",
+        "en": "Different probiotic strains suit different people, so try it for a month and switch if you don't notice a difference.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "항생제를 복용하시는 동안에는 두 시간 정도 간격을 두고 유산균을 섭취하시는 것이 좋습니다.",
+        "en": "While taking antibiotics, it is best to take probiotics spaced about two hours apart.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-042",
+    "korean": "영양제",
+    "pos": "Noun",
+    "english": "Nutritional supplement, vitamins",
+    "nuance": "General umbrella word for vitamins, omega-3, magnesium, coenzyme Q10, etc.; a favorite topic among Seoul adults in their 50s",
+    "sentences": [
+      {
+        "ko": "오메가3랑 비타민D, 마그네슘 정도만 기본 영양제로 꾸준히 먹고 있어요.",
+        "en": "I stick consistently to just the basic supplements—omega-3, vitamin D, and magnesium.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "좋다는 영양제 이것저것 다 사다 놓으면 간에 무리 간다니까 꼭 필요한 것만 먹어.",
+        "en": "Buying and taking every supplement people recommend can strain your liver, so stick to just what you actually need.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "현재 복용 중인 영양제 중 혈액 응고에 영향을 줄 수 있는 성분은 내시경 일주일 전부터 중단하셔야 합니다.",
+        "en": "Any supplements you are currently taking that may affect blood clotting must be stopped one week prior to the endoscopy.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-043",
+    "korean": "챙겨 먹다",
+    "pos": "Phrase",
+    "english": "To make sure to take/eat regularly",
+    "nuance": "Expresses intentional self-care—making sure not to skip meals, supplements, or prescribed medicine despite a busy schedule",
+    "sentences": [
+      {
+        "ko": "혼자 살다 보면 끼니를 대충 때우기 쉬워서 아침만큼은 꼭 챙겨 먹으려고 해요.",
+        "en": "Living alone makes it easy to skimp on meals, so I try to make sure I eat breakfast properly at least.",
+        "context": "Daily / Polite (-해요)"
+      },
+      {
+        "ko": "바쁘다고 점심 거르지 말고 약이랑 밥은 제때 챙겨 먹어.",
+        "en": "Don't skip lunch just because you're busy—make sure you eat and take your meds on time.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "출장 일정이 빡빡하더라도 비타민과 식사를 규칙적으로 챙겨 먹는 편입니다.",
+        "en": "Even when a business trip schedule is packed, I make a point of regularly taking my vitamins and eating meals.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-044",
+    "korean": "처방전",
+    "pos": "Noun",
+    "english": "Prescription",
+    "nuance": "In Korea, clinics issue a paper prescription (처방전) that you take next door to a pharmacy (약국) within 3 days",
+    "sentences": [
+      {
+        "ko": "진료 끝나고 받은 처방전 가지고 바로 1층 약국에서 약을 지어 왔어요.",
+        "en": "After the appointment, I took the prescription straight down to the pharmacy on the first floor and had it filled.",
+        "context": "Clinic / Polite (-해요)"
+      },
+      {
+        "ko": "처방전 유효기간이 보통 3일이니까 병원 다녀오면 미루지 말고 바로 약국 가.",
+        "en": "Prescriptions are usually only valid for three days, so don't put it off—go straight to the pharmacy after the clinic.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "장기 해외 출장 시 세관 확인이 필요할 수 있어 영문 처방전을 발급받았습니다.",
+        "en": "Because customs verification may be required during a long overseas trip, I had an English prescription issued.",
+        "context": "Travel / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-045",
+    "korean": "복용하다",
+    "pos": "Verb",
+    "english": "To take (medication)",
+    "nuance": "Polite, slightly formal verb for taking medicine (약을 복용하다), standard at clinics, pharmacies, and professional settings",
+    "sentences": [
+      {
+        "ko": "혈압약은 매일 아침 정해진 시간에 꾸준히 복용하는 게 중요하대요.",
+        "en": "They say it's important to take blood pressure medication consistently at the same time every morning.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "이 약은 식후 30분에 복용해야 속이 안 쓰리니까 빈속에는 먹지 마.",
+        "en": "You need to take this medicine thirty minutes after a meal so it doesn't upset your stomach, so don't take it on an empty stomach.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "현재 복용 중인 약물이 있으시면 진료 전 문진표에 빠짐없이 기재해 주십시오.",
+        "en": "If you are currently taking any medications, please list them all on the intake questionnaire before your consultation.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-046",
+    "korean": "부작용",
+    "pos": "Noun",
+    "english": "Side effect",
+    "nuance": "Used both medically for adverse reactions to drugs/vaccines and metaphorically for unintended negative consequences",
+    "sentences": [
+      {
+        "ko": "이번에 바꾼 알레르기 약은 졸음 같은 부작용이 거의 없어서 운전할 때도 괜찮아요.",
+        "en": "The allergy medication I switched to has almost no side effects like drowsiness, so it's fine even when driving.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "약 먹고 두드러기나 속 메스꺼움 같은 부작용 나타나면 바로 중단하고 병원에 물어봐.",
+        "en": "If you get side effects like hives or nausea after taking medicine, stop immediately and ask the clinic.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "처방약 복용 후 예상치 못한 부작용이 발생할 경우 즉시 담당 의사에게 연락하시기 바랍니다.",
+        "en": "If any unexpected side effects occur after taking the prescribed medication, please contact your physician immediately.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-047",
+    "korean": "물리치료",
+    "pos": "Noun",
+    "english": "Physical therapy",
+    "nuance": "Standard clinic treatment in Korea (heat packs, TENS electrical stimulation, ultrasound, traction), usually quick and covered by national health insurance",
+    "sentences": [
+      {
+        "ko": "퇴근길에 회사 근처 정형외과에 들러서 어깨 물리치료 받고 가려고요.",
+        "en": "I'm going to stop by the orthopedic clinic near the office on my way home to get physical therapy on my shoulder.",
+        "context": "Clinic / Polite (-해요)"
+      },
+      {
+        "ko": "허리 삐끗했을 때 며칠만 물리치료 꾸준히 받아도 훨씬 빨리 가라앉아.",
+        "en": "When you tweak your back, even just getting steady physical therapy for a few days makes it settle down much faster.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "약물 치료와 함께 주 2회 정도 물리치료를 병행하시면 통증 완화에 도움이 됩니다.",
+        "en": "Combining physical therapy about twice a week with medication will help relieve your pain.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-048",
+    "korean": "도수치료",
+    "pos": "Noun",
+    "english": "Manual therapy, hands-on physiotherapy",
+    "nuance": "One-on-one therapist-guided alignment and deep muscle release, hugely popular in Seoul orthopedic/rehab clinics for neck, back, and golf-related tightness",
+    "sentences": [
+      {
+        "ko": "실손보험도 적용돼서 지난달부터 일주일에 한 번씩 도수치료를 받고 있어요.",
+        "en": "Since my supplemental insurance covers it, I've been getting manual therapy once a week since last month.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "어깨랑 골반 틀어진 거 도수치료 몇 번 받으니까 몸이 훨씬 가벼워지더라.",
+        "en": "Getting manual therapy a few times for my misaligned shoulders and pelvis made my body feel so much lighter.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "경추 정렬이 무너져 있어 전문 치료사의 도수치료와 근력 운동을 함께 권해 드립니다.",
+        "en": "Your cervical alignment is off, so I recommend manual therapy with a specialist alongside strength exercises.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-049",
+    "korean": "침을 맞다",
+    "pos": "Phrase",
+    "english": "To get acupuncture",
+    "nuance": "Everyday Korean expression for receiving acupuncture at a Korean medicine clinic (한의원) for muscle knots, sprains, or indigestion",
+    "sentences": [
+      {
+        "ko": "아침에 일어나다 목에 담이 걸려서 점심시간에 한의원 가서 침을 맞고 왔어요.",
+        "en": "I got a stiff neck waking up this morning, so I went to a Korean medicine clinic over lunch and got acupuncture.",
+        "context": "Clinic / Polite (-해요)"
+      },
+      {
+        "ko": "발목 삐었을 때 침을 맞고 부항까지 뜨니까 붓기가 생각보다 빨리 빠지더라.",
+        "en": "When I sprained my ankle, getting acupuncture along with cupping brought the swelling down faster than I expected.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "긴장된 근육 부위에 침을 맞으신 당일에는 과격한 운동이나 음주를 피하셔야 합니다.",
+        "en": "On the day you receive acupuncture on tense muscles, you should avoid intense exercise and alcohol.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-050",
+    "korean": "한의원",
+    "pos": "Noun",
+    "english": "Korean traditional medicine clinic",
+    "nuance": "Neighborhood clinic offering acupuncture (침), cupping (부항), Chuna manual alignment (추나요법), and herbal tonics (한약)",
+    "sentences": [
+      {
+        "ko": "집 근처에 추나요법 잘하는 한의원이 있어서 허리 뻐근할 때마다 자주 가요.",
+        "en": "There's a Korean medicine clinic near my place that's great at Chuna therapy, so I go whenever my lower back gets stiff.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "요즘 너무 피곤해서 체질 상담도 받을 겸 한의원 가서 보약 한 제 지으려고 해.",
+        "en": "I've been so exhausted lately that I'm planning to visit a Korean medicine clinic for a constitution consult and get a course of herbal tonic.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "어깨 결림이 계속되어 퇴근 후 예약해 둔 한의원에 들를 예정입니다.",
+        "en": "My shoulder tightness has persisted, so I plan to stop by the Korean medicine clinic I booked after work.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-051",
+    "korean": "정형외과",
+    "pos": "Noun",
+    "english": "Orthopedics, orthopedic clinic",
+    "nuance": "The go-to clinic in Korea for bone, joint, ligament, spine, and sports-related aches or injuries",
+    "sentences": [
+      {
+        "ko": "주말에 테니스 치다 팔꿈치가 시큰거려서 월요일 아침에 정형외과에 다녀왔어요.",
+        "en": "My elbow started aching during weekend tennis, so I visited an orthopedic clinic Monday morning.",
+        "context": "Clinic / Polite (-해요)"
+      },
+      {
+        "ko": "무릎 소리 나고 계단 내려갈 때 아프면 참지 말고 정형외과 가서 엑스레이 찍어 봐.",
+        "en": "If your knee is clicking and hurts going down stairs, don't tough it out—go to an orthopedic clinic and get an X-ray.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "허리 디스크 초기 소견이 있어 정형외과 전문의의 지속적인 경과 관찰이 필요합니다.",
+        "en": "There are early signs of a herniated lumbar disc, requiring ongoing monitoring by an orthopedic specialist.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-052",
+    "korean": "내과",
+    "pos": "Noun",
+    "english": "Internal medicine (clinic/department)",
+    "nuance": "First-line neighborhood clinic in Korea for colds, stomach issues, blood pressure/sugar management, vaccinations, and health checkups",
+    "sentences": [
+      {
+        "ko": "열이 안 떨어져서 출근 전에 역 근처 내과에 들러서 수액을 맞고 왔어요.",
+        "en": "My fever wouldn't come down, so I stopped by an internal medicine clinic near the station for an IV drip before work.",
+        "context": "Clinic / Polite (-해요)"
+      },
+      {
+        "ko": "혈압약은 매달 같은 내과 다니면서 수치 체크하는 게 제일 편하더라.",
+        "en": "For blood pressure meds, going to the same internal medicine clinic every month to track your readings is easiest.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "정기 혈액검사 결과를 확인하기 위해 오후에 내과 외래 진료가 잡혀 있습니다.",
+        "en": "I have an outpatient internal medicine appointment this afternoon to review my routine blood test results.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-053",
+    "korean": "치과",
+    "pos": "Noun",
+    "english": "Dental clinic, dentist",
+    "nuance": "Important preventive care in one's 50s—gum disease (잇몸 질환), crowns, and implants are frequent topics",
+    "sentences": [
+      {
+        "ko": "치과는 아플 때 가면 이미 늦다고 해서 6개월마다 정기 검진을 받고 있어요.",
+        "en": "They say if you wait until it hurts to go to the dentist it's already too late, so I get a checkup every six months.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "어금니가 찬물 마실 때마다 시려서 이번 주 안에 치과 예약 잡아야겠어.",
+        "en": "My molar aches every time I drink cold water, so I need to book a dentist appointment sometime this week.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "치과 신경치료 예약으로 인해 금일 오후 네 시에 조퇴할 예정입니다.",
+        "en": "Due to a scheduled root canal appointment at the dentist, I will be leaving early at 4 p.m. today.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-054",
+    "korean": "스케일링",
+    "pos": "Noun",
+    "english": "Dental scaling, professional teeth cleaning",
+    "nuance": "Covered once a year by Korea's National Health Insurance (연 1회 건강보험 적용), so almost every adult remembers to get it done before December",
+    "sentences": [
+      {
+        "ko": "올해 건강보험 적용되는 스케일링을 아직 안 받아서 연말 전에 꼭 가려고요.",
+        "en": "I haven't gotten my insurance-covered annual scaling yet this year, so I'm definitely going before year-end.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "스케일링 받고 나면 며칠은 잇몸이 좀 시린데 입안이 개운해서 좋더라.",
+        "en": "Your gums feel a bit sensitive for a couple days after scaling, but it's great how clean your mouth feels.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "치석 제거를 위한 정기적인 스케일링은 중장년층 잇몸 질환 예방에 필수적입니다.",
+        "en": "Regular dental scaling to remove tartar is essential for preventing gum disease in middle-aged and older adults.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-055",
+    "korean": "안과",
+    "pos": "Noun",
+    "english": "Ophthalmology, eye clinic",
+    "nuance": "Visited regularly after 50 for dry eyes, presbyopia, intraocular pressure (안압), glaucoma/cataract screening",
+    "sentences": [
+      {
+        "ko": "요즘 밤에 운전할 때 불빛이 번져 보여서 안과에 가서 정밀 검사를 받아 봤어요.",
+        "en": "Headlights have been glaring when I drive at night lately, so I went to an eye clinic for a thorough checkup.",
+        "context": "Clinic / Polite (-해요)"
+      },
+      {
+        "ko": "쉰 넘으면 눈 안 아파도 일 년에 한 번은 안과 가서 안압이랑 망막 검사해 보는 게 좋아.",
+        "en": "Past fifty, even if your eyes don't hurt, it's good to go to the eye clinic once a year to check eye pressure and your retina.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "안과 산동 검사 후 몇 시간 동안 시야가 흐릴 수 있어 대중교통을 이용하겠습니다.",
+        "en": "My vision may remain blurry for a few hours after the pupil-dilation exam at the eye clinic, so I will take public transit.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-056",
+    "korean": "노안",
+    "pos": "Noun",
+    "english": "Presbyopia, age-related farsightedness",
+    "nuance": "A relatable milestone in one's late 40s and 50s—holding menus or phones farther away and switching to progressive lenses (다초점 안경)",
+    "sentences": [
+      {
+        "ko": "어두운 와인바에서 메뉴판 글씨가 흐릿하게 보이는 걸 보고 노안이 왔구나 실감했어요.",
+        "en": "Seeing the menu print blur in a dim wine bar made it sink in that presbyopia has arrived.",
+        "context": "Social / Polite (-해요)"
+      },
+      {
+        "ko": "노안 와서 휴대폰 글자 크기 좀 키웠는데 다초점 안경 맞추니까 훨씬 편해.",
+        "en": "I bumped up my phone font size once presbyopia hit, and getting progressive glasses made things way easier.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "노안은 자연스러운 노화 현상이지만 백내장 초기 증상과 구별하기 위해 정기 검진이 필요합니다.",
+        "en": "Presbyopia is a natural part of aging, though regular checkups are necessary to distinguish it from early cataract symptoms.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-057",
+    "korean": "안구건조증",
+    "pos": "Noun",
+    "english": "Dry eye syndrome",
+    "nuance": "Extremely common among professionals staring at screens in heated/air-conditioned Seoul offices and on long-haul flights",
+    "sentences": [
+      {
+        "ko": "사무실 난방을 세게 틀어서인지 오후만 되면 안구건조증 때문에 눈이 뻑뻑해요.",
+        "en": "Maybe because the office heating is cranked up, my dry eye syndrome makes my eyes feel gritty every afternoon.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "비행기 탈 때 안구건조증 심해지니까 일회용 인공눈물 꼭 챙겨서 타.",
+        "en": "Dry eyes get way worse on planes, so make sure you pack single-use artificial tears.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "안구건조증 완화를 위해 모니터 작업 중 50분마다 10분씩 눈을 쉬게 하시는 것이 좋습니다.",
+        "en": "To relieve dry eye syndrome, it is advisable to rest your eyes for ten minutes every fifty minutes of screen work.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-058",
+    "korean": "목 디스크",
+    "pos": "Noun",
+    "english": "Cervical disc herniation",
+    "nuance": "Often develops from forward-head posture (거북목) and long hours at laptops; causes neck pain radiating down the shoulder or arm",
+    "sentences": [
+      {
+        "ko": "어깨랑 팔까지 저려서 병원 갔더니 초기 목 디스크 진단을 받았어요.",
+        "en": "My shoulder and arm went numb, so I went to the clinic and was diagnosed with an early cervical disc issue.",
+        "context": "Clinic / Polite (-해요)"
+      },
+      {
+        "ko": "목 디스크 예방하려면 노트북 받침대 써서 화면을 눈높이에 맞춰 두는 게 필수야.",
+        "en": "To prevent a cervical disc problem, using a laptop stand to raise the screen to eye level is a must.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "목 디스크 증상이 악화되지 않도록 장시간 고개를 숙이는 자세를 피하셔야 합니다.",
+        "en": "To keep cervical disc symptoms from worsening, you must avoid keeping your head bent down for long periods.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-059",
+    "korean": "허리 통증",
+    "pos": "Noun",
+    "english": "Lower back pain",
+    "nuance": "One of the most frequent chronic complaints in one's 50s, triggered by long flights, driving in Seoul traffic, sitting, or golf",
+    "sentences": [
+      {
+        "ko": "장거리 비행기를 타고 온 다음 날은 꼭 허리 통증이 올라와서 스트레칭을 오래 해요.",
+        "en": "The day after a long-haul flight, lower back pain always flares up, so I spend extra time stretching.",
+        "context": "Travel / Polite (-해요)"
+      },
+      {
+        "ko": "코어 근육 키우고 나서부터 만성적으로 달고 살던 허리 통증이 거짓말처럼 줄었어.",
+        "en": "Ever since strengthening my core, the chronic lower back pain I used to live with dropped off like magic.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "허리 통증이 다리 저림으로 이어질 경우 신경 압박 가능성이 있으므로 즉시 진료를 받으셔야 합니다.",
+        "en": "If lower back pain extends into leg numbness, nerve compression may be involved, so you should seek medical attention promptly.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-060",
+    "korean": "뻐근하다",
+    "pos": "Adjective",
+    "english": "To be stiff, sore, heavy (muscles or joints)",
+    "nuance": "Dull, heavy stiffness felt in the back, shoulders, thighs, or eyes after sitting too long, driving, or exercising",
+    "sentences": [
+      {
+        "ko": "어제 오랜만에 등산을 다녀왔더니 오늘 종아리랑 허벅지가 꽤 뻐근해요.",
+        "en": "I went hiking yesterday for the first time in a while, and my calves and thighs are pretty stiff today.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "서울에서 부산까지 직접 운전하고 왔더니 어깨가 돌처럼 뻐근하네.",
+        "en": "After driving myself all the way from Seoul to Busan, my shoulders are stiff as a rock.",
+        "context": "Friends / Casual (-네요)"
+      },
+      {
+        "ko": "장시간 착석으로 허리가 뻐근할 때는 한 시간마다 일어나 가볍게 걸어 주시는 것이 좋습니다.",
+        "en": "When your lower back feels stiff from sitting too long, it is good to stand up and walk lightly every hour.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-061",
+    "korean": "결리다",
+    "pos": "Verb",
+    "english": "To have a tight ache, crick, or stitch",
+    "nuance": "Specifically describes a knotted, pulling ache in the shoulders (어깨가 결리다), back (등이 결리다), or side (옆구리가 결리다)",
+    "sentences": [
+      {
+        "ko": "베개를 바꿨는데 높이가 안 맞는지 아침마다 목이랑 어깨가 결려요.",
+        "en": "I changed pillows, and maybe the height isn't right because my neck and shoulders feel knotted every morning.",
+        "context": "Daily / Polite (-해요)"
+      },
+      {
+        "ko": "긴장하면서 일하면 나도 모르게 어깨에 힘이 들어가서 저녁쯤엔 꼭 등이 결리더라.",
+        "en": "When I work under tension, I unconsciously tense my shoulders and my back always ends up aching tightly by evening.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "근육이 심하게 결릴 때는 무리하게 마사지하기보다 온찜질로 먼저 긴장을 풀어 주십시오.",
+        "en": "When muscles are tightly knotted, rather than massaging them aggressively, relax the tension first with a warm compress.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-062",
+    "korean": "욱신거리다",
+    "pos": "Verb",
+    "english": "To throb, ache with a pulsing pain",
+    "nuance": "Vivid sensory verb for rhythmic throbbing pain in a head, tooth, sore joint, or bruised/inflamed spot",
+    "sentences": [
+      {
+        "ko": "어제 무리해서 계단을 많이 오르내렸더니 밤에 무릎 안쪽이 욱신거려요.",
+        "en": "I overdid it going up and down stairs yesterday, and the inside of my knee is throbbing tonight.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "사랑니 쪽 잇몸이 욱신거려서 진통제 먹고 버티는 중이야.",
+        "en": "My gum around the wisdom tooth is throbbing, so I'm getting by on painkillers for now.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "부상 부위가 열감을 동반하며 계속 욱신거린다면 염증 여부를 확인해야 합니다.",
+        "en": "If the injured area continues to throb with warmth, we need to check for inflammation.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-063",
+    "korean": "찌릿하다",
+    "pos": "Adjective",
+    "english": "To feel a sharp twinge, electric jolt, or shooting tingle",
+    "nuance": "Describes sudden nerve-like zaps or sharp stings in the lower back, neck, wrist, or elbow",
+    "sentences": [
+      {
+        "ko": "고개를 왼쪽으로 돌릴 때마다 어깨 쪽으로 전기가 통하듯 찌릿해요.",
+        "en": "Every time I turn my head to the left, I feel an electric twinge shooting toward my shoulder.",
+        "context": "Clinic / Polite (-해요)"
+      },
+      {
+        "ko": "무거운 캐리어 들다가 허리가 순간 찌릿해서 그 자리에서 그대로 멈췄어.",
+        "en": "While lifting a heavy suitcase, I felt a sudden sharp twinge in my back and froze right on the spot.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "손목이나 팔꿈치에 찌릿한 통증이 반복된다면 신경 자극 증상일 가능성이 높습니다.",
+        "en": "If a sharp tingling pain recurs in the wrist or elbow, it is very likely a nerve irritation symptom.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-064",
+    "korean": "붓다",
+    "pos": "Verb",
+    "english": "To swell, become puffy or bloated",
+    "nuance": "Covers swollen ankles after flights, puffy faces after salty late-night food, or swollen throats/tonsils (irregular ㅅ conjugation: 부어요)",
+    "sentences": [
+      {
+        "ko": "장거리 비행하고 나면 다리가 너무 부어서 이제 기내에서 압박 스타킹을 신어요.",
+        "en": "My legs swell so much after long-haul flights that I wear compression socks on board now.",
+        "context": "Travel / Polite (-해요)"
+      },
+      {
+        "ko": "어제 늦게 라면 먹고 잤더니 아침에 얼굴이 퉁퉁 부었네.",
+        "en": "I ate ramyeon late last night before bed, and my face is all puffy this morning.",
+        "context": "Friends / Casual (-네요)"
+      },
+      {
+        "ko": "편도가 심하게 부어 있어 당분간 자극적인 음식과 찬 음료는 피하시기 바랍니다.",
+        "en": "Your tonsils are severely swollen, so please avoid spicy foods and cold drinks for the time being.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-065",
+    "korean": "붓기",
+    "pos": "Noun",
+    "english": "Swelling, puffiness",
+    "nuance": "Noun form (commonly written 붓기 in everyday speech; standard dictionary spelling 부기) used for facial morning puffiness or post-injury swelling",
+    "sentences": [
+      {
+        "ko": "아침에 따뜻한 차 마시고 가볍게 산책하면 얼굴 붓기가 훨씬 빨리 빠져요.",
+        "en": "Drinking warm tea and taking a light walk in the morning brings facial puffiness down much faster.",
+        "context": "Daily / Polite (-해요)"
+      },
+      {
+        "ko": "발목 붓기 다 빠질 때까지는 무리해서 걷지 말고 다리 좀 올려 두고 쉬어.",
+        "en": "Until all the swelling in your ankle goes down, don't force yourself to walk—keep your leg elevated and rest.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "시술 후 2~3일 정도는 약간의 붓기가 남을 수 있으나 자연스럽게 가라앉습니다.",
+        "en": "Slight swelling may remain for two to three days after the procedure, but it will subside naturally.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-066",
+    "korean": "멍들다",
+    "pos": "Verb",
+    "english": "To bruise, get bruised",
+    "nuance": "Literal bruising from bumping into something or blood draws, and also used figuratively for emotional bruising",
+    "sentences": [
+      {
+        "ko": "건강검진에서 채혈한 자리가 제대로 안 눌렀는지 파랗게 멍들었어요.",
+        "en": "I must not have pressed down properly where they drew blood at my checkup—it turned blue and bruised.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "테이블 모서리에 정강이 살짝 부딪혔는데 생각보다 크게 멍들었네.",
+        "en": "I barely bumped my shin against the table corner, and it bruised way bigger than I expected.",
+        "context": "Friends / Casual (-네요)"
+      },
+      {
+        "ko": "이유 없이 피부에 자주 멍이 든다면 혈소판 수치를 확인해 보시는 것이 안전합니다.",
+        "en": "If your skin bruises frequently without a clear cause, it is safest to have your platelet count checked.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-067",
+    "korean": "삐다",
+    "pos": "Verb",
+    "english": "To sprain, twist (an ankle, wrist, or back)",
+    "nuance": "Everyday verb for twisting a joint (발목을 삐다 / 허리를 삐다); 삐끗하다 is a softer cousin for a slight tweak",
+    "sentences": [
+      {
+        "ko": "지하철 계단 내려오다가 발을 헛디뎌서 오른쪽 발목을 살짝 삐었어요.",
+        "en": "I misstepped coming down the subway stairs and slightly sprained my right ankle.",
+        "context": "Daily / Polite (-해요)"
+      },
+      {
+        "ko": "발목 한 번 삐고 제대로 안 고치면 같은 데를 계속 삐게 되더라.",
+        "en": "Once you sprain an ankle and don't rehab it properly, you keep twisting the exact same spot.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "운동 중 손목을 삐어 보호대를 착용한 상태로 당분간 업무를 진행하겠습니다.",
+        "en": "I sprained my wrist while exercising, so I will be working while wearing a brace for the time being.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-068",
+    "korean": "냉찜질",
+    "pos": "Noun",
+    "english": "Cold compress, icing",
+    "nuance": "First-aid go-to within the first 24–48 hours of an acute sprain, impact, swelling, or heat/inflammation",
+    "sentences": [
+      {
+        "ko": "발목 삔 직후에는 열감이 있어서 바로 얼음팩으로 냉찜질부터 했어요.",
+        "en": "Right after spraining my ankle it felt hot, so I immediately started with a cold compress using an ice pack.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "붓고 열날 때는 온찜질하면 더 심해지니까 초반 이틀은 무조건 냉찜질해.",
+        "en": "When it's swollen and hot, heat makes it worse, so definitely stick to icing for the first couple of days.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "급성 염좌의 경우 15분 내외로 냉찜질을 반복하시면 부종 완화에 효과적입니다.",
+        "en": "For an acute sprain, repeating cold compresses for around fifteen minutes at a time is effective in reducing swelling.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-069",
+    "korean": "온찜질",
+    "pos": "Noun",
+    "english": "Warm compress, heat pack therapy",
+    "nuance": "Used for chronic muscle tightness, stiff shoulders, lower back soreness, or tired dry eyes to boost blood flow",
+    "sentences": [
+      {
+        "ko": "자기 전에 눈 위에 온찜질 팩 올려 두고 10분만 쉬어도 피로가 싹 풀려요.",
+        "en": "Even just resting ten minutes with a warm eye compress before bed melts away the fatigue.",
+        "context": "Daily / Polite (-해요)"
+      },
+      {
+        "ko": "어깨 뭉쳤을 때 자기 전에 온찜질하고 스트레칭하면 다음 날 훨씬 부드러워져.",
+        "en": "When your shoulders are knotted, doing a warm compress and stretching before bed makes them way looser the next day.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "초기 붓기가 가라앉은 이후에는 온찜질을 통해 혈류를 개선하시는 것이 회복에 유리합니다.",
+        "en": "Once the initial swelling has gone down, improving blood flow through warm compresses is beneficial for recovery.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-070",
+    "korean": "반신욕",
+    "pos": "Noun",
+    "english": "Half-body bath",
+    "nuance": "Soaking from the waist down in warm water (around 38–40°C) for 20 minutes—beloved recovery ritual in Korea for circulation and sleep",
+    "sentences": [
+      {
+        "ko": "겨울에 야근하고 돌아오면 20분쯤 반신욕하면서 하루 긴장을 풀어요.",
+        "en": "In winter, when I get home after working late, I unwind from the day with a twenty-minute half-body bath.",
+        "context": "Daily / Polite (-해요)"
+      },
+      {
+        "ko": "잠 안 오는 날 반신욕으로 땀 살짝 빼고 나오면 눕자마자 바로 잠들어.",
+        "en": "On nights when you can't sleep, breaking a light sweat in a half-body bath knocks you right out the moment you lie down.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "혈압이 높으신 분은 너무 뜨거운 물에서의 장시간 반신욕을 피하시는 것이 안전합니다.",
+        "en": "If you have high blood pressure, it is safer to avoid prolonged half-body baths in overly hot water.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-071",
+    "korean": "사우나",
+    "pos": "Noun",
+    "english": "Sauna",
+    "nuance": "A classic Seoul recovery spot—whether at a hotel fitness club, golf clubhouse, or neighborhood bathhouse (목욕탕/사우나)",
+    "sentences": [
+      {
+        "ko": "일요일 아침에 헬스장 가서 가볍게 운동하고 사우나 들르는 게 제일 좋아하는 루틴이에요.",
+        "en": "Doing a light workout at the gym on Sunday morning and hitting the sauna afterward is my favorite routine.",
+        "context": "Daily / Polite (-해요)"
+      },
+      {
+        "ko": "어제 라운딩 끝나고 클럽하우스 사우나에서 땀 쫙 뺐더니 몸이 날아갈 것 같아.",
+        "en": "Sweating it all out in the clubhouse sauna after yesterday's golf round left me feeling light as a feather.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "음주 직후 사우나 이용은 탈수와 혈압 급변을 유발할 수 있으므로 삼가시기 바랍니다.",
+        "en": "Please refrain from using the sauna immediately after drinking alcohol, as it can cause dehydration and sudden blood pressure changes.",
+        "context": "Health / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-072",
+    "korean": "식단 관리",
+    "pos": "Noun",
+    "english": "Diet management, watching one's diet",
+    "nuance": "More sustainable and health-focused than 다이어트 (weight-loss dieting)—emphasizes balanced nutrition, lower sodium/sugar, and longevity",
+    "sentences": [
+      {
+        "ko": "운동만으로는 뱃살이 잘 안 빠져서 요즘은 점심부터 식단 관리를 철저히 하고 있어요.",
+        "en": "Exercise alone wasn't shifting my midsection, so I've been strict about diet management starting with lunch lately.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "평일에 식단 관리 열심히 하고 주말 저녁 한 끼만 편하게 먹으니까 오래 가더라.",
+        "en": "Keeping a clean diet on weekdays and relaxing for just one weekend dinner makes it way easier to stick with long-term.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "혈당과 콜레스테롤 개선을 위해서는 약물보다 꾸준한 식단 관리가 우선되어야 합니다.",
+        "en": "To improve blood sugar and cholesterol, consistent diet management should take priority over medication.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-073",
+    "korean": "간헐적 단식",
+    "pos": "Noun",
+    "english": "Intermittent fasting",
+    "nuance": "Very popular among health-conscious adults in Seoul (especially the 16:8 schedule) for metabolic rest and lighter mornings",
+    "sentences": [
+      {
+        "ko": "저녁 일곱 시 이후로 안 먹는 16대 8 간헐적 단식을 해 보니 속이 훨씬 편안해요.",
+        "en": "Trying 16:8 intermittent fasting by not eating after 7 p.m. makes my stomach feel much lighter and calmer.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "간헐적 단식할 때 공복에 물이랑 블랙커피만 마시면 생각보다 금방 적응돼.",
+        "en": "When you do intermittent fasting, sticking to just water and black coffee during the fast gets easy surprisingly quickly.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "위장 장애나 저혈당 이력이 있으신 분은 무리한 간헐적 단식을 피하시는 것이 좋습니다.",
+        "en": "Those with a history of gastric issues or hypoglycemia are advised to avoid overly strict intermittent fasting.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-074",
+    "korean": "절주",
+    "pos": "Noun",
+    "english": "Cutting back on alcohol, moderate drinking",
+    "nuance": "Reducing frequency and amount rather than quitting completely—realistic and widely practiced in Korean business culture after 50",
+    "sentences": [
+      {
+        "ko": "요즘은 술자리가 있어도 와인 두 잔 선에서 멈추는 절주 원칙을 지키고 있어요.",
+        "en": "Lately, even when I'm out for drinks, I stick to a moderation rule of stopping at around two glasses of wine.",
+        "context": "Social / Polite (-해요)"
+      },
+      {
+        "ko": "완전 끊기는 어렵고 평일엔 안 마시는 걸로 절주 시작했는데 아침 컨디션이 달라.",
+        "en": "Quitting completely is tough, so I started cutting back by skipping weekday drinks, and my morning condition is night and day.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "지방간 수치가 경미하게 상승한 상태이므로 당분간 절주와 유산소 운동을 권고합니다.",
+        "en": "Your fatty liver indicators are mildly elevated, so we recommend moderating alcohol intake alongside aerobic exercise for now.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-075",
+    "korean": "금주",
+    "pos": "Noun",
+    "english": "Abstaining from alcohol, quitting drinking",
+    "nuance": "Complete abstinence from alcohol—temporary (for checkups, medication, or a 100-day reset) or permanent",
+    "sentences": [
+      {
+        "ko": "다음 달 종합검진을 앞두고 이번 달은 아예 금주하면서 몸을 좀 비워 내고 있어요.",
+        "en": "Ahead of next month's comprehensive checkup, I'm abstaining from alcohol completely this month to reset my system.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "금주 선언하고 한 달 버텨 보니까 술 없어도 저녁 모임 충분히 즐겁더라.",
+        "en": "After declaring a booze break and sticking it out for a month, I realized evening gatherings are plenty fun without alcohol too.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "건강검진 결과에 따라 당분간 금주 중이므로 오늘 만찬에서는 탄산수로 건배하겠습니다.",
+        "en": "Following my health checkup results, I am abstaining from alcohol for now, so I will toast with sparkling water at tonight's dinner.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-076",
+    "korean": "수분 섭취",
+    "pos": "Noun",
+    "english": "Hydration, fluid intake",
+    "nuance": "Polite/health-oriented expression for drinking enough water—distinct from coffee or tea, which don't substitute for plain water",
+    "sentences": [
+      {
+        "ko": "커피를 많이 마시는 편이라 의식적으로 책상에 텀블러를 두고 수분 섭취를 늘리고 있어요.",
+        "en": "Since I drink a lot of coffee, I deliberately keep a tumbler on my desk to increase my water intake.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "골프 칠 때 목마르기 전에 조금씩 수분 섭취 안 하면 후반에 쥐 나기 쉬워.",
+        "en": "When playing golf, if you don't hydrate bit by bit before you feel thirsty, it's easy to cramp up late in the round.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "건조한 기내 환경에서는 피부와 호흡기 보호를 위해 평소보다 충분한 수분 섭취가 필요합니다.",
+        "en": "In dry cabin air, higher fluid intake than usual is necessary to protect your skin and respiratory tract.",
+        "context": "Travel / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-077",
+    "korean": "보양식",
+    "pos": "Noun",
+    "english": "Restorative stamina food",
+    "nuance": "Nourishing traditional dishes eaten to rebuild strength during summer heat (복날) or after illness/overwork—e.g., 삼계탕, 장어구이, 추어탕, 전복죽",
+    "sentences": [
+      {
+        "ko": "올여름 유난히 덥던데 이번 주말에 장어구이 같은 보양식이나 한 끼 제대로 먹으러 갈까요?",
+        "en": "This summer has been unusually hot—shall we go out for a proper restorative meal like grilled eel this weekend?",
+        "context": "Social / Polite (-해요)"
+      },
+      {
+        "ko": "기력 딸릴 때 을지로 노포에서 뜨끈한 추어탕 한 그릇 먹으면 그만한 보양식이 없어.",
+        "en": "When your energy is low, nothing beats a piping hot bowl of loach soup at an old-school Euljiro spot as restorative food.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "무더위 속에 고생한 팀원들을 격려하고자 내일 점심은 보양식 전문점으로 예약했습니다.",
+        "en": "To encourage the team after working hard through the heat, I booked a restorative-cuisine restaurant for tomorrow's lunch.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-078",
+    "korean": "혈액순환",
+    "pos": "Noun",
+    "english": "Blood circulation",
+    "nuance": "Frequently linked in Korea to cold hands/feet (수족냉증), leg swelling, fatigue, stretching, and warm baths",
+    "sentences": [
+      {
+        "ko": "오래 앉아 일하다 보면 손발이 차가워져서 틈틈이 스트레칭으로 혈액순환을 도와줘요.",
+        "en": "When I sit working for long stretches my hands and feet get cold, so I stretch intermittently to help my blood circulation.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "저녁에 한강변 따라 빠르게 40분만 걸어도 혈액순환이 확 좋아지는 게 느껴져.",
+        "en": "Even a brisk forty-minute walk along the Han River in the evening makes you really feel your circulation improve.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "하체 근력 운동과 규칙적인 걷기는 말초 혈액순환 개선에 매우 효과적입니다.",
+        "en": "Lower-body strength training and regular walking are highly effective for improving peripheral blood circulation.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-079",
+    "korean": "자세 교정",
+    "pos": "Noun",
+    "english": "Posture correction",
+    "nuance": "A major wellness goal for desk-bound Seoul professionals—tackled through Pilates, PT, ergonomic chairs, and manual therapy",
+    "sentences": [
+      {
+        "ko": "어깨가 안으로 말린 것 같아서 요즘 필라테스로 자세 교정을 받고 있어요.",
+        "en": "My shoulders felt rounded inward, so I've been doing Pilates for posture correction lately.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "다리 꼬는 습관만 고쳐도 자세 교정에 반은 성공한 거라더라.",
+        "en": "They say just breaking the habit of crossing your legs gets you halfway to fixing your posture.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "근본적인 통증 재발을 막기 위해서는 치료 이후에도 일상 속 자세 교정이 지속되어야 합니다.",
+        "en": "To prevent pain from recurring at its root, posture correction in daily life must continue even after treatment.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "health-080",
+    "korean": "예방접종",
+    "pos": "Noun",
+    "english": "Vaccination, immunization",
+    "nuance": "Routine adult vaccines strongly recommended in one's 50s in Korea: annual flu (독감), shingles (대상포진), and pneumococcal (폐렴구균)",
+    "sentences": [
+      {
+        "ko": "올해는 가을 되자마자 독감 예방접종이랑 대상포진 백신까지 같이 챙겨 맞았어요.",
+        "en": "As soon as autumn arrived this year, I got both my flu shot and the shingles vaccination taken care of.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "대상포진 예방접종 맞고 하루 정도 팔이 좀 뻐근하긴 했는데 그래도 맞아 두니까 든든해.",
+        "en": "My arm was a little stiff for a day after the shingles vaccine, but it's reassuring to have it done.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "50세 이상 성인은 계절성 독감뿐 아니라 대상포진 예방접종을 미리 완료하실 것을 권장합니다.",
+        "en": "Adults aged fifty and older are advised to complete not only the seasonal flu shot but also the shingles vaccination in advance.",
+        "context": "Clinic / Formal (-습니다)"
+      }
+    ]
+  }
+]

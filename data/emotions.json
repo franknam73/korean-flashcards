@@ -1,0 +1,1922 @@
+[
+  {
+    "id": "emotions-001",
+    "korean": "뿌듯하다",
+    "pos": "Adjective",
+    "english": "Proud, fulfilled",
+    "nuance": "Quiet satisfaction after accomplishing something challenging",
+    "sentences": [
+      {
+        "ko": "긴 프로젝트를 성공적으로 마무리해서 정말 뿌듯해요.",
+        "en": "I feel really proud to have wrapped up the long project successfully.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "오늘 경기에서 팀원들이 끝까지 포기하지 않아서 뿌듯했어.",
+        "en": "I felt proud today because the team didn't give up until the end.",
+        "context": "Sports / Casual (-해)"
+      },
+      {
+        "ko": "혼자서 서류 절차를 다 해결하고 나니 마음이 뿌듯하네요.",
+        "en": "Taking care of all the paperwork on my own feels fulfilling.",
+        "context": "Everyday / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-002",
+    "korean": "후련하다",
+    "pos": "Adjective",
+    "english": "Relieved, unburdened",
+    "nuance": "Feeling a heavy weight lifted after resolving a nagging issue or speaking one's mind",
+    "sentences": [
+      {
+        "ko": "오래 미뤄둔 계약 조건을 깔끔하게 정리하고 나니 속이 후련합니다.",
+        "en": "I feel completely unburdened now that the long-delayed contract terms are neatly settled.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "하고 싶었던 말을 솔직하게 다 털어놓으니까 정말 후련해.",
+        "en": "Getting everything I wanted to say off my chest feels so liberating.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "종합소득세 신고까지 마치고 나니 이제야 좀 후련하네요.",
+        "en": "Now that I've even finished filing my income taxes, I finally feel relieved.",
+        "context": "Everyday / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-003",
+    "korean": "서운하다",
+    "pos": "Adjective",
+    "english": "Hurt, slightly let down, bittersweet",
+    "nuance": "Gentle relational disappointment when someone falls short of expectations or parts ways",
+    "sentences": [
+      {
+        "ko": "오랫동안 같이 일한 본부장님이 떠나신다고 하니 많이 서운해요.",
+        "en": "Hearing that the division head I worked with for years is leaving makes me really sad to see them go.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "서울에 잠깐 들렀으면서 연락도 안 해서 솔직히 좀 서운했어.",
+        "en": "Honestly, I felt a little hurt that you stopped by Seoul without even calling.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "단골 와인 바가 이달 말에 문을 닫는다니 괜히 서운하네요.",
+        "en": "Hearing that my favorite wine bar is closing at the end of the month feels oddly bittersweet.",
+        "context": "Seoul Life / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-004",
+    "korean": "답답하다",
+    "pos": "Adjective",
+    "english": "Frustrated, stifled",
+    "nuance": "Mental tightness or stuffiness when a situation drags on without progress or clarity",
+    "sentences": [
+      {
+        "ko": "결재가 일주일째 진행되지 않아 실무진 모두가 답답해하고 있습니다.",
+        "en": "The approval has been stuck for a week, so the whole team is feeling frustrated.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "비 오는 날 종일 집에만 있었더니 가슴이 답답해서 한강이라도 걸어야겠어.",
+        "en": "Staying indoors all day in the rain has me feeling stifled, so I need to go walk along the Han River.",
+        "context": "Everyday / Casual (-해)"
+      },
+      {
+        "ko": "상대 측에서 명확한 답변을 주지 않으니 기다리는 입장에서 좀 답답해요.",
+        "en": "Since the other side isn't giving a clear answer, it's frustrating waiting on our end.",
+        "context": "Work / Polite (-해요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-005",
+    "korean": "찝찝하다",
+    "pos": "Adjective",
+    "english": "Uneasy, unsettled, naggingly uncomfortable",
+    "nuance": "A lingering feeling that something was left messy, awkward, or not quite right",
+    "sentences": [
+      {
+        "ko": "회의 때 조금 세게 말한 것 같아서 돌아오는 내내 마음이 찝찝했어요.",
+        "en": "I felt uneasy the whole way back because I think I spoke a bit too sharply in the meeting.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "중고 거래에서 상태 확인을 대충 하고 왔더니 괜히 찝찝해.",
+        "en": "I only glanced at the condition during the secondhand pickup, and now I have a nagging feeling about it.",
+        "context": "Everyday / Casual (-해)"
+      },
+      {
+        "ko": "명확한 합의 없이 구두로만 넘어가면 나중에 찝찝하네요.",
+        "en": "Leaving things as a verbal agreement without a clear settlement always feels unsettled later.",
+        "context": "Work / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-006",
+    "korean": "허탈하다",
+    "pos": "Adjective",
+    "english": "Deflated, drained, empty",
+    "nuance": "Sudden loss of strength and spirit when hard effort abruptly comes to nothing",
+    "sentences": [
+      {
+        "ko": "두 달 넘게 준비한 입찰이 막판에 무산되어서 정말 허탈했습니다.",
+        "en": "I felt completely deflated when the bid we prepared for over two months fell through at the last minute.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "새벽같이 일어나서 골프장에 갔는데 폭우로 취소돼서 허탈했어.",
+        "en": "I woke up at dawn to drive to the golf course, only for it to get rained out—what a letdown.",
+        "context": "Sports / Casual (-해)"
+      },
+      {
+        "ko": "힘들게 예약한 공연이 당일 취소되니까 한동안 멍하고 허탈하네요.",
+        "en": "Having a concert I worked hard to book get canceled on the day of leaves me feeling dazed and deflated.",
+        "context": "Seoul Life / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-007",
+    "korean": "벅차다",
+    "pos": "Adjective",
+    "english": "Overwhelming, brimming over",
+    "nuance": "So intense it feels almost too big for the heart—used for deep joy, pride, or heavy workload",
+    "sentences": [
+      {
+        "ko": "오랜 고객사로부터 진심 어린 감사 인사를 받으니 가슴이 벅찼습니다.",
+        "en": "Receiving such heartfelt gratitude from a long-time client filled me with overwhelming emotion.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "북한산 정상에 올라서 서울 전경을 보니까 순간 감정이 벅차오르더라.",
+        "en": "Standing at the summit of Bukhansan looking out over all of Seoul, I was suddenly overwhelmed with emotion.",
+        "context": "Sports / Casual (-해)"
+      },
+      {
+        "ko": "이번 분기는 신규 사업 두 개를 동시에 맡아서 체력적으로 조금 벅차요.",
+        "en": "Handling two new business lines at once this quarter is a bit overwhelming physically.",
+        "context": "Work / Polite (-해요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-008",
+    "korean": "설레다",
+    "pos": "Verb",
+    "english": "To feel fluttery, excited with anticipation",
+    "nuance": "Pleasant, buoyant anticipation before a trip, new venture, or meaningful meeting",
+    "sentences": [
+      {
+        "ko": "오랜만에 해외 출장 겸 휴가를 앞두고 있으니 괜히 설레네요.",
+        "en": "With an overseas business trip and vacation finally coming up, I can't help feeling excited.",
+        "context": "Travel / Polite (-네요)"
+      },
+      {
+        "ko": "이번 주말에 성수동 새 전시장 가기로 했는데 벌써부터 설레.",
+        "en": "I'm heading to the new exhibition in Seongsu-dong this weekend and I'm already looking forward to it.",
+        "context": "Seoul Life / Casual (-해)"
+      },
+      {
+        "ko": "새로운 파트너사와 첫 협업을 시작하게 되어 기대되고 설렙니다.",
+        "en": "I'm excited and eager to begin our first collaboration with the new partner company.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-009",
+    "korean": "뭉클하다",
+    "pos": "Adjective",
+    "english": "Deeply touched, choked up",
+    "nuance": "A warm, sudden lump in the throat triggered by sincerity, kindness, or shared memories",
+    "sentences": [
+      {
+        "ko": "후배들이 송별회에서 직접 쓴 편지를 건네줘서 마음이 뭉클했어요.",
+        "en": "I felt deeply touched when the junior staff handed me handwritten letters at the farewell dinner.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "오래된 친구가 내 건강부터 챙겨주는 걸 보니까 괜히 뭉클하더라.",
+        "en": "Seeing an old friend look out for my health first really warmed my heart.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "예술의전당에서 앙코르 연주가 울려 퍼질 때 가슴이 뭉클하네요.",
+        "en": "When the encore echoed through the Seoul Arts Center, I felt genuinely choked up.",
+        "context": "Seoul Life / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-010",
+    "korean": "씁쓸하다",
+    "pos": "Adjective",
+    "english": "Bitter, bittersweet, rueful",
+    "nuance": "A lingering sour or wry disappointment when reality turns out harsher or colder than hoped",
+    "sentences": [
+      {
+        "ko": "공들여 키운 인재가 경쟁사로 이직한다는 소식에 입맛이 씁쓸합니다.",
+        "en": "Hearing that a talent we mentored closely is leaving for a competitor leaves a bitter taste.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "예전에 자주 가던 을지로 골목이 다 재개발로 사라진 걸 보니 씁쓸해.",
+        "en": "Seeing the Euljiro alleyways I used to frequent vanish into redevelopment feels bittersweet.",
+        "context": "Seoul Life / Casual (-해)"
+      },
+      {
+        "ko": "이해관계가 얽히니까 가까웠던 사이도 금방 멀어지는 게 참 씁쓸하네요.",
+        "en": "It's rueful how quickly even close relationships drift apart once business interests get involved.",
+        "context": "Social / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-011",
+    "korean": "막막하다",
+    "pos": "Adjective",
+    "english": "At a loss, dauntingly uncertain",
+    "nuance": "Facing a huge task or unknown future with no clear map or starting point in sight",
+    "sentences": [
+      {
+        "ko": "인수인계 자료가 거의 없어서 처음엔 어디서부터 손대야 할지 막막했어요.",
+        "en": "There were barely any handover documents, so at first I had no idea where to even start.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "집 인테리어 리모델링을 혼자 알아보려니 생각보다 막막해.",
+        "en": "Trying to sort out an apartment renovation on my own feels more daunting than I expected.",
+        "context": "Everyday / Casual (-해)"
+      },
+      {
+        "ko": "시장 상황이 워낙 빠르게 변해서 내년 사업 계획을 세우기가 막막합니다.",
+        "en": "Because the market is shifting so rapidly, mapping out next year's business plan feels daunting.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-012",
+    "korean": "착잡하다",
+    "pos": "Adjective",
+    "english": "Conflicted, heavy-hearted",
+    "nuance": "Tangled, sobering mixed emotions where neither clear joy nor simple anger fits",
+    "sentences": [
+      {
+        "ko": "구조조정 명단을 검토하는 내내 마음이 무척 착잡했습니다.",
+        "en": "My heart felt deeply heavy and conflicted the entire time I was reviewing the restructuring list.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "오랜 지인이 사업을 접고 지방으로 내려간다니 기분이 참 착잡해.",
+        "en": "Hearing that a longtime acquaintance is closing their business and moving out of Seoul leaves me heavy-hearted.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "건강검진 결과를 기다리는 며칠 동안 괜히 마음이 착잡하네요.",
+        "en": "Waiting these few days for my health checkup results has my mind feeling unsettled and heavy.",
+        "context": "Health / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-013",
+    "korean": "억울하다",
+    "pos": "Adjective",
+    "english": "Wronged, unfairly treated",
+    "nuance": "Sharp resentment when blamed for something one didn't do or cheated out of fair treatment",
+    "sentences": [
+      {
+        "ko": "전임자가 남긴 문제까지 제 책임으로 돌리니 솔직히 좀 억울해요.",
+        "en": "Honestly, I feel unfairly treated being blamed for issues left behind by my predecessor.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "분명히 라인 안쪽에 떨어졌는데 아웃 판정이 나서 너무 억울했어.",
+        "en": "The ball clearly landed inside the line, so getting called out was so unfair.",
+        "context": "Sports / Casual (-해)"
+      },
+      {
+        "ko": "제대로 확인도 안 하고 과태료 고지서가 날아오면 누구라도 억울하죠.",
+        "en": "Anyone would feel wronged getting a fine notice in the mail without proper verification.",
+        "context": "Everyday / Polite (-해요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-014",
+    "korean": "아쉽다",
+    "pos": "Adjective",
+    "english": "Regretful, a pity, wanting more",
+    "nuance": "Mild disappointment that a good moment ended too soon or fell slightly short of perfection",
+    "sentences": [
+      {
+        "ko": "발표 내용은 훌륭했는데 질의응답 시간이 짧아서 조금 아쉬웠습니다.",
+        "en": "The presentation itself was great, though it was a pity the Q&A session was so short.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "모처럼 다들 모였는데 2차도 못 가고 헤어져서 너무 아쉬워.",
+        "en": "It's such a shame we had to part ways without even going for a second round after finally getting everyone together.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "올해 벚꽃은 비가 빨리 와서 금방 져 버린 게 참 아쉽네요.",
+        "en": "It's really a pity the cherry blossoms fell so quickly this year because the rain came early.",
+        "context": "Seoul Life / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-015",
+    "korean": "당황스럽다",
+    "pos": "Adjective",
+    "english": "Flustered, taken aback, bewildered",
+    "nuance": "Momentarily knocked off balance by an unexpected turn of events or sudden question",
+    "sentences": [
+      {
+        "ko": "회의 직전에 발표 자료 파일이 안 열려서 순간 정말 당황스러웠어요.",
+        "en": "I was completely flustered for a moment when the presentation file wouldn't open right before the meeting.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "예약한 식당에 갔더니 오늘 임시 휴무라고 해서 좀 당황스러웠어.",
+        "en": "I was taken aback when we got to the restaurant I booked and saw it was temporarily closed today.",
+        "context": "Dining / Casual (-해)"
+      },
+      {
+        "ko": "갑자기 계약 조건을 전면 수정하자고 하시니 저희도 당황스럽습니다.",
+        "en": "We are quite taken aback by the sudden request to overhaul the contract terms.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-016",
+    "korean": "부담스럽다",
+    "pos": "Adjective",
+    "english": "Pressured, burdensome, overly imposing",
+    "nuance": "Weighed down by high expectations, excessive generosity, or heavy obligations",
+    "sentences": [
+      {
+        "ko": "처음 뵙는 자리에서 이렇게 값비싼 선물을 받기는 좀 부담스럽네요.",
+        "en": "It feels a bit much to accept such an expensive gift at our very first meeting.",
+        "context": "Social / Polite (-네요)"
+      },
+      {
+        "ko": "요즘은 밤늦게까지 이어지는 술자리가 체력적으로 부담스러워.",
+        "en": "These days, drinking gatherings that drag late into the night are a bit hard on my stamina.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "전사 목표를 저희 본부에서 단독으로 책임지기는 현실적으로 부담스럽습니다.",
+        "en": "Realistically, it's too heavy a burden for our division to shoulder the company-wide target alone.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-017",
+    "korean": "안도하다",
+    "pos": "Verb",
+    "english": "To feel relieved",
+    "nuance": "Tension dissolving after a risk, scare, or uncertain situation turns out safely",
+    "sentences": [
+      {
+        "ko": "정밀 검사에서 별다른 이상이 없다는 말을 듣고 크게 안도했습니다.",
+        "en": "I felt deeply relieved to hear that the detailed medical checkup showed no abnormalities.",
+        "context": "Health / Formal (-습니다)"
+      },
+      {
+        "ko": "폭설 때문에 걱정했는데 비행기가 제시간에 도착해서 안도했어.",
+        "en": "I was worried because of the heavy snow, so I was relieved when the flight landed on time.",
+        "context": "Travel / Casual (-해)"
+      },
+      {
+        "ko": "서버 장애가 업무 시작 전에 복구되어서 다들 한숨 돌리고 안도했어요.",
+        "en": "Everyone breathed a sigh of relief when the server outage was fixed before business hours.",
+        "context": "Work / Polite (-해요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-018",
+    "korean": "감동하다",
+    "pos": "Verb",
+    "english": "To be deeply moved, touched",
+    "nuance": "Strong emotional appreciation stirred by remarkable thoughtfulness, art, or dedication",
+    "sentences": [
+      {
+        "ko": "바쁜 와중에도 제 생일을 기억하고 챙겨주셔서 정말 감동했어요.",
+        "en": "I was genuinely moved that you remembered my birthday and looked after me despite being so busy.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "어제 본 연극 마지막 장면이 너무 진정성 있어서 크게 감동했어.",
+        "en": "The final scene of the play I saw yesterday was so sincere that it really moved me.",
+        "context": "Seoul Life / Casual (-해)"
+      },
+      {
+        "ko": "작은 요청 하나까지 세심하게 배려해 주시는 모습에 감동했습니다.",
+        "en": "I was deeply impressed by how thoughtfully you attended to even the smallest request.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-019",
+    "korean": "짜증나다",
+    "pos": "Verb",
+    "english": "To get annoyed, irritated",
+    "nuance": "Prickly everyday irritation triggered by minor hassles, delays, or inconsiderate behavior",
+    "sentences": [
+      {
+        "ko": "퇴근 시간 올림픽대로가 꼼짝도 안 해서 운전하는 내내 짜증났어.",
+        "en": "Olympic-daero was at a complete standstill during rush hour, so I was irritated the entire drive.",
+        "context": "Seoul Life / Casual (-해)"
+      },
+      {
+        "ko": "같은 내용을 세 번이나 수정했는데 또 원점으로 돌리자니 솔직히 짜증나요.",
+        "en": "Honestly, it's frustrating to be told to go back to square one after revising the same thing three times.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "주말 아침부터 위층 공사 소리가 울려 퍼져서 좀 짜증나네요.",
+        "en": "Hearing renovation noise from upstairs starting on a weekend morning is really getting on my nerves.",
+        "context": "Everyday / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-020",
+    "korean": "초조하다",
+    "pos": "Adjective",
+    "english": "Anxious, restless, on edge",
+    "nuance": "Fidgety nervousness while waiting for time-sensitive news or watching a deadline close in",
+    "sentences": [
+      {
+        "ko": "최종 심사 결과 발표가 예정보다 늦어지니까 저도 모르게 초조해지네요.",
+        "en": "Since the final review announcement is running late, I find myself getting restless without even realizing it.",
+        "context": "Work / Polite (-네요)"
+      },
+      {
+        "ko": "강남역으로 가는 택시가 신호에 계속 걸려서 약속 시간 늦을까 봐 초조했어.",
+        "en": "My taxi to Gangnam Station kept hitting red lights, so I was on edge about being late.",
+        "context": "Seoul Life / Casual (-해)"
+      },
+      {
+        "ko": "경기가 막판 1점 차로 좁혀지자 벤치 분위기도 급격히 초조해졌습니다.",
+        "en": "As the game narrowed to a one-point difference near the end, the bench grew noticeably anxious.",
+        "context": "Sports / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-021",
+    "korean": "불안하다",
+    "pos": "Adjective",
+    "english": "Uneasy, anxious, insecure",
+    "nuance": "Lingering worry about stability, future risks, or something potentially going wrong",
+    "sentences": [
+      {
+        "ko": "환율 변동성이 너무 커져서 해외 거래 비중이 높은 저희로서는 불안합니다.",
+        "en": "With exchange rate volatility surging, we feel uneasy given our heavy share of overseas business.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "며칠째 무릎이 시큰거리는데 러닝 대회를 무사히 뛸 수 있을지 좀 불안해.",
+        "en": "My knee has been aching for days, so I'm a bit worried about whether I can run the race safely.",
+        "context": "Sports / Casual (-해)"
+      },
+      {
+        "ko": "계약서에 예외 조항이 빠져 있으면 나중에 문제가 생길까 봐 불안해요.",
+        "en": "If the exception clauses are left out of the contract, I'm uneasy that trouble might come up later.",
+        "context": "Work / Polite (-해요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-022",
+    "korean": "우울하다",
+    "pos": "Adjective",
+    "english": "Depressed, gloomy, down",
+    "nuance": "Low-spirited heaviness caused by gloomy weather, setbacks, or emotional fatigue",
+    "sentences": [
+      {
+        "ko": "장마철에 일주일 넘게 해를 못 보니까 기분이 괜히 우울해지네요.",
+        "en": "Not seeing the sun for over a week during monsoon season is putting me in a gloomy mood.",
+        "context": "Everyday / Polite (-네요)"
+      },
+      {
+        "ko": "요즘 괜히 기분이 우울해서 주말엔 남산 산책이라도 좀 하려고 해.",
+        "en": "I've been feeling a bit down lately, so I'm planning to go for a walk on Namsan this weekend.",
+        "context": "Seoul Life / Casual (-해)"
+      },
+      {
+        "ko": "경기 침체 소식만 연일 들려오니 업계 전반이 조금 우울한 분위기예요.",
+        "en": "With nothing but recession news coming in day after day, the whole industry mood is rather gloomy.",
+        "context": "Work / Polite (-해요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-023",
+    "korean": "위축되다",
+    "pos": "Verb",
+    "english": "To feel intimidated, shrink back, lose confidence",
+    "nuance": "Pulling inward or hesitating due to harsh criticism, pressure, or an intimidating setting",
+    "sentences": [
+      {
+        "ko": "회의에서 지나치게 지적만 하면 팀원들이 위축되어 새로운 의견이 안 나옵니다.",
+        "en": "If you only criticize in meetings, team members feel intimidated and stop offering new ideas.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "다들 실력이 쟁쟁한 동호회에 처음 나가니까 나도 모르게 좀 위축되더라.",
+        "en": "Going to a club where everyone was such a strong player made me feel a bit intimidated at first.",
+        "context": "Sports / Casual (-해)"
+      },
+      {
+        "ko": "한 번 실패했다고 너무 위축되지 말고 다음 기회에 다시 도전해 봐요.",
+        "en": "Don't lose your confidence over one setback—give it another shot next time.",
+        "context": "Work / Polite (-해요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-024",
+    "korean": "민망하다",
+    "pos": "Adjective",
+    "english": "Embarrassed, sheepish, awkward",
+    "nuance": "Mild, self-conscious embarrassment after a small blunder or social slip-up",
+    "sentences": [
+      {
+        "ko": "거래처 임원분 성함을 잠깐 헷갈려서 인사할 때 정말 민망했어요.",
+        "en": "I blanked on the client executive's name for a second while greeting them and felt so embarrassed.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "엘리베이터에서 딴생각하다가 이웃 인사를 못 받아서 나중에 좀 민망했어.",
+        "en": "I was zoned out in the elevator and missed my neighbor's greeting, which felt awkward afterward.",
+        "context": "Everyday / Casual (-해)"
+      },
+      {
+        "ko": "별것도 아닌 일로 이렇게까지 챙겨주시니 받기가 민망하네요.",
+        "en": "You're making such a fuss over something minor that I feel sheepish accepting this.",
+        "context": "Social / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-025",
+    "korean": "난처하다",
+    "pos": "Adjective",
+    "english": "In a bind, put in an awkward spot",
+    "nuance": "Caught in a delicate dilemma where neither saying yes nor refusing is easy",
+    "sentences": [
+      {
+        "ko": "지인이 개인적으로 채용 청탁을 해 와서 거절하기가 참 난처했습니다.",
+        "en": "An acquaintance asked for a personal favor regarding hiring, which put me in a very awkward spot.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "두 친구가 하필 같은 날 저녁 약속을 잡자고 해서 좀 난처해.",
+        "en": "Two friends both asked to meet for dinner on the exact same evening, so I'm in a bit of a bind.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "예산이 이미 마감된 상황에서 추가 지원을 요청하시니 저희도 난처해요.",
+        "en": "Asking for additional funding after the budget is already closed puts us in a difficult position.",
+        "context": "Work / Polite (-해요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-026",
+    "korean": "황당하다",
+    "pos": "Adjective",
+    "english": "Dumbfounded, absurd, baffled",
+    "nuance": "Stunned disbelief when encountering something completely unreasonable or out of left field",
+    "sentences": [
+      {
+        "ko": "아무런 사전 통보도 없이 일정을 일방적으로 바꾸니 정말 황당합니다.",
+        "en": "Changing the schedule unilaterally with zero prior notice is genuinely absurd.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "주차장에 차를 댔는데 누군가 내 번호판도 안 보고 긁고 가버려서 황당했어.",
+        "en": "Someone scraped my parked car and drove off without even leaving a note—I was dumbfounded.",
+        "context": "Everyday / Casual (-해)"
+      },
+      {
+        "ko": "분명히 확인 전화까지 했는데 예약 명단에 없다고 하니 황당하네요.",
+        "en": "I even called ahead to confirm, so hearing I'm not on the reservation list is baffling.",
+        "context": "Dining / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-027",
+    "korean": "어이없다",
+    "pos": "Adjective",
+    "english": "Speechless, ridiculous, incredulous",
+    "nuance": "So absurd or illogical that one can barely find words to react, often with a dry laugh",
+    "sentences": [
+      {
+        "ko": "본인이 실수해 놓고 남 탓을 하는 태도가 너무 어이없었어요.",
+        "en": "I was speechless at how they blamed someone else for their own mistake.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "안경을 한참 찾았는데 알고 보니 내 머리 위에 있어서 어이없어서 웃었어.",
+        "en": "I searched forever for my glasses only to find them on top of my head—it was so ridiculous I had to laugh.",
+        "context": "Everyday / Casual (-해)"
+      },
+      {
+        "ko": "근거도 없는 소문이 업계에 사실처럼 돌고 있다니 참 어이없네요.",
+        "en": "It's unbelievable how a completely baseless rumor is circulating in the industry as fact.",
+        "context": "Work / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-028",
+    "korean": "속상하다",
+    "pos": "Adjective",
+    "english": "Upset, hurt inside, distressed",
+    "nuance": "Personal emotional ache when something cherished goes wrong or effort isn't appreciated",
+    "sentences": [
+      {
+        "ko": "밤새 준비한 제안서를 제대로 읽어보지도 않고 반려해서 많이 속상했어요.",
+        "en": "I felt really upset that they rejected the proposal I worked on all night without even reading it properly.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "아끼던 코트에 커피를 쏟아 버려서 오늘 하루 종일 속상했어.",
+        "en": "I spilled coffee on my favorite coat and felt upset about it all day.",
+        "context": "Everyday / Casual (-해)"
+      },
+      {
+        "ko": "좋은 의도로 조언한 건데 오해만 쌓인 것 같아서 마음이 속상하네요.",
+        "en": "I gave advice with good intentions, so it's upsetting that it only seems to have caused misunderstandings.",
+        "context": "Social / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-029",
+    "korean": "통쾌하다",
+    "pos": "Adjective",
+    "english": "Exhilarated, vindicated, deeply satisfying",
+    "nuance": "Crisp, triumphant satisfaction when a sharp comeback, clean victory, or fair justice lands",
+    "sentences": [
+      {
+        "ko": "데이터로 상대방의 억지 주장을 조목조목 반박했을 때 정말 통쾌했습니다.",
+        "en": "Refuting their unreasonable claims point by point with hard data felt thoroughly vindicating.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "9회 말 역전 홈런이 터졌을 때 잠실 야구장이 떠나갈 듯이 통쾌했어.",
+        "en": "When the walk-off home run hit in the bottom of the ninth, Jamsil Stadium erupted—it was exhilarating.",
+        "context": "Sports / Casual (-해)"
+      },
+      {
+        "ko": "늘 얄밉게 굴던 경쟁 업체를 실력으로 깔끔하게 이겨서 속이 통쾌하네요.",
+        "en": "Beating that smug competitor fair and square on sheer capability feels wonderfully satisfying.",
+        "context": "Work / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-030",
+    "korean": "상쾌하다",
+    "pos": "Adjective",
+    "english": "Refreshed, crisp, invigorated",
+    "nuance": "Bright, airy freshness of mind and body, like cool morning air or a clear outlook",
+    "sentences": [
+      {
+        "ko": "이른 아침 한강 변을 따라 30분만 걸어도 머리가 맑고 상쾌해요.",
+        "en": "Even a 30-minute early morning walk along the Han River leaves my head clear and refreshed.",
+        "context": "Seoul Life / Polite (-해요)"
+      },
+      {
+        "ko": "비 온 뒤라 그런지 공기가 맑아서 출근길이 유난히 상쾌했어.",
+        "en": "Maybe because it rained, the air was so crisp that my commute felt unusually refreshing.",
+        "context": "Everyday / Casual (-해)"
+      },
+      {
+        "ko": "창문을 활짝 열고 환기부터 하니까 사무실 공기가 한결 상쾌하네요.",
+        "en": "Opening the windows wide to air out the place makes the office feel much fresher.",
+        "context": "Work / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-031",
+    "korean": "개운하다",
+    "pos": "Adjective",
+    "english": "Refreshed, light and clean",
+    "nuance": "Physical or mental lightness after deep sleep, a hot shower, stretching, or finishing a chore",
+    "sentences": [
+      {
+        "ko": "오랜만에 알람 없이 푹 자고 일어났더니 온몸이 개운해요.",
+        "en": "Sleeping in without an alarm for once left my whole body feeling light and refreshed.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "테니스 치고 나서 뜨거운 물로 샤워하니까 진짜 개운해.",
+        "en": "Taking a hot shower right after playing tennis feels amazing.",
+        "context": "Sports / Casual (-해)"
+      },
+      {
+        "ko": "주말에 밀린 집안 정리랑 세탁을 다 끝내고 나니 마음이 개운하네요.",
+        "en": "Finishing all the overdue house tidying and laundry over the weekend feels so cleanly satisfying.",
+        "context": "Everyday / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-032",
+    "korean": "울컥하다",
+    "pos": "Verb",
+    "english": "To well up with sudden emotion",
+    "nuance": "An abrupt surge of emotion—tears, gratitude, or indignation—rising up in the chest",
+    "sentences": [
+      {
+        "ko": "고생 많았다는 대표님의 짧은 한마디에 순간 감정이 울컥했습니다.",
+        "en": "The CEO's brief word thanking me for my hard work suddenly made emotion well up inside me.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "무례하게 구는 태도를 참고 듣다가 하마터면 화가 울컥할 뻔했어.",
+        "en": "I tried to hold it in while listening to their rude attitude, and my temper nearly boiled over.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "오랜만에 옛날 사진을 정리하다가 그리운 얼굴을 보니 괜히 울컥하네요.",
+        "en": "Looking through old photos and seeing a face I miss suddenly makes me choke up.",
+        "context": "Everyday / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-033",
+    "korean": "흐뭇하다",
+    "pos": "Adjective",
+    "english": "Warmly pleased, smiling inside",
+    "nuance": "Quiet, affectionate satisfaction from seeing someone grow or watching good results unfold",
+    "sentences": [
+      {
+        "ko": "신입 때 들어온 직원이 이제 팀장 역할을 톡톡히 해내는 걸 보니 흐뭇합니다.",
+        "en": "Seeing an employee who started as a junior now excelling as team lead makes me warmly proud.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "직접 담근 오이피클을 친구들이 맛있게 먹는 걸 보니까 괜히 흐뭇했어.",
+        "en": "Watching my friends enjoy the homemade pickles I made gave me a quiet smile inside.",
+        "context": "Dining / Casual (-해)"
+      },
+      {
+        "ko": "동네 작은 서점이 손님들로 북적이는 모습을 보니 마음이 흐뭇하네요.",
+        "en": "Seeing the small neighborhood bookstore bustling with visitors warms my heart.",
+        "context": "Seoul Life / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-034",
+    "korean": "든든하다",
+    "pos": "Adjective",
+    "english": "Reassured, solidly supported",
+    "nuance": "Feeling secure because someone reliable has your back—or feeling nicely full after a hearty meal",
+    "sentences": [
+      {
+        "ko": "김 실장님이 실무를 꼼꼼하게 챙겨주시니 저도 마음이 참 든든합니다.",
+        "en": "Having Director Kim handle the operations so thoroughly makes me feel genuinely reassured.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "이럴 때 바로 달려와 주는 친구가 곁에 있어서 정말 든든해.",
+        "en": "Having a friend who comes right over in moments like this makes me feel so supported.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "추운 날 광화문에서 따뜻한 곰탕 한 그릇 먹으니 속이 든든하네요.",
+        "en": "Having a hot bowl of gomtang in Gwanghwamun on a cold day really fills me up nicely.",
+        "context": "Seoul Life / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-035",
+    "korean": "미묘하다",
+    "pos": "Adjective",
+    "english": "Subtle, delicate, nuanced",
+    "nuance": "Hard-to-define emotional undercurrents or slight shifts in atmosphere between people",
+    "sentences": [
+      {
+        "ko": "두 부서 사이에 겉으로 드러나지 않는 미묘한 신경전이 느껴집니다.",
+        "en": "I can sense a subtle, unspoken tension between the two departments.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "오랜만에 만났는데 예전과는 조금 다른 미묘한 거리감이 있더라.",
+        "en": "Meeting after a long time, there was a subtle distance that wasn't there before.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "표정만 봐도 찬성인지 반대인지 알기 어려운 미묘한 분위기네요.",
+        "en": "It's a delicate atmosphere where you can't tell from people's faces whether they're for or against it.",
+        "context": "Work / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-036",
+    "korean": "담담하다",
+    "pos": "Adjective",
+    "english": "Calm, composed, serene",
+    "nuance": "Mature emotional steadiness, accepting ups and downs without dramatic turbulence",
+    "sentences": [
+      {
+        "ko": "예상보다 실적이 덜 나왔지만 대표님은 의외로 담담하게 받아들이셨습니다.",
+        "en": "Although results came in lower than projected, the CEO took it with surprising composure.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "예전 같았으면 크게 흔들렸을 일인데 이제는 꽤 담담하게 넘겨.",
+        "en": "Something like this would have shaken me in the past, but now I take it fairly calmly.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "퇴직을 앞둔 선배가 앞으로의 계획을 담담하게 이야기하는 모습이 멋지네요.",
+        "en": "It's admirable how calmly my senior colleague talks about their plans ahead of retirement.",
+        "context": "Work / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-037",
+    "korean": "서글프다",
+    "pos": "Adjective",
+    "english": "Melancholic, wistfully sad",
+    "nuance": "A quiet, tender sadness stirred by time passing, aging, or solitary moments",
+    "sentences": [
+      {
+        "ko": "해가 짧아진 가을 저녁에 혼자 퇴근할 때면 가끔 마음이 서글퍼져요.",
+        "en": "Heading home alone on short autumn evenings sometimes leaves me feeling quietly melancholic.",
+        "context": "Seoul Life / Polite (-해요)"
+      },
+      {
+        "ko": "예전엔 거뜬히 올랐던 등산로가 숨이 차니까 세월이 느껴져서 좀 서글펐어.",
+        "en": "Getting winded on a trail I used to climb effortlessly made me feel the passage of time a little sadly.",
+        "context": "Sports / Casual (-해)"
+      },
+      {
+        "ko": "오래 정들었던 동네가 하나둘 변해가는 걸 보면 괜히 서글프네요.",
+        "en": "Watching a neighborhood I've long been attached to change bit by bit feels wistfully sad.",
+        "context": "Seoul Life / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-038",
+    "korean": "공허하다",
+    "pos": "Adjective",
+    "english": "Hollow, empty inside",
+    "nuance": "A deep inner void, often hitting right after a major milestone or noisy gathering ends",
+    "sentences": [
+      {
+        "ko": "큰 행사를 성황리에 마치고 빈 사무실에 혼자 남으니 묘하게 공허했습니다.",
+        "en": "Staying alone in the empty office after wrapping up a big, successful event felt oddly hollow.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "연말 모임이 다 끝나고 집에 돌아오면 꼭 한 번씩 마음이 공허해.",
+        "en": "Whenever all the year-end gatherings wrap up and I get home, a hollow feeling always hits me.",
+        "context": "Everyday / Casual (-해)"
+      },
+      {
+        "ko": "바쁘게만 살다 문득 멈춰 서면 속이 텅 빈 것처럼 공허할 때가 있어요.",
+        "en": "When you live non-stop and suddenly pause, there are times you feel completely hollow inside.",
+        "context": "Social / Polite (-해요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-039",
+    "korean": "지치다",
+    "pos": "Verb",
+    "english": "To be exhausted, worn out",
+    "nuance": "Physical or mental depletion from sustained effort, stress, or repetitive friction",
+    "sentences": [
+      {
+        "ko": "이번 주는 연달아 지방 출장을 다녀와서 체력적으로 많이 지쳤어요.",
+        "en": "I'm really worn out physically after back-to-back business trips out of town this week.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "요즘 사람 관계에 신경 쓰다 보니 일보다 마음이 더 지쳐.",
+        "en": "Dealing with interpersonal dynamics lately has worn me out mentally even more than work.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "끝없는 수정 요청을 받아주다 보니 담당자도 슬슬 지쳐 보이네요.",
+        "en": "Handling endless revision requests is clearly starting to wear down the person in charge.",
+        "context": "Work / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-040",
+    "korean": "기운이 빠지다",
+    "pos": "Expression",
+    "english": "To lose energy, feel deflated",
+    "nuance": "Having the wind taken out of one's sails—either from discouragement or physical fatigue",
+    "sentences": [
+      {
+        "ko": "공들인 기획안이 예산 문제로 보류됐다는 말에 갑자기 기운이 빠졌습니다.",
+        "en": "Hearing that the proposal I poured effort into was put on hold over budget immediately took the wind out of my sails.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "오늘 너무 습하고 더워서 조금만 걸어도 기운이 쭉 빠져.",
+        "en": "It's so hot and humid today that even a short walk drains all my energy.",
+        "context": "Seoul Life / Casual (-해)"
+      },
+      {
+        "ko": "열심히 준비했는데 반응이 시큰둥하면 아무래도 기운이 빠지네요.",
+        "en": "Getting a lukewarm reaction after working hard to prepare naturally leaves you feeling deflated.",
+        "context": "Work / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-041",
+    "korean": "의욕이 넘치다",
+    "pos": "Expression",
+    "english": "To be full of drive, fired up",
+    "nuance": "Brimming with motivation and readiness to tackle a challenge or new chapter",
+    "sentences": [
+      {
+        "ko": "새로 합류한 팀장님이 의욕이 넘쳐서 조직 분위기가 한층 밝아졌습니다.",
+        "en": "The newly joined team lead is so full of drive that the whole office atmosphere has brightened.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "이번 봄부터 수영을 다시 시작했는데 초반이라 그런지 의욕이 넘쳐.",
+        "en": "I started swimming again this spring, and maybe because it's early on, I'm completely fired up.",
+        "context": "Sports / Casual (-해)"
+      },
+      {
+        "ko": "좋은 아이디어를 하나 떠올리고 나니 갑자기 일할 의욕이 넘치네요.",
+        "en": "Coming up with a solid idea suddenly has me brimming with motivation to work.",
+        "context": "Work / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-042",
+    "korean": "감사하다",
+    "pos": "Verb",
+    "english": "To be grateful, thankful",
+    "nuance": "Sincere, respectful gratitude—often used in professional settings or heartfelt reflection",
+    "sentences": [
+      {
+        "ko": "바쁘신 일정에도 직접 자리해 주셔서 진심으로 감사드립니다.",
+        "en": "Thank you sincerely for making time in your busy schedule to be here in person.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "아무 조건 없이 내 편이 되어줘서 늘 감사하게 생각해.",
+        "en": "I'm always grateful that you're unconditionally in my corner.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "별 탈 없이 건강하게 한 해를 보낼 수 있다는 것만으로도 감사하네요.",
+        "en": "Just being able to get through the year healthy and without major trouble is something to be grateful for.",
+        "context": "Everyday / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-043",
+    "korean": "죄송하다",
+    "pos": "Adjective",
+    "english": "Apologetic, deeply sorry",
+    "nuance": "Polite, humble regret for causing inconvenience, delay, or trouble to someone",
+    "sentences": [
+      {
+        "ko": "일정이 갑자기 변경되어 번거롭게 해 드린 점 정말 죄송합니다.",
+        "en": "I sincerely apologize for the inconvenience caused by the sudden schedule change.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "자꾸 부탁만 드리는 것 같아서 매번 죄송해요.",
+        "en": "I feel sorry every time because it seems like I'm always asking you for favors.",
+        "context": "Social / Polite (-해요)"
+      },
+      {
+        "ko": "늦은 시간에 연락드려서 죄송한데 내일 미팅 장소가 바뀌었네요.",
+        "en": "Sorry to reach out so late, but it turns out tomorrow's meeting venue has changed.",
+        "context": "Work / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-044",
+    "korean": "껄끄럽다",
+    "pos": "Adjective",
+    "english": "Uncomfortable, prickly, strained",
+    "nuance": "Slightly thorny relational tension that makes you hesitate to interact with someone",
+    "sentences": [
+      {
+        "ko": "지난번 협상에서 언성을 높인 뒤로 그 담당자를 마주하기가 좀 껄끄러워요.",
+        "en": "Ever since voices were raised at the last negotiation, it feels a bit prickly facing that manager.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "돈 문제가 한 번 얽히고 나니까 아무래도 사이가 껄끄러워지더라.",
+        "en": "Once money gets involved, things inevitably become strained between people.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "소송까지 갔던 업체와 다시 협력하려니 아직은 좀 껄끄럽네요.",
+        "en": "Collaborating again with a firm we once went to court against still feels rather awkward.",
+        "context": "Work / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-045",
+    "korean": "어색하다",
+    "pos": "Adjective",
+    "english": "Awkward, stiff, unnatural",
+    "nuance": "Lack of ease or familiarity—such as meeting strangers, wearing a new style, or long silences",
+    "sentences": [
+      {
+        "ko": "처음 참석한 업계 교류회라 초반에는 분위기가 조금 어색했습니다.",
+        "en": "Since it was my first time at that industry mixer, the atmosphere felt a bit stiff at first.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "평소 정장만 입다가 캐주얼한 재킷을 걸치니까 거울 볼 때마다 어색해.",
+        "en": "I usually only wear suits, so putting on a casual jacket feels unnatural every time I look in the mirror.",
+        "context": "Everyday / Casual (-해)"
+      },
+      {
+        "ko": "십 년 만에 연락이 닿아서 첫인사 나누기가 조금 어색하네요.",
+        "en": "Reconnecting after ten years makes breaking the ice feel a little awkward.",
+        "context": "Social / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-046",
+    "korean": "편안하다",
+    "pos": "Adjective",
+    "english": "Comfortable, peaceful, at ease",
+    "nuance": "Unstrained warmth and calm—free from tension, self-consciousness, or discomfort",
+    "sentences": [
+      {
+        "ko": "사장님께서 격식 없이 대해 주셔서 회의 내내 마음이 편안했습니다.",
+        "en": "Because the president treated us without stiff formality, I felt at ease throughout the meeting.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "아무 말 없이 커피만 마셔도 전혀 부담 없고 편안한 친구가 제일 좋아.",
+        "en": "The best kind of friend is one you can sit and drink coffee with in silence and still feel completely comfortable.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "서촌의 조용한 한옥 카페에 앉아 있으니 마음이 참 편안하네요.",
+        "en": "Sitting in a quiet hanok cafe in Seochon really puts my mind at peace.",
+        "context": "Seoul Life / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-047",
+    "korean": "여유롭다",
+    "pos": "Adjective",
+    "english": "Unhurried, composed, relaxed",
+    "nuance": "Having emotional, mental, or temporal breathing room—unflustered and gracious",
+    "sentences": [
+      {
+        "ko": "위기 상황에서도 늘 여유롭게 대처하시는 모습이 인상적입니다.",
+        "en": "It's impressive how calmly and unhurriedly you handle even crisis situations.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "일요일 아침에 브런치 먹으면서 신문 보는 시간이 제일 여유로워.",
+        "en": "Having brunch and reading the paper on Sunday morning is the most leisurely time of my week.",
+        "context": "Everyday / Casual (-해)"
+      },
+      {
+        "ko": "출발 시간보다 한 시간 일찍 공항에 도착하니 마음이 훨씬 여유롭네요.",
+        "en": "Getting to the airport an hour ahead of schedule leaves me feeling so much more relaxed.",
+        "context": "Travel / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-048",
+    "korean": "긴장되다",
+    "pos": "Verb",
+    "english": "To feel tense, nervous",
+    "nuance": "Heightened focus and tight nerves before a high-stakes meeting, speech, or performance",
+    "sentences": [
+      {
+        "ko": "이사회 앞에서 연간 전략을 발표할 때마다 여전히 조금 긴장됩니다.",
+        "en": "I still get a bit tense every time I present the annual strategy in front of the board.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "결승전 마지막 퍼팅을 앞두고 숨도 못 쉴 만큼 긴장됐어.",
+        "en": "Before the final putt of the championship match, I was so tense I could barely breathe.",
+        "context": "Sports / Casual (-해)"
+      },
+      {
+        "ko": "중요한 계약 서명 직전이라 그런지 회의실 공기가 다소 긴장되네요.",
+        "en": "Maybe because we're right before signing a major contract, the air in the conference room feels a bit tense.",
+        "context": "Work / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-049",
+    "korean": "떨리다",
+    "pos": "Verb",
+    "english": "To feel jittery, heart fluttering/trembling",
+    "nuance": "Physical fluttering of the heart or shaky hands from excitement, stage fright, or anticipation",
+    "sentences": [
+      {
+        "ko": "수백 명 앞에서 기조연설을 하려니 마이크 잡은 손이 살짝 떨렸어요.",
+        "en": "Getting up to give a keynote in front of hundreds of people made my hand tremble slightly on the mic.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "오랜만에 소개받은 사람 만나러 나가는 길인데 의외로 마음이 떨려.",
+        "en": "I'm on my way to meet someone I was set up with for the first time in ages, and surprisingly my heart is fluttering.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "경매 최종 낙찰 결과를 열어보기 직전이 제일 떨리네요.",
+        "en": "The moment right before opening the final auction bid result is always the most nerve-wracking.",
+        "context": "Everyday / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-050",
+    "korean": "조마조마하다",
+    "pos": "Adjective",
+    "english": "On pins and needles, anxiously watching",
+    "nuance": "Watching nervously with bated breath, fearing something fragile might tip over or fail",
+    "sentences": [
+      {
+        "ko": "생방송 인터뷰 내내 말실수가 나올까 봐 옆에서 조마조마했습니다.",
+        "en": "I was on pins and needles beside them the whole live interview, worried about a slip of the tongue.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "비행기 환승 시간이 40분밖에 없어서 게이트까지 뛰면서 조마조마했어.",
+        "en": "With only 40 minutes for my layover, my heart was in my throat the whole sprint to the gate.",
+        "context": "Travel / Casual (-해)"
+      },
+      {
+        "ko": "눈길에 오르막을 올라가는 차를 보고 있으려니 괜히 조마조마하네요.",
+        "en": "Watching a car climb a snowy hill makes me nervous just looking at it.",
+        "context": "Seoul Life / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-051",
+    "korean": "화가 나다",
+    "pos": "Expression",
+    "english": "To get angry, lose one's temper",
+    "nuance": "Standard expression for clear anger when boundaries, trust, or fairness are violated",
+    "sentences": [
+      {
+        "ko": "이미 합의한 내용을 뒤늦게 번복하는 태도에 솔직히 화가 났습니다.",
+        "en": "Honestly, I got angry at their attitude of reversing terms we had already agreed upon.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "사과 한마디 없이 당당하게 나오는 걸 보니까 더 화가 나.",
+        "en": "Seeing them act so brazen without a single word of apology makes me even angrier.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "안전 수칙을 무시해서 사고가 났다는 뉴스를 보니 정말 화가 나네요.",
+        "en": "Reading the news that an accident happened because safety rules were ignored really makes me angry.",
+        "context": "Everyday / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-052",
+    "korean": "열받다",
+    "pos": "Verb",
+    "english": "To get ticked off, fuming",
+    "nuance": "Colloquial, heated anger—used mostly with close friends or peers rather than formal settings",
+    "sentences": [
+      {
+        "ko": "방향지시등도 안 켜고 갑자기 끼어드는 차 때문에 순간 열받았어.",
+        "en": "A car cut right in front of me without even signaling, and it ticked me right off.",
+        "context": "Seoul Life / Casual (-해)"
+      },
+      {
+        "ko": "지켜야 할 마감은 안 지키면서 핑계만 대니까 진짜 열받더라.",
+        "en": "They missed the deadline and just kept making excuses—it had me fuming.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "저녁에 만나서 술 한잔하면서 오늘 열받았던 얘기 좀 풀어요.",
+        "en": "Let's meet for a drink tonight and vent about what got you so worked up today.",
+        "context": "Social / Polite (-해요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-053",
+    "korean": "분하다",
+    "pos": "Adjective",
+    "english": "Mortified, stinging with bitter frustration",
+    "nuance": "Biting frustration after a narrow defeat, missed chance, or unfair slight that wounds one's pride",
+    "sentences": [
+      {
+        "ko": "단 1점 차이로 대형 수주를 놓치고 나니 며칠 동안 잠이 안 올 만큼 분했습니다.",
+        "en": "Losing a major contract by just one point left me so bitterly frustrated I couldn't sleep for days.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "다 이긴 테니스 경기를 마지막 세트에서 역전당해서 너무 분해.",
+        "en": "Blowing a tennis match I practically had won in the final set stings so badly.",
+        "context": "Sports / Casual (-해)"
+      },
+      {
+        "ko": "그 자리에서 딱 부러지게 반박하지 못한 게 뒤늦게 생각하니 분하네요.",
+        "en": "Looking back, it really stings that I didn't push back firmly on the spot.",
+        "context": "Social / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-054",
+    "korean": "괘씸하다",
+    "pos": "Adjective",
+    "english": "Indignant at someone's nerve, insolent",
+    "nuance": "Moral indignation at someone's shameless, ungrateful, or audacious behavior",
+    "sentences": [
+      {
+        "ko": "믿고 맡겼는데 회사 기밀을 빼돌리려 했다니 그 행태가 참 괘씸합니다.",
+        "en": "After we trusted them with the role, trying to leak company secrets is downright outrageous.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "도와줄 땐 언제고 이제 와서 모른 척하는 게 너무 괘씸해.",
+        "en": "It's infuriating how they pretend not to know me now after all the help I gave them.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "소비자를 속여 놓고 변명만 늘어놓는 걸 보니 정말 괘씸하네요.",
+        "en": "Watching them deceive consumers and then just make excuses is truly shameless.",
+        "context": "Everyday / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-055",
+    "korean": "한심하다",
+    "pos": "Adjective",
+    "english": "Pathetic, exasperatedly disappointed",
+    "nuance": "Shaking one's head in dismay at sloppy judgment, childish behavior, or one's own foolish mistake",
+    "sentences": [
+      {
+        "ko": "기본적인 숫자 검증도 안 된 보고서를 올리다니 관리 체계가 한심합니다.",
+        "en": "Submitting a report without even basic number checks shows a pathetic level of oversight.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "또 할인 문구에만 혹해서 안 쓸 물건을 사 버린 내 자신이 한심해.",
+        "en": "I feel pathetic for falling for a sale tag again and buying something I'll never use.",
+        "context": "Everyday / Casual (-해)"
+      },
+      {
+        "ko": "책임질 사람은 하나도 없고 서로 핑계만 대는 모습이 참 한심하네요.",
+        "en": "Seeing everyone pass the buck with nobody willing to take responsibility is just dismal.",
+        "context": "Work / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-056",
+    "korean": "부럽다",
+    "pos": "Adjective",
+    "english": "Envious, admiringly jealous",
+    "nuance": "Friendly or admiring envy—openly complimenting something desirable someone else has",
+    "sentences": [
+      {
+        "ko": "어떤 나라에 출장을 가도 시차 적응을 바로 하시는 체력이 정말 부러워요.",
+        "en": "I really envy your stamina—you adjust to jet lag instantly no matter where you travel for work.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "너는 퇴근하고 바로 한강 뛸 수 있는 동네에 살아서 진짜 부럽다.",
+        "en": "I'm so envious that you live in a neighborhood where you can run along the Han River right after work.",
+        "context": "Seoul Life / Casual (-해)"
+      },
+      {
+        "ko": "은퇴 후 제주도에 작은 작업실을 마련하셨다니 참 부럽네요.",
+        "en": "Setting up a small studio in Jeju after retiring sounds enviable indeed.",
+        "context": "Social / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-057",
+    "korean": "질투나다",
+    "pos": "Verb",
+    "english": "To feel jealous",
+    "nuance": "Sharper, more personal pang of jealousy when comparing oneself against someone close",
+    "sentences": [
+      {
+        "ko": "동기가 먼저 임원으로 승진했다는 소식에 솔직히 순간 질투가 났어.",
+        "en": "Honestly, I felt a pang of jealousy for a second when I heard a peer got promoted to executive first.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "남의 성과를 보고 질투나기보다 배울 점을 찾으려고 노력해요.",
+        "en": "Rather than getting jealous of others' achievements, I try to look for what I can learn from them.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "저렇게 취미 생활까지 완벽하게 즐기는 걸 보니 살짝 질투나네요.",
+        "en": "Seeing you enjoy even your hobbies so thoroughly makes me a tiny bit jealous.",
+        "context": "Social / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-058",
+    "korean": "의아하다",
+    "pos": "Adjective",
+    "english": "Puzzled, skeptical, curious-with-doubt",
+    "nuance": "Raising an eyebrow because something doesn't quite add up or seems out of character",
+    "sentences": [
+      {
+        "ko": "지난달 매출이 갑자기 두 배로 뛴 이유를 보고서만 봐서는 좀 의아합니다.",
+        "en": "Looking solely at the report, I'm puzzled as to why last month's sales suddenly doubled.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "평소 연락이 뜸하던 지인이 갑자기 점심을 사겠다고 해서 좀 의아했어.",
+        "en": "An acquaintance who rarely reaches out suddenly offered to buy me lunch, which struck me as odd.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "이렇게 좋은 조건을 선뜻 제시한다니 오히려 조금 의아하네요.",
+        "en": "Offering terms this generous right off the bat actually makes me a little skeptical.",
+        "context": "Work / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-059",
+    "korean": "반갑다",
+    "pos": "Adjective",
+    "english": "Glad to see/hear from, delighted",
+    "nuance": "Warm, genuine delight when reconnecting with someone or receiving welcome news",
+    "sentences": [
+      {
+        "ko": "오랜만에 서울에서 다시 뵙게 되어 정말 반갑습니다.",
+        "en": "It is genuinely wonderful to see you again here in Seoul after so long.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "한남동 카페에서 우연히 옛날 직장 동료를 만나서 엄청 반가웠어.",
+        "en": "I ran into a former colleague by chance at a cafe in Hannam-dong and was so glad to see them.",
+        "context": "Seoul Life / Casual (-해)"
+      },
+      {
+        "ko": "가뭄 끝에 단비가 내리니 농가에도 참 반가운 소식이겠네요.",
+        "en": "Getting welcome rain after a drought must be such glad news for the farms too.",
+        "context": "Everyday / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-060",
+    "korean": "그립다",
+    "pos": "Adjective",
+    "english": "Nostalgic, missing, longing for",
+    "nuance": "Fond, aching longing for a past era, a place, an old friend, or familiar tastes",
+    "sentences": [
+      {
+        "ko": "해외 출장이 길어지면 종로 골목의 칼국수 한 그릇이 유독 그리워져요.",
+        "en": "Whenever an overseas business trip runs long, I find myself especially missing a bowl of kalguksu in a Jongno alley.",
+        "context": "Travel / Polite (-해요)"
+      },
+      {
+        "ko": "가끔은 휴대폰 없이 지내던 예전의 느긋한 시절이 그리워.",
+        "en": "Sometimes I miss the unhurried days before we all lived glued to our smartphones.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "예전에 함께 일하던 팀원들과 야근 후 먹던 국밥이 문득 그립네요.",
+        "en": "I suddenly miss those bowls of gukbap I used to eat with my old team after working late.",
+        "context": "Work / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-061",
+    "korean": "정들다",
+    "pos": "Verb",
+    "english": "To grow fond of, become attached",
+    "nuance": "Deep Korean affection (정) that quietly builds over time toward people, neighborhoods, or objects",
+    "sentences": [
+      {
+        "ko": "십 년 가까이 지낸 여의도 사무실을 떠나려니 많이 정들었구나 싶어요.",
+        "en": "Preparing to leave the Yeouido office after nearly ten years makes me realize how attached I've grown to it.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "이 동네로 이사 온 지 어느덧 오 년이 되니까 이제 단골집들까지 정들었어.",
+        "en": "It's already been five years since I moved to this neighborhood, and I've grown fond of all my regular spots.",
+        "context": "Seoul Life / Casual (-해)"
+      },
+      {
+        "ko": "오래 탄 차라 바꿀 때가 됐는데도 막상 보내려니 정들어서 망설여지네요.",
+        "en": "It's time to replace my old car, yet I hesitate to let it go because I've grown so attached to it.",
+        "context": "Everyday / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-062",
+    "korean": "지겹다",
+    "pos": "Adjective",
+    "english": "Fed up, sick and tired of",
+    "nuance": "Weariness and exasperation from seeing or enduring the same tedious thing over and over",
+    "sentences": [
+      {
+        "ko": "매주 똑같은 결론으로 끝나는 형식적인 회의가 이제는 좀 지겨워요.",
+        "en": "I'm getting pretty fed up with pro forma meetings that reach the exact same conclusion every week.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "올여름은 열대야가 한 달 넘게 이어지니까 이제 정말 지겨워.",
+        "en": "With tropical nights dragging on for over a month this summer, I'm completely sick of it.",
+        "context": "Seoul Life / Casual (-해)"
+      },
+      {
+        "ko": "매일 비슷한 메뉴로 점심을 해결하다 보니 이제 회사 근처 식당이 다 지겹네요.",
+        "en": "Eating similar lunches every day has me tired of every restaurant near the office.",
+        "context": "Dining / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-063",
+    "korean": "지루하다",
+    "pos": "Adjective",
+    "english": "Bored, dull, monotonous",
+    "nuance": "Lack of stimulation or engagement when time drags slowly",
+    "sentences": [
+      {
+        "ko": "장거리 비행이 지루하지 않도록 읽을 책과 팟캐스트를 미리 챙겼습니다.",
+        "en": "I packed a book and downloaded podcasts in advance so the long-haul flight wouldn't feel dull.",
+        "context": "Travel / Formal (-습니다)"
+      },
+      {
+        "ko": "초반 전개가 너무 느려서 영화 보는 내내 솔직히 좀 지루했어.",
+        "en": "Honestly, the opening pacing was so slow that I felt a bit bored through the movie.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "실내 러닝머신만 뛰면 금방 지루해서 날 풀리면 꼭 밖으로 나가요.",
+        "en": "Running on an indoor treadmill gets monotonous fast, so I always head outside once the weather warms up.",
+        "context": "Sports / Polite (-해요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-064",
+    "korean": "신나다",
+    "pos": "Verb",
+    "english": "To be excited, pumped, energized with fun",
+    "nuance": "Lively, buoyant enjoyment and upbeat energy when doing something fun or celebrating good news",
+    "sentences": [
+      {
+        "ko": "오랜만에 마음이 맞는 친구들과 제주 골프 여행을 떠나니 정말 신나네.",
+        "en": "Heading off on a Jeju golf trip with friends I click with feels so exciting.",
+        "context": "Sports / Casual (-해)"
+      },
+      {
+        "ko": "신규 프로젝트가 기대 이상으로 반응이 좋아서 팀 전체가 신나서 일하고 있어요.",
+        "en": "The new project is getting an even better response than expected, so the whole team is energized.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "금요일 저녁에 좋아하는 재즈 바에 공연 보러 갈 생각만 해도 신나네요.",
+        "en": "Just thinking about going to my favorite jazz bar for a live set on Friday night gets me excited.",
+        "context": "Seoul Life / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-065",
+    "korean": "들뜨다",
+    "pos": "Verb",
+    "english": "To be buoyant, giddy, hyped up",
+    "nuance": "Floating, restless excitement—can be joyful anticipation or slightly ungrounded over-eagerness",
+    "sentences": [
+      {
+        "ko": "연말 보너스 발표를 앞두고 사무실 분위기가 전반적으로 조금 들떠 있습니다.",
+        "en": "Ahead of the year-end bonus announcement, the whole office feels noticeably buoyant.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "유럽 여행 출발 전날이라 그런지 들떠서 밤에 잠이 잘 안 오더라.",
+        "en": "It was the night before my Europe trip, so I was too keyed up to sleep well.",
+        "context": "Travel / Casual (-해)"
+      },
+      {
+        "ko": "초기 성과가 좋다고 너무 들뜨지 말고 차분하게 다음 단계를 준비해요.",
+        "en": "Let's not get carried away by early results—let's stay grounded and prepare for the next phase.",
+        "context": "Work / Polite (-해요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-066",
+    "korean": "흡족하다",
+    "pos": "Adjective",
+    "english": "Thoroughly satisfied, deeply pleased",
+    "nuance": "Rich, mature contentment when quality or outcome meets high standards to one's heart's content",
+    "sentences": [
+      {
+        "ko": "최종 디자인 시안이 기대 이상으로 완성도 높게 나와서 매우 흡족합니다.",
+        "en": "The final design draft came out with even higher polish than expected, so I am thoroughly satisfied.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "오늘 잡은 식당은 음식도 깔끔하고 서비스도 훌륭해서 모임 참석자 모두가 흡족해했어.",
+        "en": "Everyone at the gathering was thoroughly pleased with the restaurant I picked—clean food and great service.",
+        "context": "Dining / Casual (-해)"
+      },
+      {
+        "ko": "오래 찾던 원두를 성수동 로스터리에서 발견해서 정말 흡족하네요.",
+        "en": "Finding the exact coffee beans I'd been hunting for at a Seongsu roastery is deeply satisfying.",
+        "context": "Seoul Life / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-067",
+    "korean": "실망스럽다",
+    "pos": "Adjective",
+    "english": "Disappointing, let down",
+    "nuance": "Clear letdown when performance, quality, or someone's attitude falls well below expectations",
+    "sentences": [
+      {
+        "ko": "기대가 컸던 파트너사의 사후 대응이 생각보다 미흡해서 실망스럽습니다.",
+        "en": "It's disappointing that the post-launch support from a partner we had high hopes for fell short.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "몇 주 전에 예약한 맛집인데 맛이 예전 같지 않아서 좀 실망스러웠어.",
+        "en": "I booked that famous restaurant weeks in advance, and the food wasn't like before—a bit disappointing.",
+        "context": "Dining / Casual (-해)"
+      },
+      {
+        "ko": "약속한 기준을 지키지 않는 태도는 솔직히 많이 실망스럽네요.",
+        "en": "Honestly, failing to uphold the agreed standards is very disappointing.",
+        "context": "Work / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-068",
+    "korean": "체념하다",
+    "pos": "Verb",
+    "english": "To resign oneself to, let go",
+    "nuance": "Quietly accepting that something cannot be changed and stopping the fight against it",
+    "sentences": [
+      {
+        "ko": "아무리 설득해도 방침이 바뀌지 않아 결국 마음을 비우고 체념했습니다.",
+        "en": "No matter how much I tried to persuade them, the policy wouldn't budge, so I finally let go and accepted it.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "폭우 때문에 야외 콘서트가 취소되겠다 싶어서 일찌감치 체념했어.",
+        "en": "Seeing the downpour, I figured the outdoor concert would be canceled and resigned myself to it early.",
+        "context": "Seoul Life / Casual (-해)"
+      },
+      {
+        "ko": "이미 지나간 일에 매달리기보다 깔끔하게 체념하고 다음을 준비하는 게 낫네요.",
+        "en": "Rather than clinging to what's already passed, it's better to accept it cleanly and move on.",
+        "context": "Social / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-069",
+    "korean": "원망하다",
+    "pos": "Verb",
+    "english": "To resent, blame bitterly",
+    "nuance": "Harboring deep grievance or bitterness toward someone or circumstances held responsible for pain",
+    "sentences": [
+      {
+        "ko": "실패의 원인을 남 탓으로 돌리며 원망해 봐야 해결되는 건 아무것도 없습니다.",
+        "en": "Blaming others and holding resentment over a failure solves nothing at all.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "그때 제대로 조언해 주지 않은 걸 한동안은 솔직히 좀 원망했어.",
+        "en": "Honestly, for a while I resented that they hadn't given me straight advice back then.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "지나고 보니 누군가를 원망하는 감정이 결국 내 마음만 제일 힘들게 하네요.",
+        "en": "Looking back, holding onto resentment ends up hurting my own peace of mind the most.",
+        "context": "Social / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-070",
+    "korean": "후회하다",
+    "pos": "Verb",
+    "english": "To regret, feel remorse",
+    "nuance": "Looking back wishing one had chosen differently or spoken more thoughtfully",
+    "sentences": [
+      {
+        "ko": "그때 조금만 더 신중하게 계약서를 검토할 걸 하고 지금도 후회합니다.",
+        "en": "I still regret not reviewing the contract a little more carefully back then.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "피곤하다고 미루다가 결국 전시회 마지막 날을 놓쳐서 너무 후회했어.",
+        "en": "I kept putting it off because I was tired and ended up missing the exhibition's closing day—I really regret it.",
+        "context": "Seoul Life / Casual (-해)"
+      },
+      {
+        "ko": "감정이 앞선 상태에서 보낸 메일은 나중에 꼭 후회하게 되네요.",
+        "en": "Emails sent in the heat of emotion are always the ones you end up regretting later.",
+        "context": "Work / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-071",
+    "korean": "망설이다",
+    "pos": "Verb",
+    "english": "To hesitate, waver",
+    "nuance": "Pausing on the threshold of a decision, unsure whether to step forward or hold back",
+    "sentences": [
+      {
+        "ko": "해외 법인장 제안을 받고 서울 생활 기반을 정리해야 하는 문제 때문에 한참을 망설였습니다.",
+        "en": "After receiving the offer to lead the overseas branch, I hesitated for a long time over uprooting my life.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "오랜만에 연락하고 싶었는데 바쁠까 봐 전화 걸기를 몇 번이나 망설였어.",
+        "en": "I wanted to reach out after all this time, but I hesitated to dial several times thinking you might be busy.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "지금 매물을 잡아야 할지 조금 더 기다려야 할지 아직도 망설여지네요.",
+        "en": "I'm still wavering on whether to go for this property now or wait a little longer.",
+        "context": "Everyday / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-072",
+    "korean": "갈등하다",
+    "pos": "Verb",
+    "english": "To feel torn, experience inner conflict",
+    "nuance": "Pulled between two weighty options, values, or loyalties with no painless choice",
+    "sentences": [
+      {
+        "ko": "단기 수익을 택할지 장기 투자를 밀어붙일지 경영진 사이에서도 많이 갈등했습니다.",
+        "en": "Even among leadership, we were deeply torn between short-term profit and pushing long-term investment.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "안정적인 지금 회사에 남을지 새로운 도전을 해 볼지 요즘 혼자 많이 갈등해.",
+        "en": "Lately I've been wrestling with whether to stay in this stable company or take on a new challenge.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "원칙대로 처리하자니 오랜 인연이 걸리고, 봐주자니 형평성에 어긋나서 갈등되네요.",
+        "en": "Going strictly by the book strains a long relationship, while making an exception breaks fairness—it's a real dilemma.",
+        "context": "Work / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-073",
+    "korean": "쑥스럽다",
+    "pos": "Adjective",
+    "english": "Bashful, sheepish, self-conscious",
+    "nuance": "Warm, modest shyness—typically when receiving praise, applause, or sudden spotlight",
+    "sentences": [
+      {
+        "ko": "별일 한 것도 없는데 이렇게 과분한 칭찬을 들으니 괜히 쑥스럽네요.",
+        "en": "I didn't do anything that special, so hearing such generous praise makes me feel bashful.",
+        "context": "Work / Polite (-네요)"
+      },
+      {
+        "ko": "생일이라고 친구들이 식당에서 케이크를 들고 나오니까 나이에 안 맞게 쑥스러웠어.",
+        "en": "When my friends brought out a birthday cake at the restaurant, I felt sheepish at my age.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "카메라 앞에 서서 인터뷰를 하려니 아직도 조금 쑥스럽습니다.",
+        "en": "Standing in front of a camera for an interview still makes me a bit self-conscious.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-074",
+    "korean": "두렵다",
+    "pos": "Adjective",
+    "english": "Fearful, apprehensive, daunted",
+    "nuance": "Deep, sobering fear or apprehension in the face of major life shifts, loss, or heavy risk",
+    "sentences": [
+      {
+        "ko": "새로운 시장에 대규모 자금을 투입하는 결정은 언제나 설레면서도 두렵습니다.",
+        "en": "Committing major capital to a new market is always both exciting and daunting.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "나이 들수록 혼자 아프면 어쩌나 하는 생각이 가끔 두려워질 때가 있어.",
+        "en": "As I get older, there are moments when the thought of falling ill alone makes me a little fearful.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "실패가 두려워서 시작조차 안 하는 건 더 큰 손해라고 생각해요.",
+        "en": "I think refusing to even start out of fear of failure is an even bigger loss.",
+        "context": "Work / Polite (-해요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-075",
+    "korean": "헛헛하다",
+    "pos": "Adjective",
+    "english": "Wistfully empty, mildly hollow",
+    "nuance": "A distinctly Korean gentle emptiness—quiet, chilly, and slightly lonely without being despair",
+    "sentences": [
+      {
+        "ko": "손님들이 다 돌아가고 조용해진 거실을 치우다 보면 괜히 마음이 헛헛해져요.",
+        "en": "Tidying up the quiet living room after guests leave always leaves me with a gentle, hollow feeling.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "찬 바람 불기 시작하는 가을 저녁엔 이유 없이 속이 헛헛해.",
+        "en": "On crisp autumn evenings when the cold wind starts blowing, I feel wistfully empty for no real reason.",
+        "context": "Seoul Life / Casual (-해)"
+      },
+      {
+        "ko": "몇 달간 몰두하던 프로젝트가 끝나고 나니 후련하면서도 한편으론 헛헛하네요.",
+        "en": "Now that the project I poured months into is over, I feel relieved yet strangely hollow at the same time.",
+        "context": "Work / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-076",
+    "korean": "심란하다",
+    "pos": "Adjective",
+    "english": "Troubled, unsettled, distracted by worries",
+    "nuance": "A cluttered, restless mind weighed down by unresolved concerns so you can't focus calmly",
+    "sentences": [
+      {
+        "ko": "갑작스러운 조직 개편 이야기가 들려와서 오늘 하루 종일 마음이 심란했어요.",
+        "en": "Talk of a sudden reorganization had my mind unsettled all day today.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "머리가 너무 심란할 땐 그냥 운동화 신고 집 앞 공원을 한 시간쯤 걸어.",
+        "en": "Whenever my head is too cluttered with worries, I just lace up my sneakers and walk the park for an hour.",
+        "context": "Everyday / Casual (-해)"
+      },
+      {
+        "ko": "부모님 건강 소식이 안 좋게 들려오니 업무에 집중이 안 되고 심란하네요.",
+        "en": "Hearing worrying news about my parents' health has me too unsettled to focus on work.",
+        "context": "Social / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-077",
+    "korean": "외롭다",
+    "pos": "Adjective",
+    "english": "Lonely, feeling alone",
+    "nuance": "Emotional solitude—whether living alone on holidays or bearing tough decisions by oneself",
+    "sentences": [
+      {
+        "ko": "최종 결정을 혼자 내려야 하는 자리에 있다 보니 가끔은 참 외롭습니다.",
+        "en": "Being in a position where you have to make the final call alone can feel genuinely lonely at times.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "혼자 사는 게 편할 때가 훨씬 많지만 명절 연휴에는 살짝 외롭기도 해.",
+        "en": "Living alone is way more comfortable most of the time, though it can feel a bit lonely over major holidays.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "사람 많은 강남역 한복판에서도 문득 외롭게 느껴질 때가 있네요.",
+        "en": "Even right in the middle of crowded Gangnam Station, a sudden wave of loneliness can hit you.",
+        "context": "Seoul Life / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-078",
+    "korean": "무력하다",
+    "pos": "Adjective",
+    "english": "Powerless, helpless",
+    "nuance": "Feeling unable to influence an outcome despite wanting to help or fix a situation",
+    "sentences": [
+      {
+        "ko": "거시경제 변수 앞에서 개별 기업이 할 수 있는 일이 제한적이라 무력할 때가 있습니다.",
+        "en": "There are times we feel powerless because there's only so much one company can do against macroeconomic shifts.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "친구가 힘든 일을 겪고 있는데 해 줄 수 있는 게 없어서 너무 무력했어.",
+        "en": "My friend was going through a rough patch, and having nothing I could fix made me feel so helpless.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "아무리 노력해도 구조적인 벽을 넘기 어렵다는 생각이 들면 무력해지네요.",
+        "en": "Feeling that no amount of effort can get past structural barriers leaves you feeling powerless.",
+        "context": "Work / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-079",
+    "korean": "안쓰럽다",
+    "pos": "Adjective",
+    "english": "Sympathetic, feeling one's heart ache for someone",
+    "nuance": "Tender, compassionate concern when seeing someone working too hard, struggling, or looking weary",
+    "sentences": [
+      {
+        "ko": "연일 야근하느라 얼굴이 반쪽이 된 담당자를 보니 참 안쓰러웠습니다.",
+        "en": "Seeing the project lead looking gaunt from working late night after night really made me feel for them.",
+        "context": "Work / Formal (-습니다)"
+      },
+      {
+        "ko": "비 오는 날 무거운 짐을 들고 계단을 오르는 어르신이 너무 안쓰러워서 도와드렸어.",
+        "en": "I felt so sympathetic seeing an elderly person carrying heavy bags up the stairs in the rain that I stepped in to help.",
+        "context": "Seoul Life / Casual (-해)"
+      },
+      {
+        "ko": "티는 안 내지만 혼자 애쓰고 있는 모습이 눈에 밟혀서 마음이 안쓰럽네요.",
+        "en": "They don't let it show, but seeing them trying so hard all alone really tugs at my heart.",
+        "context": "Social / Polite (-네요)"
+      }
+    ]
+  },
+  {
+    "id": "emotions-080",
+    "korean": "기특하다",
+    "pos": "Adjective",
+    "english": "Admirable, commendable, warmly proud of",
+    "nuance": "Affectionate admiration toward someone younger or junior who shows unexpected maturity or diligence",
+    "sentences": [
+      {
+        "ko": "막내 직원이 아무도 시키지 않았는데 회의록을 깔끔하게 정리해 둔 게 참 기특해요.",
+        "en": "It's genuinely admirable how the youngest staff member neatly organized the meeting notes without being asked.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "조카가 첫 월급 탔다고 나한테 좋은 넥타이를 선물해 줘서 너무 기특했어.",
+        "en": "My nephew bought me a nice tie with his first paycheck—I was so warmly proud of him.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "어려운 여건에서도 포기하지 않고 끝까지 해내는 후배들을 보면 참 기특하네요.",
+        "en": "Seeing junior colleagues persevere and finish strong despite tough conditions is truly commendable.",
+        "context": "Work / Polite (-네요)"
+      }
+    ]
+  }
+]

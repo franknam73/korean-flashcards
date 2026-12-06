@@ -1,0 +1,1922 @@
+[
+  {
+    "id": "connectors-001",
+    "korean": "아무튼",
+    "pos": "Adverb",
+    "english": "Anyway, in any case, anyhow",
+    "nuance": "Conversational wrap-up marker used to cut through details and get to the point or close out a tangent; slightly more casual than 어쨌든, though still widely used in relaxed work chats",
+    "sentences": [
+      {
+        "ko": "아무튼 이번 프로젝트 일정은 금요일까지 꼭 정리해서 공유해 주세요.",
+        "en": "Anyway, please make sure to organize this project's schedule and share it by Friday.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "아무튼 바쁜데 시간 내줘서 고마워, 다음엔 내가 제대로 살게.",
+        "en": "Anyway, thanks for making time when you're busy—next time, dinner's properly on me.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "아무튼 오늘 미팅에서 나온 의견들은 내부 검토 후 다시 연락드리겠습니다.",
+        "en": "In any case, we will review the points raised in today's meeting internally and get back to you.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-002",
+    "korean": "어쨌든",
+    "pos": "Adverb",
+    "english": "Regardless, in any event, all the same",
+    "nuance": "More analytical and decisive than 아무튼; signals that despite earlier complications or differing opinions, a core conclusion still holds",
+    "sentences": [
+      {
+        "ko": "세부 조건은 조율 중이지만 어쨌든 이번 분기 안에 계약은 마무리해야 해요.",
+        "en": "We're still ironing out the fine print, but regardless, we have to close the contract this quarter.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "우여곡절이 많았지만 어쨌든 결과는 나쁘지 않았으니까 너무 신경 쓰지 마.",
+        "en": "There were plenty of twists and turns, but in any event the outcome wasn't bad, so don't stress over it.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "시장 변수가 있더라도 어쨌든 당초 목표한 수익률은 지켜야 합니다.",
+        "en": "Even with market variables, we must regardless protect our originally targeted rate of return.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-003",
+    "korean": "그런데",
+    "pos": "Conjunction",
+    "english": "By the way; however, though",
+    "nuance": "Versatile conversational pivot used either to shift smoothly to a related question or to introduce a gentle counterpoint; often shortened to 근데 in casual speech",
+    "sentences": [
+      {
+        "ko": "발표 자료는 전반적으로 좋았어요, 그런데 마지막 예산 표가 조금 흐릿하더라고요.",
+        "en": "The presentation deck was solid overall; however, the budget table at the end looked a bit unclear.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "그런데 너 지난주에 갔다는 성수동 와인바, 분위기 어땠어?",
+        "en": "By the way, how was the vibe at that Seongsu-dong wine bar you went to last week?",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "제안해 주신 방향에는 동의합니다, 그런데 실행 인력 확보가 관건입니다.",
+        "en": "I agree with the direction you proposed; however, securing the execution team is the key hurdle.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-004",
+    "korean": "그러니까",
+    "pos": "Conjunction",
+    "english": "So, that's why; I mean; exactly",
+    "nuance": "Used to clarify what someone just said, restate a takeaway, or express strong empathetic agreement ('That's what I'm saying!'); spoken as 그니까 among close friends",
+    "sentences": [
+      {
+        "ko": "그러니까 정리하자면, 이번 달에는 파일럿 테스트만 먼저 진행하자는 말씀이시죠?",
+        "en": "So to sum up, you're saying we should run only the pilot test first this month, right?",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "그러니까 내 말이 그 말이야, 처음부터 전문가를 불렀어야 했다니까.",
+        "en": "That's exactly what I'm saying—we should've brought in a specialist from the start.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "예산이 축소되었습니다, 그러니까 우선순위가 높은 과제에 집중해야 합니다.",
+        "en": "The budget has been trimmed; therefore, we need to concentrate on high-priority initiatives.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-005",
+    "korean": "그나저나",
+    "pos": "Adverb",
+    "english": "By the way, changing the subject",
+    "nuance": "Explicitly signals a clean pivot to a completely different topic—very natural when catching up over dinner or transitioning out of small talk into business",
+    "sentences": [
+      {
+        "ko": "그나저나 다음 주 부산 출장 숙소는 다 예약해 두셨어요?",
+        "en": "By the way, have you already booked the hotel for next week's Busan business trip?",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "그나저나 요즘 무릎은 좀 어때? 주말에 산행 가도 괜찮겠어?",
+        "en": "Changing the subject, how's your knee holding up lately? Will it be fine for a weekend hike?",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "그나저나 지난번에 말씀하신 파트너사 소개 건은 어떻게 진행되고 있습니까?",
+        "en": "By the way, how is the partner introduction you mentioned last time progressing?",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-006",
+    "korean": "그러고 보니",
+    "pos": "Expression",
+    "english": "Come to think of it, now that you mention it",
+    "nuance": "Spontaneous realization triggered by the ongoing conversation; softens a sudden observation or memory so it flows organically",
+    "sentences": [
+      {
+        "ko": "그러고 보니 김 이사님도 예전에 그 컨설팅 회사에서 근무하셨다고 들었어요.",
+        "en": "Come to think of it, I heard Director Kim also used to work at that consulting firm.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "그러고 보니 우리가 을지로에서 술 한잔한 지도 벌써 반년이 넘었네.",
+        "en": "Now that I think about it, it's already been over six months since we last grabbed drinks in Euljiro.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "그러고 보니 다음 월요일이 창립기념일이라 본사 일정이 조정될 수 있습니다.",
+        "en": "Come to think of it, next Monday is the company's founding anniversary, so the headquarters schedule may shift.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-007",
+    "korean": "참",
+    "pos": "Interjection",
+    "english": "Oh, right! By the way",
+    "nuance": "Short, natural interjection uttered right when a thought suddenly pops up mid-chat—often right before parting ways or wrapping up a call",
+    "sentences": [
+      {
+        "ko": "참, 나가시기 전에 법무팀 검토 의견서도 한번 훑어보고 가세요.",
+        "en": "Oh, right—before you head out, please take a quick look at the legal team's review memo too.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "참, 아까 네가 말한 한남동 일식집, 예약은 며칠 전에 해야 돼?",
+        "en": "Oh, by the way, that Hannam-dong Japanese place you mentioned earlier—how many days ahead do you need to book?",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "참, 다음 주 여의도 포럼 참석 여부는 내일 오전까지 회신 부탁드립니다.",
+        "en": "Oh, right—please reply by tomorrow morning regarding your attendance at next week's Yeouido forum.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-008",
+    "korean": "맞다",
+    "pos": "Interjection",
+    "english": "Oh, that's right! I almost forgot",
+    "nuance": "Used when suddenly remembering an omitted detail or confirming a fact; sounds spontaneous and warm in both casual and polite speech",
+    "sentences": [
+      {
+        "ko": "맞다, 오늘 오후 3시에 싱가포르 지사랑 화상 회의가 잡혀 있어요.",
+        "en": "Oh, that's right—there's a video conference scheduled with the Singapore branch at 3 p.m. today.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "맞다, 너한테 주려고 차 트렁크에 제주에서 사 온 차를 실어 뒀어.",
+        "en": "Oh, right! I put some tea I bought in Jeju in my car trunk to give to you.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "맞습니다, 그 조항은 지난 개정안에서 이미 삭제된 내용입니다.",
+        "en": "That's right—that clause was already removed in the previous revision.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-009",
+    "korean": "한편",
+    "pos": "Adverb",
+    "english": "Meanwhile, on the other hand",
+    "nuance": "Polished, articulate discourse marker for shifting to a parallel angle or contrasting dimension; common in executive briefings and thoughtful discussions",
+    "sentences": [
+      {
+        "ko": "비용 절감 효과는 분명해요, 한편 초기 도입 과정에서 저항도 예상돼요.",
+        "en": "The cost-saving effect is clear; meanwhile, some pushback is also expected during initial rollout.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "일에서 한발 물러나니 편하긴 한데, 한편으론 좀 허전할 때도 있어.",
+        "en": "Stepping back a bit from work is relaxing, though on the other hand it feels a little empty at times.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "국내 매출은 안정적인 반면, 한편 해외 법인은 공격적인 투자가 필요합니다.",
+        "en": "Domestic revenue is steady; meanwhile, our overseas subsidiaries require aggressive investment.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-010",
+    "korean": "반면에",
+    "pos": "Conjunction",
+    "english": "Whereas, on the other hand, in contrast",
+    "nuance": "Draws a clear, balanced comparison between two opposing traits, options, or outcomes without sounding overly combative",
+    "sentences": [
+      {
+        "ko": "A안은 실행 속도가 빨라요, 반면에 B안은 장기적인 안정성이 높아요.",
+        "en": "Option A is faster to execute; on the other hand, Option B offers greater long-term stability.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "그 식당은 음식 맛은 끝내주는데 반면에 주차가 너무 불편해.",
+        "en": "The food at that restaurant is phenomenal, whereas parking is a real hassle.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "기존 고객 유지율은 높은 반면에 신규 유입 속도가 다소 둔화되었습니다.",
+        "en": "While existing client retention is high, the pace of new client acquisition has slowed somewhat.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-011",
+    "korean": "오히려",
+    "pos": "Adverb",
+    "english": "On the contrary, rather, instead",
+    "nuance": "Highlights an ironic or unexpected reversal—something turned out the opposite of what one would assume, often better or worse than expected",
+    "sentences": [
+      {
+        "ko": "일정을 하루 미룬 게 오히려 자료 완성도를 높이는 데 도움이 됐어요.",
+        "en": "Pushing the schedule back by a day actually ended up helping us polish the deck.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "무리해서 운동했다가 건강해지긴커녕 오히려 허리만 삐끗했어.",
+        "en": "Instead of getting fitter by pushing myself at the gym, I actually just tweaked my back.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "보수적인 접근이 지금 같은 불확실한 시장에서는 오히려 강점이 됩니다.",
+        "en": "In an uncertain market like this, a conservative approach actually becomes a strength.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-012",
+    "korean": "차라리",
+    "pos": "Adverb",
+    "english": "Rather, might as well",
+    "nuance": "Expresses a pragmatic preference for the lesser of two evils or a cleaner alternative when the current option isn't ideal",
+    "sentences": [
+      {
+        "ko": "강남대로가 이렇게 막히면 차라리 지하철로 이동하는 게 낫겠어요.",
+        "en": "If Gangnam-daero is this gridlocked, we'd rather just take the subway.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "애매하게 비싼 코스 요리 먹느니 차라리 제대로 된 냉면에 수육이 낫지.",
+        "en": "Rather than a mediocre overpriced tasting menu, proper naengmyeon and boiled pork would be way better.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "어설프게 수정하기보다는 차라리 처음부터 구조를 다시 설계하는 편이 낫습니다.",
+        "en": "Rather than patching it up half-heartedly, it is better to redesign the structure from scratch.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-013",
+    "korean": "그래도",
+    "pos": "Conjunction",
+    "english": "Even so, still, nevertheless",
+    "nuance": "Warm, everyday concession marker that acknowledges a difficulty or drawback while pivoting toward encouragement, gratitude, or resolve",
+    "sentences": [
+      {
+        "ko": "준비 기간이 촉박했는데 그래도 팀원들이 잘 버텨 줘서 다행이에요.",
+        "en": "The prep window was tight, but even so I'm relieved the team held up so well.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "요즘 경기가 안 좋다지만 그래도 단골집들은 늘 사람이 많더라.",
+        "en": "People say the economy's slow lately, yet the longtime neighborhood spots are still always packed.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "초기 비용 부담은 큽니다, 그래도 장기적인 브랜드 가치를 보고 투자해야 합니다.",
+        "en": "The upfront cost burden is heavy; nevertheless, we should invest with long-term brand value in mind.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-014",
+    "korean": "그럼에도",
+    "pos": "Conjunction",
+    "english": "Despite that, notwithstanding, even so",
+    "nuance": "Weightier, more refined counterpart to 그래도 (often used as 그럼에도 불구하고); lends gravitas and conviction in formal talks or reflective moments",
+    "sentences": [
+      {
+        "ko": "리스크가 전혀 없는 건 아니에요, 그럼에도 한 번쯤 도전해 볼 만한 시장이에요.",
+        "en": "It's not completely risk-free; even so, it's a market worth taking a shot at.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "성격이 정반대인데 그럼에도 이십 년 넘게 제일 잘 통하는 친구야.",
+        "en": "Our personalities are polar opposites, yet despite that he's been my closest confidant for over twenty years.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "대외 여건이 녹록지 않습니다, 그럼에도 불구하고 올해 성장세는 유지할 계획입니다.",
+        "en": "External conditions are tough; notwithstanding that, we plan to sustain our growth momentum this year.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-015",
+    "korean": "게다가",
+    "pos": "Adverb",
+    "english": "Moreover, besides, on top of that",
+    "nuance": "Stacks an additional positive or negative point onto an existing one; very natural in persuasive speech or complaining about piling-up hassles",
+    "sentences": [
+      {
+        "ko": "입지도 좋은데 게다가 건물 관리 상태도 아주 깔끔하더라고요.",
+        "en": "The location is great, and on top of that the building's upkeep is spotless.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "어제 야근까지 했는데 게다가 오늘 아침엔 비까지 쏟아져서 피곤해 죽겠어.",
+        "en": "I worked late yesterday, and on top of that it poured this morning, so I'm completely beat.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "단가 경쟁력이 뛰어납니다, 게다가 납기 준수율도 업계 최고 수준입니다.",
+        "en": "Their unit pricing is highly competitive; moreover, their on-time delivery rate leads the industry.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-016",
+    "korean": "뿐만 아니라",
+    "pos": "Expression",
+    "english": "Not only... but also",
+    "nuance": "Polished additive structure used to expand scope beyond an initial point; pairs naturally with -도 in the second clause for balanced emphasis",
+    "sentences": [
+      {
+        "ko": "이 서비스는 국내 고객뿐만 아니라 해외 출장객들에게도 반응이 좋아요.",
+        "en": "This service is well received not only by domestic customers but also by overseas business travelers.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "그 친구는 일도 잘할 뿐만 아니라 사람 챙기는 센스도 남달라.",
+        "en": "Not only is he sharp at his job, he also has a rare knack for looking after people.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "이번 제휴는 매출 확대뿐만 아니라 기술력 강화에도 큰 의미가 있습니다.",
+        "en": "This partnership is significant not only for revenue expansion but also for strengthening our technical capabilities.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-017",
+    "korean": "심지어",
+    "pos": "Adverb",
+    "english": "Even, to the extent that",
+    "nuance": "Adds dramatic escalation to highlight an extreme or surprising detail that goes well beyond normal expectations",
+    "sentences": [
+      {
+        "ko": "주말 내내 연락이 안 되더니 심지어 월요일 오전 회의에도 불참했어요.",
+        "en": "He was unreachable all weekend, and he even missed Monday morning's meeting.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "그 집은 예약이 너무 치열해서 심지어 평일 점심도 한 달 전에 잡아야 해.",
+        "en": "Reservations there are so competitive that you even have to book a weekday lunch a month ahead.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "최근 원자재 가격이 급등하면서 심지어 주요 거래처들도 공급을 줄이고 있습니다.",
+        "en": "With raw material prices surging lately, even key suppliers are cutting back volume.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-018",
+    "korean": "나아가",
+    "pos": "Adverb",
+    "english": "Furthermore, going a step further",
+    "nuance": "Elevated, forward-looking connector favored by executives and speakers when elevating a discussion from immediate tactics to broader vision",
+    "sentences": [
+      {
+        "ko": "단순한 업무 효율화를 넘어 나아가 조직 문화까지 바꿔 보고 싶어요.",
+        "en": "Beyond simple workflow efficiency, I'd like to go a step further and transform our organizational culture.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "올해는 동네 산부터 시작해서 나아가 가을엔 지리산 종주도 해 볼까 해.",
+        "en": "This year I'll start with local trails and, going further, maybe attempt the Jirisan ridge traverse in the fall.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "국내 시장 안착을 발판으로 나아가 동남아 전역으로 사업을 확장하겠습니다.",
+        "en": "Building on our domestic foothold, we will further expand operations across Southeast Asia.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-019",
+    "korean": "덧붙여",
+    "pos": "Adverb",
+    "english": "In addition, to add to that",
+    "nuance": "Courteous, articulate way to tack on a supplementary point after someone else (or yourself) has finished speaking—classic Korean meeting etiquette",
+    "sentences": [
+      {
+        "ko": "팀장님 말씀에 덧붙여, 현장 고객 반응도 짧게 공유해 드릴게요.",
+        "en": "To add to what the team lead said, let me briefly share feedback from clients on the ground.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "한 가지 덧붙여 말하자면, 그 와인은 마시기 삼십 분 전에 미리 열어 둬.",
+        "en": "One more thing to add—open that bottle of wine thirty minutes before drinking it.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "덧붙여 말씀드리자면, 이번 계약에는 2년 무상 유지보수 조건이 포함되어 있습니다.",
+        "en": "In addition, I would like to note that this contract includes two years of complimentary maintenance.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-020",
+    "korean": "참고로",
+    "pos": "Adverb",
+    "english": "For your reference, FYI, just so you know",
+    "nuance": "Low-pressure way to offer useful context without sounding pushy; indispensable in Seoul emails, KakaoTalk messages, and business briefings",
+    "sentences": [
+      {
+        "ko": "참고로 건물 지하 주차장이 협소하니 가급적 대중교통을 권해 드려요.",
+        "en": "Just for your reference, the building's underground parking is tight, so I recommend public transit if possible.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "참고로 그 바는 콜키지가 병당 삼만 원이니까 와인 챙길 거면 알아 둬.",
+        "en": "FYI, that bar charges 30,000 won corkage per bottle, so keep that in mind if you're bringing wine.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "참고로 작년 동분기 실적 자료도 첨부 파일에 함께 정리해 두었습니다.",
+        "en": "For your reference, we have also compiled last year's same-quarter performance data in the attached file.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-021",
+    "korean": "가뜩이나",
+    "pos": "Adverb",
+    "english": "Already (as it is), to make matters worse",
+    "nuance": "Expresses frustration when a new inconvenience piles onto an already strained situation; almost always precedes an undesirable circumstance",
+    "sentences": [
+      {
+        "ko": "가뜩이나 인력이 부족한데 핵심 담당자까지 장기 휴가를 가서 난감해요.",
+        "en": "We're already short-staffed as it is, and now our lead manager is on extended leave, which puts us in a bind.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "가뜩이나 잠을 설쳤는데 퇴근길 강변북로까지 꽉 막히니까 지치네.",
+        "en": "I already didn't sleep well, and having Gangbyeonbuk-ro completely gridlocked on the way home is exhausting.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "가뜩이나 금리 부담이 큰 상황에서 추가 차입은 신중해야 합니다.",
+        "en": "With interest rate burdens already heavy as it is, we must be cautious about taking on additional debt.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-022",
+    "korean": "하물며",
+    "pos": "Adverb",
+    "english": "Let alone, much less, all the more so",
+    "nuance": "Rhetorical amplifier arguing that if something is true in a simpler or lesser case, it must be even more undeniably true in a bigger or harder case",
+    "sentences": [
+      {
+        "ko": "오랜 경력자도 쉽지 않은 일인데 하물며 처음 맡는 팀이 단번에 해내긴 어렵죠.",
+        "en": "Even seasoned veterans find this tough, let alone a team handling it for the first time pulling it off in one go.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "평일 저녁에도 웨이팅이 긴데 하물며 금요일 밤에 예약 없이 가면 못 들어가.",
+        "en": "There's a long wait even on weeknights, much less walking in without a reservation on a Friday night.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "작은 오해도 신뢰를 흔드는데 하물며 계약서 문구는 더 철저히 확인해야 합니다.",
+        "en": "Even minor misunderstandings shake trust, all the more so must we verify every word of the contract.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-023",
+    "korean": "그나마",
+    "pos": "Adverb",
+    "english": "At least, if nothing else, thankfully",
+    "nuance": "Points to a modest silver lining inside an overall disappointing or difficult situation; very common in adult Korean realism",
+    "sentences": [
+      {
+        "ko": "전체 매출은 줄었지만 그나마 온라인 채널이 선방해 줘서 숨통이 트였어요.",
+        "en": "Overall sales dipped, but at least the online channel held up well enough to give us breathing room.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "하루 종일 비가 왔는데 그나마 저녁엔 그쳐서 산책이라도 했어.",
+        "en": "It rained all day, but at least it let up by evening so I got a walk in.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "협상이 결렬되긴 했으나 그나마 상호 우호적인 관계는 유지했습니다.",
+        "en": "Although negotiations broke down, we at least preserved an amicable relationship between both sides.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-024",
+    "korean": "무엇보다",
+    "pos": "Adverb",
+    "english": "Above all, more than anything",
+    "nuance": "Cuts through competing factors to spotlight the single most decisive priority; sounds composed, clear-headed, and authoritative",
+    "sentences": [
+      {
+        "ko": "조건도 중요하지만 무엇보다 오래 함께 일할 수 있는 신뢰가 먼저예요.",
+        "en": "The terms matter, but above all, trust to work together long-term comes first.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "나이 들수록 무엇보다 아침에 개운하게 일어나는 게 제일 큰 복이더라.",
+        "en": "The older I get, waking up feeling refreshed is more than anything the biggest blessing.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "이번 개편에서는 무엇보다 현장 고객의 편의성을 최우선으로 두었습니다.",
+        "en": "In this overhaul, we placed frontline customer convenience first above all else.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-025",
+    "korean": "솔직히",
+    "pos": "Adverb",
+    "english": "Honestly, to be frank",
+    "nuance": "Candid opener used to lower social armor and share an unfiltered view; in business, softening it as 솔직히 말씀드리면 keeps it respectful",
+    "sentences": [
+      {
+        "ko": "솔직히 말씀드리면, 현재 예산으로는 원하시는 사양을 다 맞추기 어려워요.",
+        "en": "To be honest with you, it's hard to meet all your desired specs on the current budget.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "솔직히 처음엔 반신반의했는데 막상 써 보니까 꽤 괜찮더라.",
+        "en": "Honestly, I was skeptical at first, but once I actually tried it, it turned out pretty good.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "솔직히 이번 분기 실적은 저희 내부 기대치에도 다소 못 미쳤습니다.",
+        "en": "Frankly, this quarter's results fell somewhat short of even our own internal expectations.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-026",
+    "korean": "사실은",
+    "pos": "Expression",
+    "english": "Actually, to tell the truth",
+    "nuance": "Gently corrects an assumption or reveals background context the listener wasn't aware of; softer and less blunt than 솔직히",
+    "sentences": [
+      {
+        "ko": "사실은 저도 그 안건에 대해 어제부터 계속 고민하고 있었어요.",
+        "en": "Actually, I've been mulling over that exact agenda item myself since yesterday.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "사실은 나도 그 모임에 좀 부담을 느끼고 있었는데 네가 먼저 말해 줘서 다행이야.",
+        "en": "Truth be told, I was feeling a bit drained by that group too, so I'm glad you brought it up first.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "사실은 본사 측에서도 동일한 우려를 제기하여 보완책을 마련 중입니다.",
+        "en": "In fact, headquarters raised the exact same concern, so we are currently preparing safeguards.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-027",
+    "korean": "글쎄요",
+    "pos": "Interjection",
+    "english": "Well..., I'm not so sure",
+    "nuance": "Quintessential Korean polite hedge signaling doubt, hesitation, or a soft disagreement without flatly saying 'no'; casual form is 글쎄",
+    "sentences": [
+      {
+        "ko": "글쎄요, 일정상 이번 주 안에 최종 승인까지 받기는 조금 빡빡할 것 같아요.",
+        "en": "Well, given the schedule, getting all the way to final approval this week might be a bit tight.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "글쎄, 지금 부동산 시장에 무리해서 들어가는 게 맞을지 잘 모르겠어.",
+        "en": "I don't know—I'm not sure stretching yourself to jump into the real estate market right now is the right call.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "글쎄요, 현 단계에서 단정 짓기보다는 추가 데이터를 본 뒤 판단하겠습니다.",
+        "en": "Well, rather than drawing a conclusion at this stage, I will decide after reviewing additional data.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-028",
+    "korean": "따지고 보면",
+    "pos": "Expression",
+    "english": "If you really look into it, when it comes down to it",
+    "nuance": "Invites the listener to peel back surface impressions and examine the underlying logic or root cause",
+    "sentences": [
+      {
+        "ko": "따지고 보면 이번 지연은 커뮤니케이션 누락에서 비롯된 문제예요.",
+        "en": "If you really look into it, this delay stemmed from a breakdown in communication.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "따지고 보면 우리 둘 다 고집이 세서 별것도 아닌 일로 옥신각신한 거지.",
+        "en": "When you really think about it, we're both stubborn, which is why we bickered over nothing.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "따지고 보면 단기 비용보다 장기 유지비 절감 폭이 훨씬 큽니다.",
+        "en": "Strictly speaking, the long-term maintenance savings far outweigh the short-term cost.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-029",
+    "korean": "어찌 보면",
+    "pos": "Expression",
+    "english": "In a way, looking at it from another angle",
+    "nuance": "Diplomatic, thoughtful framing phrase that introduces an alternative interpretation without dismissing the other person's viewpoint",
+    "sentences": [
+      {
+        "ko": "어찌 보면 지금 한 번 점검하고 넘어가는 게 더 다행일 수도 있어요.",
+        "en": "In a way, catching and reviewing this now might actually be a blessing in disguise.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "어찌 보면 그 사람도 자기 자리에서 최선이라고 생각해서 그렇게 한 걸 거야.",
+        "en": "Looking at it one way, he probably did that thinking it was the best move from his position.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "어찌 보면 이번 위기가 사업 구조를 재편할 좋은 계기가 되었습니다.",
+        "en": "In a sense, this crisis became a timely catalyst for restructuring our business model.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-030",
+    "korean": "그렇긴 한데",
+    "pos": "Expression",
+    "english": "That's true, but... / Fair enough, though...",
+    "nuance": "Polite Korean concession softener—validates the other person's point before pivoting to a lingering concern or reservation",
+    "sentences": [
+      {
+        "ko": "취지는 충분히 공감하고 그렇긴 한데, 현장 적용까지 시간이 좀 걸릴 것 같아요.",
+        "en": "I fully agree with the intent and that's fair, though rolling it out on the ground will take some time.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "건강 생각하면 술을 줄여야 하는 건 그렇긴 한데, 좋은 안주 앞에서는 쉽지 않네.",
+        "en": "True, I should cut back on drinking for my health, though it's not easy in front of great food.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "말씀하신 취지는 그렇긴 합니다만, 현실적인 예산 한계도 함께 고려해야 합니다.",
+        "en": "What you say about the intent is indeed true; however, we must also account for realistic budget limits.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-031",
+    "korean": "말하자면",
+    "pos": "Expression",
+    "english": "So to speak, in other words, roughly speaking",
+    "nuance": "Signals an analogy, simplified explanation, or plain-language paraphrase to make a complex idea immediately graspable",
+    "sentences": [
+      {
+        "ko": "저희 팀은 말하자면 본사와 현장을 잇는 조율자 역할을 맡고 있어요.",
+        "en": "Our team serves, so to speak, as the coordinator bridging headquarters and the field.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "이 동네는 말하자면 요즘 서울에서 제일 조용하게 쉬기 좋은 아지트 같은 곳이야.",
+        "en": "This neighborhood is, so to speak, like the best quiet hideaway in Seoul these days.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "이번 투자 유치는 말하자면 글로벌 도약을 위한 첫 단추라고 볼 수 있습니다.",
+        "en": "This funding round can be seen, so to speak, as the first stepping stone toward global expansion.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-032",
+    "korean": "이를테면",
+    "pos": "Adverb",
+    "english": "For example, say, for instance",
+    "nuance": "Refined, articulate alternative to 예를 들면; sounds natural and educated in consulting sessions, interviews, and thoughtful adult conversations",
+    "sentences": [
+      {
+        "ko": "이를테면 분기별 정례 보고 방식을 대시보드 형태로 바꾸는 것도 방법이에요.",
+        "en": "For instance, switching our quarterly reports into a live dashboard format is one option.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "주말엔 좀 다르게 보내고 싶어, 이를테면 전시회 보고 조용히 차 한잔한다든지.",
+        "en": "I want to spend weekends differently—say, visiting an exhibition and having a quiet cup of tea.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "이를테면 물류 거점을 수도권 외곽으로 통합하면 고정비를 크게 줄일 수 있습니다.",
+        "en": "For example, consolidating logistics hubs on the outskirts of the metro area can substantially cut fixed costs.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-033",
+    "korean": "한마디로",
+    "pos": "Adverb",
+    "english": "In a word, simply put, to sum it up",
+    "nuance": "Distills a lengthy explanation or impression down to one punchy takeaway; great for executive summaries and candid dinner reviews",
+    "sentences": [
+      {
+        "ko": "이번 컨설팅의 핵심은 한마디로 의사결정 단계를 줄이는 거예요.",
+        "en": "Simply put, the core of this consulting engagement is cutting down decision-making layers.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "어제 본 공연 어땠냐고? 한마디로 시간 가는 줄 모르게 빠져들었어.",
+        "en": "How was the show last night? In a word, I was so absorbed I completely lost track of time.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "한마디로 말씀드리면, 올해 전략의 키워드는 외형 확장보다 내실 강화입니다.",
+        "en": "To sum it up in one phrase, this year's strategy focuses on strengthening fundamentals over sheer expansion.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-034",
+    "korean": "아무래도",
+    "pos": "Adverb",
+    "english": "Somehow, after all, it seems likely that",
+    "nuance": "One of the most characteristically Korean softeners—frames a judgment, preference, or gentle refusal as a thoughtful, unavoidable conclusion rather than a blunt demand",
+    "sentences": [
+      {
+        "ko": "아무래도 이번 건은 대표님께 직접 대면 보고드리는 편이 좋겠어요.",
+        "en": "All things considered, it would probably be best to brief the CEO in person on this one.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "요즘 컨디션이 떨어져서 아무래도 이번 주말 골프는 한 번 쉬어야겠어.",
+        "en": "My energy's been low lately, so I think I'd better sit out this weekend's golf round.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "아무래도 환율 변동성이 커서 보수적으로 예산을 편성하는 것이 안전합니다.",
+        "en": "Given the high exchange-rate volatility, it seems safest after all to budget conservatively.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-035",
+    "korean": "기본적으로",
+    "pos": "Adverb",
+    "english": "Basically, fundamentally, as a baseline",
+    "nuance": "Establishes a shared premise or general principle before diving into exceptions or nuances; staple phrasing in Seoul corporate life",
+    "sentences": [
+      {
+        "ko": "저희는 기본적으로 모든 협업 내용을 문서로 남기는 원칙을 지키고 있어요.",
+        "en": "Basically, we stick to the principle of documenting all collaboration details in writing.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "그 친구는 기본적으로 사람에 대한 배려가 몸에 배어 있어서 참 편해.",
+        "en": "At his core, consideration for others is second nature to him, so he's really easy to be around.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "기본적으로 상호 호혜적인 조건이 전제되어야 장기 계약이 가능합니다.",
+        "en": "Fundamentally, mutually beneficial terms must be in place for a long-term contract to work.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-036",
+    "korean": "대체로",
+    "pos": "Adverb",
+    "english": "Generally, for the most part, by and large",
+    "nuance": "Measured, objective qualifier that summarizes a broad trend while leaving room for minor exceptions",
+    "sentences": [
+      {
+        "ko": "클라이언트 측 반응은 대체로 긍정적이었고, 세부 일정만 조율하면 돼요.",
+        "en": "The client's reaction was generally positive; we just need to iron out the exact timeline.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "이 근처 식당들이 대체로 간이 세지 않고 깔끔해서 자주 와.",
+        "en": "Restaurants around here are generally not too salty and taste clean, so I come often.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "올해 상반기 지표는 당사 예측 범위 내에서 대체로 안정적으로 유지되었습니다.",
+        "en": "First-half indicators moved generally steadily within our projected range.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-037",
+    "korean": "그러게요",
+    "pos": "Expression",
+    "english": "I know, right / Tell me about it",
+    "nuance": "Warm, empathetic 추임새 echoing the other person's sentiment—especially about weather, traffic, passing time, or shared frustrations; casual form is 그러게",
+    "sentences": [
+      {
+        "ko": "그러게요, 올해는 유난히 시간이 더 빨리 지나가는 기분이 드네요.",
+        "en": "Tell me about it—this year really does feel like it's flying by even faster than usual.",
+        "context": "Social / Polite (-네요)"
+      },
+      {
+        "ko": "그러게, 나도 아까부터 왜 이렇게 차가 안 빠지나 했어.",
+        "en": "I know, right? I've been wondering why traffic hasn't been moving either.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "그러게요, 시장 변화 속도가 예전보다 훨씬 빨라졌음을 실감합니다.",
+        "en": "Indeed—I really feel how much faster the market is shifting compared to before.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-038",
+    "korean": "그쵸",
+    "pos": "Expression",
+    "english": "Right? / Isn't it? / Exactly",
+    "nuance": "Natural spoken contraction of 그렇죠; builds immediate warmth and rapport when seeking or offering agreement; casual equivalent is 그치",
+    "sentences": [
+      {
+        "ko": "확실히 대면으로 만나서 이야기하니까 훨씬 정리가 빠르죠? 그쵸?",
+        "en": "Meeting in person definitely gets things sorted out much faster, doesn't it? Right?",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "그치, 역시 여름엔 콩국수 한 그릇만 한 게 없지.",
+        "en": "Right? Nothing beats a cold bowl of kongguksu in the summer.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "그렇죠, 결국 실행력이 뒷받침되지 않으면 전략도 의미가 없습니다.",
+        "en": "Precisely—ultimately, without execution behind it, even a good strategy means nothing.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-039",
+    "korean": "당연하죠",
+    "pos": "Expression",
+    "english": "Of course, naturally, goes without saying",
+    "nuance": "Reassuring, wholehearted affirmation signaling that the other person's request or point is completely reasonable; casual form is 당연하지",
+    "sentences": [
+      {
+        "ko": "당연하죠, 급한 사안인데 오늘 중으로 확인해서 바로 회신드릴게요.",
+        "en": "Of course—since it's urgent, I'll check it today and reply right away.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "당연하지, 네가 먼저 연락해 줬는데 시간 맞춰서 당연히 나가야지.",
+        "en": "Of course—you reached out first, so naturally I'll make time to come out.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "당연합니다, 고객 데이터 보안은 저희가 타협할 수 없는 기본 원칙입니다.",
+        "en": "Naturally—client data security is a foundational principle we never compromise on.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-040",
+    "korean": "물론이죠",
+    "pos": "Expression",
+    "english": "Certainly, of course, by all means",
+    "nuance": "Gracious, polished affirmative response—slightly more courteous and hospitality-oriented than 당연하죠; casual form is 물론이지",
+    "sentences": [
+      {
+        "ko": "물론이죠, 다음 주에 시간 되실 때 편하게 커피 한잔하시죠.",
+        "en": "Certainly—whenever you're free next week, let's grab a relaxed cup of coffee.",
+        "context": "Social / Polite (-해요)"
+      },
+      {
+        "ko": "물론이지, 좋은 와인 챙겨 왔는데 같이 마셔야 제맛이지.",
+        "en": "Of course! I brought a great bottle of wine, and it's only right to enjoy it together.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "물론입니다, 요청하신 추가 참고 자료도 함께 준비해 드리겠습니다.",
+        "en": "Certainly—we will prepare the additional reference materials you requested as well.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-041",
+    "korean": "일리가 있네요",
+    "pos": "Expression",
+    "english": "That makes sense, you have a valid point",
+    "nuance": "Respectful, thoughtful acknowledgment showing you genuinely weighed someone's argument; ideal in executive discussions or friendly debates; casual form is 일리가 있네",
+    "sentences": [
+      {
+        "ko": "방금 말씀하신 단계별 도입 방안은 들어 보니까 꽤 일리가 있네요.",
+        "en": "Hearing you explain the phased rollout approach, that actually makes a lot of sense.",
+        "context": "Work / Polite (-네요)"
+      },
+      {
+        "ko": "네 얘기 듣고 보니 일리가 있네, 괜히 서두를 필요는 없겠다.",
+        "en": "Listening to your take, you have a point—there's no need to rush it.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "지적해 주신 리스크 분산 전략은 충분히 일리가 있습니다, 적극 반영하겠습니다.",
+        "en": "The risk diversification strategy you pointed out has real merit; we will actively incorporate it.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-042",
+    "korean": "하긴",
+    "pos": "Interjection",
+    "english": "Come to think of it, true enough, fair point",
+    "nuance": "Short, natural reaction conceding that what someone just said—or a second thought of your own—actually rings true; full form is 하기야",
+    "sentences": [
+      {
+        "ko": "하긴, 연휴 직전이라 다들 일정 잡기가 쉽지 않긴 해요.",
+        "en": "True enough, right before a holiday it really isn't easy for everyone to align schedules.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "하긴, 이 가격에 이 정도 퀄리티면 예약이 꽉 차는 것도 이해가 되네.",
+        "en": "Come to think of it, with this quality at this price, I can see why they're always booked solid.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "하긴, 초기에 기준을 명확히 세워 두어야 추후 혼선을 줄일 수 있습니다.",
+        "en": "Indeed, setting clear criteria early on is the way to minimize confusion later.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-043",
+    "korean": "말도 마세요",
+    "pos": "Expression",
+    "english": "Don't even get me started, tell me about it",
+    "nuance": "Expressive 추임새 used when an experience was far more hectic, exhausting, or remarkable than words can easily capture; casual form is 말도 마",
+    "sentences": [
+      {
+        "ko": "말도 마세요, 어제 마감 앞두고 시스템 오류까지 나서 밤늦게 퇴근했어요.",
+        "en": "Don't even get me started—we even got hit with a system glitch right before the deadline yesterday and left late at night.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "말도 마, 주말에 고속도로가 주차장처럼 막혀서 네 시간이나 걸렸어.",
+        "en": "Don't even ask—the expressway turned into a parking lot over the weekend and took four hours.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "말도 마십시오, 올해 상반기에는 해외 출장 일정이 쉴 새 없이 이어졌습니다.",
+        "en": "You wouldn't believe it—overseas business trips ran back to back all through the first half of the year.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-044",
+    "korean": "어쩐지",
+    "pos": "Adverb",
+    "english": "No wonder, that explains why",
+    "nuance": "Expresses a sudden 'aha' moment when a newly revealed fact explains something you had already sensed or found puzzling",
+    "sentences": [
+      {
+        "ko": "어쩐지 오늘 오전 내내 박 상무님 표정이 유독 밝으시더라고요.",
+        "en": "No wonder Executive Director Park looked unusually upbeat all morning.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "어쩐지 국물이 깊다 했더니 육수를 여섯 시간이나 우려낸다더라.",
+        "en": "No wonder the broth tasted so rich—turns out they simmer the stock for six hours.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "어쩐지 최근 문의 건수가 급증했습니다, 경쟁사 프로모션이 종료되었군요.",
+        "en": "That explains why inquiries surged recently—our competitor's promotion has ended.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-045",
+    "korean": "역시",
+    "pos": "Adverb",
+    "english": "As expected, sure enough, just as I thought",
+    "nuance": "Affirms that a person, place, or outcome lived up to its reputation or your prediction; widely used to pay warm compliments in Korean",
+    "sentences": [
+      {
+        "ko": "역시 전문가 시각에서 짚어 주시니까 핵심 문제가 단번에 보이네요.",
+        "en": "Just as expected, having an expert's eye point it out makes the core issue jump right off the page.",
+        "context": "Work / Polite (-네요)"
+      },
+      {
+        "ko": "역시 비 오는 날엔 광화문 근처에서 파전에 막걸리 한 잔이 최고야.",
+        "en": "Sure enough, on a rainy day nothing beats pajeon and makgeolli near Gwanghwamun.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "역시 철저한 사전 준비가 이번 협상 타결의 결정적인 요인이었습니다.",
+        "en": "As expected, thorough upfront preparation was the decisive factor in closing this negotiation.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-046",
+    "korean": "과연",
+    "pos": "Adverb",
+    "english": "Indeed, really; I wonder if",
+    "nuance": "Dual-use marker: in questions, signals thoughtful skepticism ('will it really work?'); in statements, expresses impressed confirmation ('truly worthy of its name')",
+    "sentences": [
+      {
+        "ko": "이 예산으로 과연 목표한 품질까지 끌어올릴 수 있을지 의문이에요.",
+        "en": "I wonder if we can really achieve the target quality on this budget.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "유명한 데는 다 이유가 있네, 먹어 보니 과연 소문대로 훌륭해.",
+        "en": "There's a reason it's famous—tasting it myself, it's indeed as good as its reputation.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "과연 신규 법인이 내년부터 흑자 전환할 수 있을지 면밀히 검증해야 합니다.",
+        "en": "We must carefully verify whether the new subsidiary can truly turn profitable starting next year.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-047",
+    "korean": "막상",
+    "pos": "Adverb",
+    "english": "When it actually comes down to it, once you face it",
+    "nuance": "Highlights the gap between imagining or planning something beforehand and actually experiencing or doing it in real life",
+    "sentences": [
+      {
+        "ko": "회의 전엔 부담이 컸는데 막상 시작하고 나니까 분위기가 아주 부드러웠어요.",
+        "en": "I felt a lot of pressure beforehand, but once the meeting actually got underway, the mood was very relaxed.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "주말에 쉬면 이것저것 하려고 했는데 막상 토요일 되니까 아무것도 하기 싫네.",
+        "en": "I planned to get all kinds of things done on my day off, yet once Saturday actually arrived I didn't want to do a thing.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "이론적으로는 간단해 보이지만 막상 현장에 적용하면 예상치 못한 변수가 생깁니다.",
+        "en": "It looks simple in theory, but when actually deployed in the field, unexpected variables arise.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-048",
+    "korean": "정작",
+    "pos": "Adverb",
+    "english": "When it really matters, ironically the main thing/person",
+    "nuance": "Draws sharp ironic contrast between surrounding fuss or side details and the core thing/person that got overlooked or stayed surprisingly calm",
+    "sentences": [
+      {
+        "ko": "부수적인 자료는 잔뜩 준비했는데 정작 핵심 결론이 빠져 있었어요.",
+        "en": "They prepared heaps of supporting slides, yet the actual core conclusion was missing.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "주변에서 난리던데 정작 본인은 별로 신경도 안 쓰고 태연하더라.",
+        "en": "Everyone around him was making a fuss, while ironically he himself stayed totally unfazed.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "홍보에 큰 비용을 들였으나 정작 구매 전환으로 이어지지 못했습니다.",
+        "en": "We spent heavily on promotion, yet it failed to convert into actual purchases.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-049",
+    "korean": "마침",
+    "pos": "Adverb",
+    "english": "Just in time, coincidentally, as luck would have it",
+    "nuance": "Signals fortunate or timely alignment—the pleasant opposite of 하필; great for smooth social openings ('I was just thinking of calling you')",
+    "sentences": [
+      {
+        "ko": "마침 잘 오셨어요, 지금 막 다음 분기 예산안을 검토하려던 참이었거든요.",
+        "en": "You arrived just in time—we were just about to review next quarter's budget proposal.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "마침 나도 이번 주에 연락하려고 했는데 먼저 전화해 줘서 반갑네.",
+        "en": "As luck would have it, I was planning to reach out this week too, so it's great to hear from you.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "마침 본사 임원진이 서울을 방문하는 일정과 겹쳐 대면 미팅이 가능해졌습니다.",
+        "en": "Fortuitously, it coincided with headquarters executives visiting Seoul, making an in-person meeting possible.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-050",
+    "korean": "하필",
+    "pos": "Adverb",
+    "english": "Of all things/times/people",
+    "nuance": "Expresses wry annoyance at comically bad timing or unlucky coincidence; the exact opposite of 마침",
+    "sentences": [
+      {
+        "ko": "하필 중요한 클라이언트 발표 날 아침에 엘리베이터 점검이 겹쳤어요.",
+        "en": "Of all days, elevator maintenance had to overlap with the morning of a major client presentation.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "모처럼 골프 잡았는데 하필 그날만 비 예보가 떠 있더라.",
+        "en": "We finally booked a round of golf, and of all days that's the only one with rain in the forecast.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "하필 성수기 직전에 물류 시스템 업데이트가 지연되어 차질이 빚어졌습니다.",
+        "en": "Right before peak season of all times, the logistics system update was delayed, causing disruption.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-051",
+    "korean": "은근히",
+    "pos": "Adverb",
+    "english": "Subtly, quietly, more than you'd expect",
+    "nuance": "Describes something not flashy on the surface that turns out to be quietly impactful, demanding, charming, or persistent",
+    "sentences": [
+      {
+        "ko": "단순해 보이는 업무인데 막상 해 보면 은근히 손이 많이 가요.",
+        "en": "It looks like a simple task, but once you get into it, it quietly takes a lot of effort.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "저 골목 안쪽 카페가 겉보기엔 평범한데 은근히 커피 맛이 깊어.",
+        "en": "That cafe tucked down the alley looks ordinary outside, but its coffee is subtly really rich.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "겉으로 드러나지 않는 규제 변화가 업계 전반에 은근히 큰 부담으로 작용합니다.",
+        "en": "Unassuming regulatory shifts quietly place a heavy burden across the entire industry.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-052",
+    "korean": "의외로",
+    "pos": "Adverb",
+    "english": "Surprisingly, unexpectedly",
+    "nuance": "Highlights an outcome that contradicts prior assumptions; slightly more analytical and composed than 깜짝 놀랄 정도로",
+    "sentences": [
+      {
+        "ko": "까다로울 줄 알았던 계약 조건이 의외로 수월하게 합의됐어요.",
+        "en": "The contract terms we expected to be tricky were surprisingly agreed upon smoothly.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "그 사람 겉으론 무뚝뚝해 보이는데 같이 얘기해 보면 의외로 유머 감각이 있어.",
+        "en": "He comes across blunt at first glance, but once you talk to him he's surprisingly witty.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "비수기임에도 불구하고 이번 달 신규 문의가 의외로 견조한 흐름을 보였습니다.",
+        "en": "Despite being the off-season, new inquiries this month held unexpectedly steady.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-053",
+    "korean": "왠지",
+    "pos": "Adverb",
+    "english": "Somehow, for some reason, I get the feeling that",
+    "nuance": "Softens an intuition, gut feeling, or unverified hunch without sounding overly dogmatic; shortened from 왜인지",
+    "sentences": [
+      {
+        "ko": "이번 제안서는 왠지 모르게 임원진 반응이 좋을 것 같은 예감이 들어요.",
+        "en": "For some reason, I have a gut feeling this proposal will go over well with the executives.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "오늘따라 바람이 선선해서 왠지 한강 변을 좀 걷고 싶어지네.",
+        "en": "With the breeze this crisp today, I somehow feel like taking a walk along the Han River.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "수치상 문제는 없으나 왠지 현장 분위기가 예전과 다소 다르게 느껴집니다.",
+        "en": "There is no issue on paper, yet somehow the atmosphere on the floor feels slightly different from before.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-054",
+    "korean": "굳이",
+    "pos": "Adverb",
+    "english": "Going out of one's way to, unnecessarily",
+    "nuance": "Questions whether extra trouble or formality is truly worth it—frequently used in polite declines ('you don't need to go out of your way') or pragmatic pushback",
+    "sentences": [
+      {
+        "ko": "멀리까지 굳이 오실 필요 없고, 이번 미팅은 화상으로 간단히 진행하죠.",
+        "en": "There's no need to come all this way—let's just hold this meeting briefly over video.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "지금 쓰는 차도 멀쩡한데 굳이 무리해서 새 차로 바꿀 이유가 있을까?",
+        "en": "My current car runs completely fine, so is there really any need to stretch for a new one?",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "이미 검증된 절차를 굳이 복잡하게 변경할 실익은 크지 않습니다.",
+        "en": "There is little practical benefit in unnecessarily complicating an already proven process.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-055",
+    "korean": "기왕이면",
+    "pos": "Adverb",
+    "english": "While we're at it, if we're going to do it anyway",
+    "nuance": "Pragmatic perfectionism—suggests upgrading to the better choice since time, effort, or money is already being spent; synonymous with 이왕이면",
+    "sentences": [
+      {
+        "ko": "기왕이면 해외 파트너사 임원도 참석하는 자리니 통역사를 제대로 모시죠.",
+        "en": "Since overseas partner executives are attending anyway, let's bring in a top-notch interpreter.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "기왕이면 경치 좋은 창가 자리로 예약해서 천천히 식사하자.",
+        "en": "If we're going out anyway, let's book a window table with a nice view and take our time over dinner.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "기왕이면 이번 시스템 개편 때 보안 모듈까지 한꺼번에 고도화하는 편이 효율적입니다.",
+        "en": "While we are overhauling the system anyway, upgrading the security module at the same time is more efficient.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-056",
+    "korean": "혹시",
+    "pos": "Adverb",
+    "english": "By any chance, perhaps, just in case",
+    "nuance": "Indispensable Korean politeness cushion placed at the start of questions or requests so the listener feels zero pressure to say yes",
+    "sentences": [
+      {
+        "ko": "혹시 목요일 오후에 잠깐 시간 되시면 초안 검토 좀 부탁드려도 될까요?",
+        "en": "By any chance, if you have a quick moment Thursday afternoon, could I ask you to look over the draft?",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "혹시 서촌 쪽에 조용하게 얘기 나눌 만한 찻집 아는 데 있어?",
+        "en": "By any chance, do you know a quiet teahouse around Seochon where we can talk?",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "혹시 계약서 초안 중 수정이 필요한 조항이 있으시면 언제든 말씀해 주십시오.",
+        "en": "If by any chance any clause in the draft contract requires revision, please let us know at any time.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-057",
+    "korean": "어쩌면",
+    "pos": "Adverb",
+    "english": "Perhaps, maybe, it's possible that",
+    "nuance": "Reflective, slightly more thoughtful 'maybe' than 아마—used when floating a nuanced hypothesis, silver lining, or gentle possibility",
+    "sentences": [
+      {
+        "ko": "어쩌면 이번 조직 개편이 장기적으로는 팀에 더 좋은 기회가 될 수도 있어요.",
+        "en": "Perhaps this reorganization could turn into an even better opportunity for the team in the long run.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "어쩌면 우리가 너무 완벽하게 준비하려다 타이밍을 놓친 건지도 몰라.",
+        "en": "Maybe we missed the timing because we tried too hard to get everything perfect.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "어쩌면 하반기 금리 인하 시점이 시장 예상보다 앞당겨질 가능성이 있습니다.",
+        "en": "It is possible that the second-half rate cut could arrive sooner than the market expects.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-058",
+    "korean": "만에 하나",
+    "pos": "Expression",
+    "english": "On the off chance, in the unlikely event (one in ten thousand)",
+    "nuance": "Emphasizes extreme caution and contingency planning for a very low-probability, high-impact risk; staples of legal and executive talk",
+    "sentences": [
+      {
+        "ko": "만에 하나 일정이 밀릴 경우에 대비해서 예비 플랜도 같이 짜 뒀어요.",
+        "en": "Just on the off chance the schedule slips, we put together a backup plan as well.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "만에 하나 비행기가 지연될 수도 있으니 공항엔 여유 있게 출발하자.",
+        "en": "In the unlikely event there's a flight issue or holdup, let's leave for the airport with plenty of buffer.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "만에 하나 공급망 차질이 발생할 경우를 대비해 복수 거래처를 확보해 두었습니다.",
+        "en": "To prepare for the unlikely event of a supply-chain disruption, we secured multiple vendors.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-059",
+    "korean": "설마",
+    "pos": "Adverb",
+    "english": "Surely not, no way, don't tell me",
+    "nuance": "Expresses strong disbelief or hopeful denial when confronting an unlikely or unwelcome possibility",
+    "sentences": [
+      {
+        "ko": "설마 최종 서명 하루 전에 상대측이 조건을 번복하진 않겠죠?",
+        "en": "Surely the other side wouldn't walk back the terms one day before final signing, right?",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "설마 오늘 저녁 모임 잊어버리고 아직도 사무실에 있는 건 아니지?",
+        "en": "Don't tell me you forgot about tonight's dinner and are still sitting at the office?",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "설마 하는 안일한 생각보다는 최악의 시나리오까지 점검하는 것이 안전합니다.",
+        "en": "Rather than assuming 'it could never happen,' it is safer to test even the worst-case scenario.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-060",
+    "korean": "설령",
+    "pos": "Adverb",
+    "english": "Even if, granting that",
+    "nuance": "Elevated hypothetical concession marker paired with -더라도 or -다 해도; shows composure and resolve when addressing worst-case objections",
+    "sentences": [
+      {
+        "ko": "설령 초기 수익이 기대에 못 미치더라도 브랜드 인지도 측면에서 가치가 있어요.",
+        "en": "Even if early revenue falls short of expectations, it still has value in terms of brand recognition.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "설령 결과가 조금 아쉽더라도 후회 없이 해 봤으면 그걸로 된 거야.",
+        "en": "Even if the outcome is a bit disappointing, if you gave it an honest shot with no regrets, that's enough.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "설령 일부 변수가 발생하더라도 핵심 납기 일정에는 차질이 없을 것입니다.",
+        "en": "Even if a few variables arise, there will be no disruption to our core delivery timeline.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-061",
+    "korean": "비록",
+    "pos": "Adverb",
+    "english": "Although, even though",
+    "nuance": "Refined factual concession marker paired with -지만 or -더라도; acknowledges a real limitation gracefully before highlighting a redeeming strength",
+    "sentences": [
+      {
+        "ko": "비록 규모는 작은 프로젝트지만 향후 대형 수주로 이어질 중요한 발판이에요.",
+        "en": "Although it's a modest-scale project, it's an important stepping stone toward larger deals ahead.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "비록 자주 만나진 못해도 마음은 늘 가까이 있는 친구들이 제일 고맙지.",
+        "en": "Even though we can't meet often, friends who always stay close at heart are the ones I'm most grateful for.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "비록 출발은 다소 늦었으나 기술 완성도만큼은 경쟁사보다 앞서 있습니다.",
+        "en": "Although we started somewhat later, in terms of technical maturity we are ahead of competitors.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-062",
+    "korean": "섣불리",
+    "pos": "Adverb",
+    "english": "Hastily, prematurely, rashly",
+    "nuance": "Cautions against jumping to conclusions, making promises, or acting before enough facts are in; classic measured wisdom in adult Korean",
+    "sentences": [
+      {
+        "ko": "법률 검토가 끝나기 전에는 섣불리 합의 가능성을 언급하지 않는 게 좋아요.",
+        "en": "Before legal review wraps up, it's best not to prematurely hint at a possible settlement.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "남의 사정은 다 모르는 거니까 섣불리 판단하지 말자.",
+        "en": "We never know someone else's full story, so let's not jump to hasty judgments.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "변동성이 큰 장세에서는 섣불리 포지션을 변경하기보다 관망하는 것이 원칙입니다.",
+        "en": "In a volatile market, our principle is to wait and observe rather than hastily shifting positions.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-063",
+    "korean": "무턱대고",
+    "pos": "Adverb",
+    "english": "Blindly, recklessly, without thinking it through",
+    "nuance": "Critiques rushing into action or spending without a plan, data, or due diligence; stronger and more vivid than 섣불리",
+    "sentences": [
+      {
+        "ko": "시장 조사도 없이 무턱대고 매장 수부터 늘리면 고정비만 감당하기 어려워져요.",
+        "en": "Blindly expanding store count without market research will only leave us struggling under fixed costs.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "유행한다고 무턱대고 따라 샀다가 한두 번 쓰고 방치한 물건이 한둘이 아니야.",
+        "en": "I can't count how many things I blindly bought just because they were trending, only to leave them gathering dust.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "근거 없는 낙관론에 기대어 무턱대고 예산을 집행할 수는 없습니다.",
+        "en": "We cannot blindly deploy capital on the back of unfounded optimism.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-064",
+    "korean": "우선",
+    "pos": "Adverb",
+    "english": "First of all, for starters, primarily",
+    "nuance": "Clean, composed way to establish order and priority in meetings, speeches, or problem-solving; feels more structured than 일단",
+    "sentences": [
+      {
+        "ko": "우선 오늘 바쁘신 와중에 참석해 주신 모든 분들께 감사드려요.",
+        "en": "First of all, thank you to everyone who made time to join today amid your busy schedules.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "배고프니까 우선 가볍게 에피타이저부터 시켜 놓고 얘기하자.",
+        "en": "Since we're hungry, let's first order some light appetizers and talk.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "우선 현재까지 집계된 3분기 매출 현황부터 간략히 보고드리겠습니다.",
+        "en": "First of all, I will briefly report the Q3 revenue figures compiled to date.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-065",
+    "korean": "일단",
+    "pos": "Adverb",
+    "english": "For now, first off, tentatively",
+    "nuance": "Pragmatic, flexible 'for the time being' marker—lets you take a practical first step while keeping room to adjust later",
+    "sentences": [
+      {
+        "ko": "세부 디자인은 나중에 다듬더라도 일단 전체 흐름부터 확정해 두죠.",
+        "en": "Even if we polish the visual details later, let's lock in the overall flow for now.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "일단 만나서 얼굴 보고 저녁 먹으면서 천천히 정해 보자.",
+        "en": "First let's meet up, catch up over dinner, and take our time deciding.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "일단 이번 달까지는 현행 운영 체제를 유지하면서 추이를 지켜보겠습니다.",
+        "en": "For now, we will maintain the current operating structure through this month and monitor trends.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-066",
+    "korean": "결국",
+    "pos": "Adverb",
+    "english": "In the end, ultimately, after all",
+    "nuance": "Signals the final outcome after a long process, debate, or struggle—often carries a tone of earned realism or inevitability",
+    "sentences": [
+      {
+        "ko": "여러 대안을 검토했지만 결국 처음에 논의했던 원안으로 돌아왔어요.",
+        "en": "We weighed several alternatives, but in the end we circled back to the original plan we first discussed.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "이래저래 고민하더니 결국 작년에 눈여겨봤던 그 아파트로 계약했더라.",
+        "en": "After going back and forth on it, he ultimately signed on that apartment he'd been eyeing last year.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "단기 가격 경쟁을 넘어 결국 승부를 가르는 것은 품질에 대한 신뢰입니다.",
+        "en": "Beyond short-term price competition, what ultimately decides the outcome is trust in quality.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-067",
+    "korean": "결과적으로",
+    "pos": "Adverb",
+    "english": "Consequently, as a result, in the outcome",
+    "nuance": "Analytical, executive-friendly phrasing that evaluates an action strictly by its net real-world effect rather than its original intent",
+    "sentences": [
+      {
+        "ko": "초반엔 반대가 많았지만 결과적으로는 그 결정이 회사를 살린 셈이에요.",
+        "en": "There was plenty of pushback early on, yet as a result that decision essentially saved the company.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "무리해서 일정을 줄였더니 결과적으로 수정 작업만 두 배로 늘었어.",
+        "en": "Squeezing the timeline ended up doubling the revision work as a result.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "불필요한 공정을 통합하면서 결과적으로 연간 운영비가 15퍼센트 절감되었습니다.",
+        "en": "By consolidating redundant steps, annual operating expenses fell by 15 percent as a result.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-068",
+    "korean": "애초에",
+    "pos": "Adverb",
+    "english": "From the very beginning, in the first place",
+    "nuance": "Points back to the original premise or flawed starting point—often used when diagnosing why something was bound to succeed or fail",
+    "sentences": [
+      {
+        "ko": "애초에 목표 일정을 너무 타이트하게 잡은 게 무리였어요.",
+        "en": "Setting the target timeline that tight in the first place was unrealistic.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "애초에 큰 기대를 안 하고 갔더니 오히려 공연이 훨씬 재밌게 느껴졌어.",
+        "en": "Because I went in without high expectations from the start, the show actually felt way more enjoyable.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "저희는 애초에 단기 차익이 아니라 중장기 파트너십을 염두에 두고 접근했습니다.",
+        "en": "From the very outset, we approached this with a mid-to-long-term partnership in mind, not short-term gains.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-069",
+    "korean": "원래",
+    "pos": "Adverb",
+    "english": "Originally, by nature, normally",
+    "nuance": "Everyday baseline marker explaining how someone or something is inherently wired, or what the initial plan was before things changed",
+    "sentences": [
+      {
+        "ko": "이 부서는 원래 연말마다 정산 업무가 몰려서 야근이 잦아요.",
+        "en": "This division normally gets swamped with year-end closing work, so late nights are common.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "그 집은 원래 단골 위주로 장사하던 곳이라 홍보를 거의 안 해.",
+        "en": "That place originally built its business on regulars, so they barely advertise at all.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "원래 계획대로라면 다음 달 초에 착공식이 진행될 예정이었습니다.",
+        "en": "Under the original plan, the groundbreaking ceremony was scheduled for early next month.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-070",
+    "korean": "어영부영",
+    "pos": "Adverb",
+    "english": "Aimlessly, half-heartedly, letting time slip by without decisive action",
+    "nuance": "Vivid native Korean mimetic adverb capturing the feeling of drifting indecisively while deadlines, seasons, or opportunities slip past",
+    "sentences": [
+      {
+        "ko": "방향을 명확히 안 정하고 어영부영 넘어가면 다음 달에 또 같은 문제가 터져요.",
+        "en": "If we brush past this without setting a clear direction, the exact same problem will blow up next month.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "건강검진 예약해야지 하면서 어영부영 미루다 보니 벌써 가을이네.",
+        "en": "Keeping telling myself to book a health checkup and stalling aimlessly, it's already autumn.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "시장 재편기에 어영부영 대응하면 핵심 점유율을 순식간에 잃게 됩니다.",
+        "en": "Responding indecisively during a market shake-up will cause us to lose core market share in no time.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-071",
+    "korean": "차츰",
+    "pos": "Adverb",
+    "english": "Gradually, little by little, steadily over time",
+    "nuance": "Warm, organic progression adverb—often used for recovery, adapting to a new role, easing tension, or steady improvement",
+    "sentences": [
+      {
+        "ko": "초반엔 낯설어하던 직원들도 새 업무 방식에 차츰 익숙해지고 있어요.",
+        "en": "Staff who found it unfamiliar at first are gradually getting comfortable with the new workflow.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "꾸준히 스트레칭하니까 굳어 있던 어깨가 차츰 풀리는 게 느껴져.",
+        "en": "Stretching consistently, I can feel my stiff shoulders gradually loosening up.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "공급망 병목 현상이 해소되면서 생산성도 차츰 정상 궤도에 오르고 있습니다.",
+        "en": "As supply-chain bottlenecks ease, productivity is steadily getting back on track.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-072",
+    "korean": "모처럼",
+    "pos": "Adverb",
+    "english": "For once, after a long time, on a rare occasion",
+    "nuance": "Carries warmth and appreciation for a hard-won or rare chance to relax, gather, or enjoy something nice",
+    "sentences": [
+      {
+        "ko": "모처럼 전 부서가 한자리에 모였으니 오늘은 업무 얘기 말고 편하게 식사하죠.",
+        "en": "Since every department is gathered together for once, let's skip work talk and enjoy dinner.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "모처럼 평일에 연차 냈는데 조용한 교외 카페에나 다녀올까 해.",
+        "en": "I took a rare weekday off, so I'm thinking of driving out to a quiet countryside cafe.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "모처럼 귀한 시간을 내어 방문해 주신 파트너사 대표님께 깊이 감사드립니다.",
+        "en": "We deeply appreciate the partner CEO making this rare, valuable time to visit us.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-073",
+    "korean": "얼추",
+    "pos": "Adverb",
+    "english": "Roughly, approximately, pretty much",
+    "nuance": "Natural, colloquial adult adverb signaling that an estimate is close enough or a task is nearly wrapped up without being pedantic",
+    "sentences": [
+      {
+        "ko": "내일 보고할 자료는 얼추 마무리됐고, 숫자 검수만 한 번 더 하면 돼요.",
+        "en": "The deck for tomorrow's briefing is pretty much done—I just need one more pass on the numbers.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "이사 짐은 얼추 정리했는데 아직 책장 배치 때문에 고민 중이야.",
+        "en": "I've roughly unpacked from the move, though I'm still deciding where to put the bookshelves.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "양측 주요 조건에 대한 조율은 얼추 윤곽이 잡힌 상태입니다.",
+        "en": "Alignment on the major terms between both parties has roughly taken shape.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-074",
+    "korean": "딱히",
+    "pos": "Adverb",
+    "english": "Not particularly, nothing specific",
+    "nuance": "Relaxed negative qualifier (always paired with negation) used to sound easygoing, low-maintenance, or non-committal",
+    "sentences": [
+      {
+        "ko": "일정에 딱히 무리가 있는 건 아니고, 검토 시간만 하루 더 주시면 감사해요.",
+        "en": "There's nothing particularly wrong with the schedule—I'd just appreciate one extra day for review.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "오늘 저녁은 딱히 당기는 메뉴가 없네, 네가 먹고 싶은 걸로 정해.",
+        "en": "I'm not craving anything specific for dinner tonight—you pick whatever you feel like.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "현시점에서 계약을 보류해야 할 만한 중대한 결격 사유는 딱히 없습니다.",
+        "en": "At this point, there is no particular disqualifying reason to hold off on the contract.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-075",
+    "korean": "영",
+    "pos": "Adverb",
+    "english": "Not at all, just doesn't feel right",
+    "nuance": "Distinctively native Korean negative intensifier expressing a nagging sense that something feels off, underwhelming, or unconvincing; always pairs with negative predicates",
+    "sentences": [
+      {
+        "ko": "새로 바뀐 보고 양식이 보기엔 화려한데 실무에 쓰기엔 영 불편해요.",
+        "en": "The new reporting template looks flashy, but it's just not practical at all for daily work.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "어제 늦게까지 야식을 먹었더니 오늘 아침엔 속이 영 개운하지 않네.",
+        "en": "I ate a late snack last night, and this morning my stomach just doesn't feel right at all.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "제시된 수익 모델은 현 시장 여건을 고려할 때 영 설득력이 떨어집니다.",
+        "en": "Given current market conditions, the proposed revenue model is simply not convincing at all.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-076",
+    "korean": "워낙",
+    "pos": "Adverb",
+    "english": "So (inherently), exceptionally, by nature",
+    "nuance": "Explains a result by pointing to a strong, well-known underlying quality or reputation; far more natural and nuanced than 너무",
+    "sentences": [
+      {
+        "ko": "이 변호사님이 워낙 꼼꼼하셔서 계약서 검토는 믿고 맡길 수 있어요.",
+        "en": "Attorney Lee is so thorough by nature that we can trust him completely with contract review.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "그 집은 워낙 재료가 신선해서 간단한 무침 하나도 맛이 남달라.",
+        "en": "Their ingredients are inherently so fresh that even a simple seasoned side dish tastes extraordinary.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "해당 분야의 진입 장벽이 워낙 높아 단기간에 경쟁사가 진입하기 어렵습니다.",
+        "en": "Because the barrier to entry in this sector is inherently so high, competitors cannot easily enter in the short term.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-077",
+    "korean": "제법",
+    "pos": "Adverb",
+    "english": "Quite, fairly, surprisingly well",
+    "nuance": "Mature, appreciative adverb noting that something turned out noticeably better, larger, or more impressive than casually expected",
+    "sentences": [
+      {
+        "ko": "신규 입사자인데도 발표를 제법 차분하고 논리적으로 잘하더라고요.",
+        "en": "Even as a new hire, she delivered the presentation quite calmly and logically.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "아침저녁으로는 바람이 제법 쌀쌀해져서 이제 가벼운 재킷을 챙겨야겠어.",
+        "en": "The breeze has turned fairly brisk mornings and evenings, so I should start carrying a light jacket.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "시범 운영 기간임에도 불구하고 고객 재방문율이 제법 높게 나타났습니다.",
+        "en": "Even during the pilot phase, the customer return rate came in quite high.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-078",
+    "korean": "도무지",
+    "pos": "Adverb",
+    "english": "Not at all, simply cannot, utterly",
+    "nuance": "Strong negative adverb expressing genuine inability or bafflement despite trying; always followed by a negative verb or adjective",
+    "sentences": [
+      {
+        "ko": "세 번이나 확인했는데도 이 숫자가 어디서 어긋났는지 도무지 모르겠어요.",
+        "en": "I've checked it three times and I simply cannot figure out where this number went off.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "요즘은 밤에 잠이 도무지 깊게 안 들어서 낮에 자꾸 피곤하네.",
+        "en": "Lately I just can't seem to fall into a deep sleep at night, so I keep feeling tired during the day.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "현재 조건으로는 수익성 확보가 도무지 어렵다는 것이 내부 결론입니다.",
+        "en": "Our internal conclusion is that securing profitability under the current terms is simply impossible.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-079",
+    "korean": "도대체",
+    "pos": "Adverb",
+    "english": "On earth, in the world, what/why ever",
+    "nuance": "Adds exasperation, disbelief, or blunt insistence inside a question when something makes no sense or tests your patience",
+    "sentences": [
+      {
+        "ko": "결재가 왜 일주일째 멈춰 있는지 도대체 이유를 알 수가 없어요.",
+        "en": "I have no idea on earth why the approval has been sitting stalled for a full week.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "이 동네 주차비는 도대체 왜 갈수록 이렇게 비싸지는 거야?",
+        "en": "Why in the world does parking in this neighborhood keep getting more expensive?",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "사전 승인 없이 변경된 예산이 도대체 어떤 경로로 집행된 것입니까?",
+        "en": "Through what channel on earth was this unapproved budget revision executed?",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "connectors-080",
+    "korean": "문득",
+    "pos": "Adverb",
+    "english": "Suddenly, out of the blue (a quiet realization or memory)",
+    "nuance": "Poetic yet everyday adult adverb for a thought, memory, or insight gently surfacing unannounced—softer and more reflective than 갑자기",
+    "sentences": [
+      {
+        "ko": "보고서를 정리하다가 문득 작년에 고객사가 했던 조언이 떠올랐어요.",
+        "en": "While wrapping up the report, a piece of advice our client gave last year suddenly crossed my mind.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "남산 쪽을 바라보며 커피 마시다가 문득 예전 직장 동료들 생각이 나더라.",
+        "en": "Drinking coffee while looking toward Namsan, I suddenly found myself thinking of my old colleagues.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "현장을 둘러보던 중 문득 우리가 고객의 기본적인 불편을 놓치고 있다는 생각이 들었습니다.",
+        "en": "While walking the site, it suddenly struck me that we had been overlooking a basic customer inconvenience.",
+        "context": "Business / Formal (-습니다)"
+      }
+    ]
+  }
+]

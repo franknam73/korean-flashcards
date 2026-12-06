@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)" />
+  <title>Seoul Vocab — Korean Vocabulary Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <button type="button" id="brand-home-btn" class="brand-btn" aria-label="Return to categories home">
+        <span class="brand-mark" aria-hidden="true">가</span>
+        <span class="brand-text">
+          <span class="brand-title">Seoul Vocab</span>
+          <span class="brand-sub">한국어 어휘</span>
+        </span>
+      </button>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          id="tts-speed-btn"
+          class="header-pill-btn"
+          aria-label="Toggle Korean speech speed"
+          title="Toggle Korean TTS playback speed (1.0x / 0.8x)"
+        >
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+          </svg>
+          <span id="tts-speed-label">1.0x</span>
+        </button>
+
+        <button
+          type="button"
+          id="export-btn"
+          class="header-btn"
+          aria-label="Export progress as JSON"
+          title="Export Progress (.json)"
+        >
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span class="btn-label-desktop">Export</span>
+        </button>
+
+        <button
+          type="button"
+          id="import-btn"
+          class="header-btn"
+          aria-label="Import progress from JSON"
+          title="Import Progress (.json)"
+        >
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="17 8 12 3 7 8"></polyline>
+            <line x1="12" y1="3" x2="12" y2="15"></line>
+          </svg>
+          <span class="btn-label-desktop">Import</span>
+        </button>
+        <input type="file" id="import-file-input" accept=".json,application/json" hidden />
+
+        <button
+          type="button"
+          id="theme-toggle-btn"
+          class="header-icon-btn"
+          aria-label="Toggle dark and light mode"
+          title="Toggle Dark / Light Mode"
+        >
+          <svg id="theme-icon-sun" class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg id="theme-icon-moon" class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <!-- HOME VIEW -->
+    <section id="home-view" class="view">
+      <div class="hero-card">
+        <div class="hero-copy">
+          <h1 class="hero-title">Everyday Korean for Seoul Life</h1>
+          <p class="hero-subtitle">Practical vocabulary, nuance, and real adult conversations — structured in 20-word sets.</p>
+        </div>
+        <div class="hero-stats" id="overall-stats">
+          <div class="hero-stat-row">
+            <span class="hero-stat-label">Overall Mastery</span>
+            <span class="hero-stat-value" id="overall-mastery-text">0 / 0 mastered</span>
+          </div>
+          <div class="progress-track progress-track-lg" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="overall-progress-track">
+            <div class="progress-fill" id="overall-progress-fill" style="width: 0%;"></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="category-grid" class="category-grid" aria-live="polite"></div>
+    </section>
+
+    <!-- STUDY VIEW -->
+    <section id="study-view" class="view hidden">
+      <div class="study-header">
+        <button type="button" id="back-home-btn" class="back-btn">
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+          <span>Categories</span>
+        </button>
+
+        <div class="study-title-block">
+          <div class="study-title-row">
+            <span id="study-cat-icon" class="study-cat-icon" aria-hidden="true"></span>
+            <h1 id="study-cat-en" class="study-cat-en"></h1>
+            <span id="study-cat-ko" class="study-cat-ko"></span>
+          </div>
+          <div class="study-mastery-inline">
+            <span id="study-cat-progress-text">0 / 80 mastered</span>
+            <div class="progress-track progress-track-sm">
+              <div class="progress-fill" id="study-cat-progress-fill" style="width: 0%;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 20-Word Sub-Decks -->
+      <div class="subdeck-bar" id="subdeck-bar" role="tablist" aria-label="20-word sub-decks"></div>
+
+      <!-- Mode & Filter Controls -->
+      <div class="study-toolbar">
+        <div class="segmented-control" role="tablist" aria-label="Study mode">
+          <button type="button" id="mode-flashcards-btn" class="segment-btn active" role="tab" aria-selected="true">
+            Flashcards
+          </button>
+          <button type="button" id="mode-list-btn" class="segment-btn" role="tab" aria-selected="false">
+            Vocabulary List
+          </button>
+        </div>
+
+        <div class="toolbar-right">
+          <div class="search-wrap hidden" id="list-search-wrap">
+            <svg class="search-icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              type="search"
+              id="vocab-search-input"
+              class="search-input"
+              placeholder="Search Korean, English, or sentences..."
+              autocomplete="off"
+              spellcheck="false"
+            />
+            <button type="button" id="search-clear-btn" class="search-clear-btn hidden" aria-label="Clear search">&times;</button>
+          </div>
+
+          <button type="button" id="shuffle-btn" class="filter-chip" aria-pressed="false" title="Shuffle current set">
+            <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="16 3 21 3 21 8"></polyline>
+              <line x1="4" y1="20" x2="21" y2="3"></line>
+              <polyline points="21 16 21 21 16 21"></polyline>
+              <line x1="15" y1="15" x2="21" y2="21"></line>
+              <line x1="4" y1="4" x2="9" y2="9"></line>
+            </svg>
+            <span>Shuffle</span>
+          </button>
+
+          <label class="filter-chip toggle-chip" for="hide-mastered-checkbox">
+            <input type="checkbox" id="hide-mastered-checkbox" />
+            <span>Hide Mastered</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- FLASHCARD MODE -->
+      <div id="flashcard-mode" class="study-panel">
+        <div class="deck-status-row">
+          <span id="card-counter" class="deck-counter">1 / 20</span>
+          <div class="progress-track progress-track-xs deck-mini-track">
+            <div class="progress-fill" id="card-position-fill" style="width: 5%;"></div>
+          </div>
+          <span id="subdeck-mastered-badge" class="deck-mastered-pill">0 / 20 mastered</span>
+        </div>
+
+        <div id="flashcard-stage" class="flashcard-stage">
+          <div id="flashcard" class="flashcard" tabindex="0" role="button" aria-label="Flashcard. Press Space or tap to flip.">
+            <div class="flashcard-inner">
+              <!-- FRONT FACE -->
+              <div class="flashcard-face flashcard-front">
+                <div class="card-top-bar">
+                  <div class="card-meta-badges">
+                    <span id="fc-front-id" class="id-badge"></span>
+                    <span id="fc-front-pos" class="pos-badge"></span>
+                  </div>
+                  <button type="button" id="fc-front-master-btn" class="master-toggle-btn" aria-label="Toggle mastered">
+                    <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                    <span class="master-btn-text">Mastered</span>
+                  </button>
+                </div>
+
+                <div class="card-front-body">
+                  <div id="fc-front-korean" class="fc-korean-word"></div>
+                  <button type="button" id="fc-front-audio-btn" class="audio-btn audio-btn-lg" aria-label="Pronounce Korean word">
+                    <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                      <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                      <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+                    </svg>
+                    <span>Listen</span>
+                  </button>
+                </div>
+
+                <div class="card-flip-hint">Tap card or press <kbd>Space</kbd> to see meaning &amp; examples</div>
+              </div>
+
+              <!-- BACK FACE -->
+              <div class="flashcard-face flashcard-back">
+                <div class="card-top-bar">
+                  <div class="card-back-head">
+                    <span id="fc-back-korean" class="fc-back-korean"></span>
+                    <span id="fc-back-pos" class="pos-badge"></span>
+                    <button type="button" id="fc-back-audio-btn" class="audio-btn audio-btn-icon" aria-label="Pronounce Korean word">
+                      <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                        <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                      </svg>
+                    </button>
+                  </div>
+                  <button type="button" id="fc-back-master-btn" class="master-toggle-btn" aria-label="Toggle mastered">
+                    <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                    <span class="master-btn-text">Mastered</span>
+                  </button>
+                </div>
+
+                <div class="card-back-body">
+                  <div class="meaning-block">
+                    <div id="fc-back-english" class="fc-english"></div>
+                    <p id="fc-back-nuance" class="fc-nuance"></p>
+                  </div>
+
+                  <div class="sentences-heading">Example Sentences</div>
+                  <div id="fc-back-sentences" class="sentences-list"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Flashcard Empty State -->
+        <div id="flashcard-empty" class="empty-state hidden">
+          <div class="empty-icon" aria-hidden="true">🎉</div>
+          <h2 class="empty-title">All words mastered in this set!</h2>
+          <p class="empty-desc">Uncheck "Hide Mastered" to review them again, or pick another 20-word set above.</p>
+          <button type="button" id="fc-show-all-btn" class="primary-btn">Show Mastered Words</button>
+        </div>
+
+        <!-- Flashcard Navigation Controls -->
+        <div id="flashcard-controls" class="flashcard-controls">
+          <button type="button" id="prev-card-btn" class="nav-btn" aria-label="Previous card">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+            <span>Prev</span>
+          </button>
+
+          <button type="button" id="flip-card-btn" class="nav-btn nav-btn-accent">
+            Flip Card
+          </button>
+
+          <button type="button" id="controls-master-btn" class="nav-btn nav-btn-master" aria-label="Toggle mastered">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <span id="controls-master-label">Master</span>
+          </button>
+
+          <button type="button" id="next-card-btn" class="nav-btn" aria-label="Next card">
+            <span>Next</span>
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+
+        <div class="shortcuts-legend" aria-hidden="true">
+          <span><kbd>←</kbd> <kbd>→</kbd> Navigate</span>
+          <span><kbd>Space</kbd> Flip</span>
+          <span><kbd>S</kbd> Speak word</span>
+          <span><kbd>M</kbd> Mastered</span>
+        </div>
+      </div>
+
+      <!-- VOCABULARY LIST MODE -->
+      <div id="list-mode" class="study-panel hidden">
+        <div class="list-meta-bar">
+          <span id="list-count-label" class="list-count-label">Showing 20 words</span>
+        </div>
+        <div id="vocab-list-container" class="vocab-list"></div>
+        <div id="list-empty" class="empty-state hidden">
+          <div class="empty-icon" aria-hidden="true">🔍</div>
+          <h2 id="list-empty-title" class="empty-title">No matching words</h2>
+          <p id="list-empty-desc" class="empty-desc">Try clearing your search or showing mastered words.</p>
+          <button type="button" id="list-reset-filters-btn" class="primary-btn">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Import Progress Modal -->
+  <div id="import-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="import-modal-title">
+    <div class="modal-card">
+      <h2 id="import-modal-title" class="modal-title">Import Progress</h2>
+      <p id="import-modal-summary" class="modal-body"></p>
+      <div class="modal-actions">
+        <button type="button" id="import-merge-btn" class="primary-btn">Merge with Current</button>
+        <button type="button" id="import-replace-btn" class="secondary-btn">Replace Existing</button>
+        <button type="button" id="import-cancel-btn" class="ghost-btn">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

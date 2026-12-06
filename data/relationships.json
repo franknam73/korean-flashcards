@@ -1,0 +1,1922 @@
+[
+  {
+    "id": "relationships-001",
+    "korean": "인연",
+    "pos": "Noun",
+    "english": "Fateful connection, meaningful bond",
+    "nuance": "A relationship that feels meant to be, whether romantic, friendly, or professional",
+    "sentences": [
+      {
+        "ko": "한남동 와인 모임에서 이렇게 좋은 인연을 만나게 될 줄 몰랐어요.",
+        "en": "I never expected to make such a meaningful connection at a wine gathering in Hannam-dong.",
+        "context": "Social / Polite (-해요)"
+      },
+      {
+        "ko": "억지로 붙잡는다고 이어지는 게 아니라, 결국 남을 인연은 남더라.",
+        "en": "You can't force things to last; the connections meant to stay always do.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "이번 프로젝트를 계기로 귀사와 귀한 인연을 맺게 되어 뜻깊습니다.",
+        "en": "It is truly meaningful to build such a valuable relationship with your firm through this project.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-002",
+    "korean": "호감",
+    "pos": "Noun",
+    "english": "Favorable impression, attraction, liking",
+    "nuance": "Warm interest or positive inclination toward someone, often the first spark in adult dating",
+    "sentences": [
+      {
+        "ko": "대화가 자연스럽게 이어져서 처음부터 호감이 갔어요.",
+        "en": "The conversation flowed so naturally that I felt drawn to them right from the start.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "상대방이 나한테 호감이 있는지 없는지 대화해보면 대충 느껴지지 않아?",
+        "en": "Once you talk for a bit, can't you usually tell whether someone is interested in you or not?",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "차분하고 예의 바른 태도 덕분에 첫 미팅에서 고객사의 호감을 얻었습니다.",
+        "en": "Thanks to a calm and courteous manner, we won the client's favorable impression at the first meeting.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-003",
+    "korean": "첫인상",
+    "pos": "Noun",
+    "english": "First impression",
+    "nuance": "The immediate visual and interpersonal sense someone leaves on first meeting",
+    "sentences": [
+      {
+        "ko": "미소가 부드러워서 첫인상이 참 좋았어요.",
+        "en": "Their gentle smile made for a really warm first impression.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "첫인상은 좀 무뚝뚝해 보였는데, 알고 보니까 엄청 다정한 사람이었어.",
+        "en": "At first they seemed a bit stoic, but once I got to know them, they turned out to be super warm.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "비즈니스 자리에서는 단정한 복장과 시간 엄수가 첫인상을 좌우합니다.",
+        "en": "In business settings, neat attire and punctuality shape the first impression.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-004",
+    "korean": "분위기",
+    "pos": "Noun",
+    "english": "Atmosphere, vibe, aura",
+    "nuance": "Both the ambiance of a place and the subtle charm or aura a person projects",
+    "sentences": [
+      {
+        "ko": "그분은 화려하진 않은데 특유의 차분하고 고급스러운 분위기가 있어요.",
+        "en": "They aren't flashy, yet they carry a uniquely calm and refined aura.",
+        "context": "Social / Polite (-해요)"
+      },
+      {
+        "ko": "성수동에 조용하고 분위기 좋은 와인 바를 알아뒀는데 주말에 같이 갈래?",
+        "en": "I found a quiet wine bar with a great vibe in Seongsu-dong—want to go together this weekend?",
+        "context": "Dating / Casual (-해)"
+      },
+      {
+        "ko": "이사님께서 먼저 농담을 건네주신 덕분에 회의 분위기가 한결 부드러워졌습니다.",
+        "en": "Thanks to the director breaking the ice with a joke, the meeting atmosphere became much more relaxed.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-005",
+    "korean": "매력",
+    "pos": "Noun",
+    "english": "Charm, appeal, magnetism",
+    "nuance": "Deep personal appeal rooted in character, competence, or demeanor—not just looks",
+    "sentences": [
+      {
+        "ko": "자기 일에 애정을 갖고 열정적으로 이야기할 때 가장 매력이 느껴져요.",
+        "en": "Someone feels most attractive to me when they speak passionately about work they love.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "나이가 들수록 겉모습보다 말투나 태도에서 나오는 매력이 훨씬 큰 것 같아.",
+        "en": "The older I get, the more I think charm comes from someone's tone and bearing rather than looks.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "상대의 이야기를 끝까지 경청하는 태도는 리더로서 큰 매력으로 작용합니다.",
+        "en": "Listening attentively until the other person finishes is a major asset and charm in a leader.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-006",
+    "korean": "가치관",
+    "pos": "Noun",
+    "english": "Personal values, worldview",
+    "nuance": "Core beliefs about life, money, relationships, and priorities—essential in mature dating",
+    "sentences": [
+      {
+        "ko": "오래 만날 사이라면 결국 삶의 가치관이 비슷한 게 제일 중요해요.",
+        "en": "For a lasting relationship, sharing similar life values ultimately matters most.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "돈 쓰는 방식이나 휴식 스타일을 보면 그 사람 가치관이 꽤 잘 보이더라.",
+        "en": "You can really see someone's values by how they spend money and how they like to unwind.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "파트너십을 오래 유지하려면 두 회사의 핵심 가치관이 일치해야 합니다.",
+        "en": "To sustain a long-term partnership, the core values of both companies need to align.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-007",
+    "korean": "성향",
+    "pos": "Noun",
+    "english": "Disposition, temperament, inclination",
+    "nuance": "A person's natural psychological or behavioral tendencies in relationships and work",
+    "sentences": [
+      {
+        "ko": "저는 즉흥적인 편보다는 미리 계획을 세워 움직이는 성향이에요.",
+        "en": "Rather than being spontaneous, I tend to be the type who plans things in advance.",
+        "context": "Profile / Polite (-해요)"
+      },
+      {
+        "ko": "둘이 성향이 정반대인데도 서로 잘 맞춰주면서 오래 만나네.",
+        "en": "Even though their temperaments are complete opposites, they've stayed together by balancing each other well.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "협상에 앞서 상대 대표님의 의사결정 성향을 먼저 파악해 두겠습니다.",
+        "en": "Before the negotiation, I will get a read on the opposing CEO's decision-making style.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-008",
+    "korean": "취향",
+    "pos": "Noun",
+    "english": "Personal taste, preference",
+    "nuance": "Curated preferences in food, music, wine, travel, or aesthetics",
+    "sentences": [
+      {
+        "ko": "재즈랑 레드 와인을 좋아하신다니 저랑 취향이 꽤 겹치네요.",
+        "en": "You like jazz and red wine? It looks like our tastes overlap quite a bit.",
+        "context": "Dating / Polite (-네요)"
+      },
+      {
+        "ko": "취향이 꼭 똑같을 필요는 없는데, 서로의 취향을 존중해 주는 게 중요해.",
+        "en": "You don't need identical tastes, but respecting each other's preferences really matters.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "초청 인사들의 음식 취향을 미리 확인해 코스 메뉴를 구성했습니다.",
+        "en": "We checked the invited guests' dining preferences in advance to design the course menu.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-009",
+    "korean": "코드가 맞다",
+    "pos": "Expression",
+    "english": "To be on the same wavelength, click",
+    "nuance": "Sharing a natural rhythm in humor, taste, and conversation without effort",
+    "sentences": [
+      {
+        "ko": "웃음 코드가 맞아서 저녁 내내 시간 가는 줄 모르고 얘기했어요.",
+        "en": "Our senses of humor clicked so well that we lost track of time talking all evening.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "아무리 조건이 좋아도 대화 코드가 안 맞으면 두 번 만나기 힘들어.",
+        "en": "No matter how great someone looks on paper, if you don't click in conversation, a second date is tough.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "새로 합류한 파트너사와 업무 코드가 잘 맞아 협업 속도가 매우 빠릅니다.",
+        "en": "We are on the exact same wavelength with the new partner firm, so collaboration is moving very quickly.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-010",
+    "korean": "말이 통하다",
+    "pos": "Expression",
+    "english": "To communicate effortlessly, really get each other",
+    "nuance": "Feeling intellectually and emotionally understood without having to overexplain",
+    "sentences": [
+      {
+        "ko": "복잡하게 설명하지 않아도 바로 알아들어서 정말 말이 잘 통해요.",
+        "en": "I don't have to overexplain anything—they get it right away, so we communicate effortlessly.",
+        "context": "Social / Polite (-해요)"
+      },
+      {
+        "ko": "오랜만에 정말 말이 통하는 사람을 만나서 기분이 참 좋았어.",
+        "en": "It felt really refreshing to meet someone I could genuinely talk to for the first time in a while.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "실무진끼리 말이 잘 통하는 덕분에 조율 과정에 큰 어려움이 없었습니다.",
+        "en": "Because the working-level teams communicated so smoothly, there were no major hurdles in alignment.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-011",
+    "korean": "결이 같다",
+    "pos": "Expression",
+    "english": "To share the same sensibility, be cut from the same cloth",
+    "nuance": "A nuanced modern Korean expression for sharing subtle taste, emotional texture, and energy",
+    "sentences": [
+      {
+        "ko": "전시를 같이 보면서 느꼈는데, 저랑 결이 같은 분인 것 같아요.",
+        "en": "Walking through the exhibition together, I felt like we share the exact same sensibility.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "50대가 되니까 시끄럽게 어울리는 것보다 결이 같은 몇 명이랑 깊이 지내는 게 좋아.",
+        "en": "In my fifties, I'd rather stay close with a few kindred spirits than hang out in big noisy crowds.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "브랜드 철학과 결이 같은 디자이너와 협업하게 되어 기대가 큽니다.",
+        "en": "We have high expectations collaborating with a designer whose sensibility aligns with our brand philosophy.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-012",
+    "korean": "배려심",
+    "pos": "Noun",
+    "english": "Consideration, thoughtfulness",
+    "nuance": "Quietly thinking ahead about the other person's comfort without drawing attention to it",
+    "sentences": [
+      {
+        "ko": "주차하기 편한 곳으로 먼저 예약해 주신 걸 보고 배려심이 깊다고 느꼈어요.",
+        "en": "Seeing that they booked a place with easy parking ahead of time showed me how thoughtful they are.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "작은 말 한마디에서도 상대에 대한 배려심이 다 드러나더라.",
+        "en": "Even in a single casual remark, you can tell how considerate someone really is.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "바쁜 일정 속에서도 팀원들을 챙기는 본부장님의 배려심에 늘 감사드립니다.",
+        "en": "I am always grateful for the division head's consideration in looking out for the team despite a packed schedule.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-013",
+    "korean": "센스",
+    "pos": "Noun",
+    "english": "Tact, social savvy, good sense",
+    "nuance": "Intuitive knack for saying or doing the right thing at the right moment, or having refined taste",
+    "sentences": [
+      {
+        "ko": "어색해질 만한 타이밍에 자연스럽게 화제를 바꾸시는 센스가 돋보였어요.",
+        "en": "Their tact stood out when they smoothly shifted the topic just as things could have gotten awkward.",
+        "context": "Social / Polite (-해요)"
+      },
+      {
+        "ko": "와인 한 병을 골라도 센스 있게 딱 어울리는 걸로 가져오더라.",
+        "en": "Even when picking a bottle of wine, they always have the knack for bringing the exact right one.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "해외 임원진 만찬에서 통역과 자리 배치를 센스 있게 준비해 주셔서 감사합니다.",
+        "en": "Thank you for thoughtfully arranging the interpretation and seating for the overseas executives' dinner.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-014",
+    "korean": "유머 감각",
+    "pos": "Noun",
+    "english": "Sense of humor",
+    "nuance": "Wit and lightheartedness that puts people at ease—highly prized in mature social life",
+    "sentences": [
+      {
+        "ko": "진중하면서도 적당한 유머 감각이 있는 분에게 끌려요.",
+        "en": "I'm drawn to someone who is grounded yet has a good sense of humor.",
+        "context": "Profile / Polite (-해요)"
+      },
+      {
+        "ko": "과하지 않고 은근하게 웃기는 유머 감각이 진짜 매력이지.",
+        "en": "An understated sense of humor that makes you chuckle without trying too hard is genuinely charming.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "긴장된 협상 테이블에서 대표님의 유머 감각이 분위기를 풀어 주었습니다.",
+        "en": "The CEO's sense of humor eased the tension at the negotiating table.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-015",
+    "korean": "진정성",
+    "pos": "Noun",
+    "english": "Sincerity, authenticity, genuineness",
+    "nuance": "Honest intent without pretense, showing up consistently in words and actions",
+    "sentences": [
+      {
+        "ko": "화려한 말보다 행동에서 느껴지는 진정성이 훨씬 마음을 움직여요.",
+        "en": "Sincerity shown through actions moves me far more than polished words.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "몇 번 만나다 보면 그 사람이 진정성이 있는지 없는지 금방 보여.",
+        "en": "After a few meetings, you can quickly tell whether someone is genuine or not.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "오랜 고객과의 관계는 결국 변함없는 진정성에서 비롯된다고 믿습니다.",
+        "en": "I believe lasting client relationships ultimately stem from unwavering sincerity.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-016",
+    "korean": "신뢰",
+    "pos": "Noun",
+    "english": "Trust, confidence",
+    "nuance": "Deep, earned confidence in someone's integrity and reliability",
+    "sentences": [
+      {
+        "ko": "작은 약속이라도 꼭 지키는 모습을 보면서 신뢰가 쌓였어요.",
+        "en": "Seeing them keep even the smallest promises built real trust over time.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "한 번 깨진 신뢰를 다시 회복하는 데는 생각보다 시간이 훨씬 오래 걸려.",
+        "en": "Once trust is broken, rebuilding it takes a lot longer than you'd think.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "지난 10년간 보내주신 신뢰에 보답할 수 있도록 최선을 다하겠습니다.",
+        "en": "We will do our utmost to live up to the trust you have shown us over the past ten years.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-017",
+    "korean": "믿음직스럽다",
+    "pos": "Adjective",
+    "english": "Trustworthy, dependable, reliable",
+    "nuance": "Inspiring quiet confidence that someone will follow through and stay steady",
+    "sentences": [
+      {
+        "ko": "어려운 상황에서도 당황하지 않고 차근차근 해결하는 모습이 참 믿음직스러워요.",
+        "en": "The way they stay calm and handle tough situations step by step feels really dependable.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "말만 앞서는 사람보다 묵묵히 해내는 사람이 훨씬 믿음직스럽지.",
+        "en": "Someone who quietly gets things done is way more trustworthy than someone who's all talk.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "최 팀장님께 이번 해외 출장 건을 맡기니 마음이 무척 믿음직스럽습니다.",
+        "en": "Entrusting this overseas business trip to Team Lead Choi gives me great confidence.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-018",
+    "korean": "듬직하다",
+    "pos": "Adjective",
+    "english": "Reassuringly solid, steadfast, dependable",
+    "nuance": "Warm praise for someone whose steady presence makes you feel safe and supported",
+    "sentences": [
+      {
+        "ko": "무슨 일이 생겨도 옆에서 묵묵히 버텨 줄 것 같아서 참 듬직해요.",
+        "en": "I feel like they would stand steadily beside me no matter what happens—it's really reassuring.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "네가 늘 흔들리지 않고 중심을 잡아줘서 친구로서 진짜 듬직해.",
+        "en": "As a friend, it's genuinely reassuring how steady and grounded you always are.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "위기 상황에서도 침착하게 팀을 이끄시는 모습이 매우 듬직합니다.",
+        "en": "Seeing you lead the team calmly even during a crisis is deeply reassuring.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-019",
+    "korean": "다정하다",
+    "pos": "Adjective",
+    "english": "Warm, affectionate, gentle",
+    "nuance": "Kindhearted tenderness expressed through attentive words, tone, and small gestures",
+    "sentences": [
+      {
+        "ko": "목소리 톤이 부드럽고 말투가 다정해서 함께 있으면 마음이 놓여요.",
+        "en": "Their voice is soft and their manner of speaking is so warm that I feel completely at ease with them.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "겉으로는 좀 무심해 보여도 챙길 건 다 챙기는 다정한 스타일이야.",
+        "en": "They might seem a bit cool on the surface, but they're actually the affectionate type who notices everything.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "고객 한 분 한 분께 다정하게 응대해 주셔서 매장 평판이 크게 높아졌습니다.",
+        "en": "Your warm attentiveness toward every client has greatly elevated our branch's reputation.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-020",
+    "korean": "세심하다",
+    "pos": "Adjective",
+    "english": "Attentive, meticulous, thoughtful in detail",
+    "nuance": "Noticing subtle details others overlook—both emotionally and practically",
+    "sentences": [
+      {
+        "ko": "제가 지나가듯 말한 좋아하는 차 종류를 기억해 두셨다니 정말 세심하시네요.",
+        "en": "How thoughtful of you to remember the kind of tea I only mentioned in passing.",
+        "context": "Dating / Polite (-네요)"
+      },
+      {
+        "ko": "성격이 세심해서 주변 사람들 컨디션 변화도 금방 알아채더라.",
+        "en": "They're so attentive that they immediately notice even a slight dip in how someone around them feels.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "계약서 세부 조항까지 세심하게 검토해 주신 덕분에 리스크를 줄일 수 있었습니다.",
+        "en": "Thanks to your meticulous review of the fine print in the contract, we were able to reduce our risk.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-021",
+    "korean": "털털하다",
+    "pos": "Adjective",
+    "english": "Easygoing, down-to-earth, unpretentious",
+    "nuance": "Warmly approachable, not fussy or overly formal, refreshing to be around",
+    "sentences": [
+      {
+        "ko": "격식 차리지 않고 털털하게 대해 주셔서 첫 만남인데도 금방 편해졌어요.",
+        "en": "Because you were so down-to-earth and unpretentious, I felt comfortable right away even on our first meeting.",
+        "context": "Social / Polite (-해요)"
+      },
+      {
+        "ko": "직함은 높은데 성격이 엄청 털털해서 동호회 사람들이 다 좋아해.",
+        "en": "Even though they hold a senior title, they're so easygoing that everyone in the club loves them.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "부사장님께서 격의 없이 털털하게 소통해 주셔서 워크숍 분위기가 좋았습니다.",
+        "en": "The vice president communicated so openly and unpretentiously that the workshop had a great atmosphere.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-022",
+    "korean": "솔직하다",
+    "pos": "Adjective",
+    "english": "Candid, honest, straightforward",
+    "nuance": "Speaking openly without hidden agendas, a valued trait in adult communication",
+    "sentences": [
+      {
+        "ko": "돌려 말하지 않고 솔직하게 마음을 표현해 주셔서 오히려 고마웠어요.",
+        "en": "I actually appreciated that you expressed your feelings candidly instead of beating around the bush.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "우리 나이에 눈치 보면서 빙빙 돌리는 것보다 솔직하게 얘기하는 게 낫지.",
+        "en": "At our age, being straightforward is way better than tiptoeing around each other.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "이번 제안서의 보완점에 대해 솔직한 피드백을 부탁드립니다.",
+        "en": "Please give us candid feedback on areas where this proposal can be improved.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-023",
+    "korean": "담백하다",
+    "pos": "Adjective",
+    "english": "Unpretentious, understated, clean and genuine",
+    "nuance": "Originally meaning clean/light in flavor, widely used for people or relationships free of drama or overstatement",
+    "sentences": [
+      {
+        "ko": "과장하거나 꾸미지 않는 담백한 말투가 참 인상적이었어요.",
+        "en": "Their understated, unaffected way of speaking left a really great impression on me.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "질척거리지 않고 담백하게 지내는 어른의 관계가 제일 오래가더라.",
+        "en": "Mature, low-drama relationships without clinginess are the ones that last the longest.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "감정적인 표현을 배제하고 담백하게 핵심만 전달해 주셔서 이해하기 쉬웠습니다.",
+        "en": "Presenting just the key points cleanly without emotional rhetoric made it very easy to follow.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-024",
+    "korean": "차분하다",
+    "pos": "Adjective",
+    "english": "Calm, composed, level-headed",
+    "nuance": "Unflustered emotional steadiness that brings serenity to conversations",
+    "sentences": [
+      {
+        "ko": "서두르지 않고 차분하게 이야기를 들어주셔서 대화할 맛이 났어요.",
+        "en": "They listened calmly without rushing, which made the conversation genuinely enjoyable.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "원래 성격이 차분해서 그런지 복잡한 일도 절대 흥분하는 법이 없어.",
+        "en": "Maybe because they're naturally composed, they never get worked up even when things get complicated.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "예상치 못한 질문에도 차분하게 답변해 주셔서 신뢰감이 높았습니다.",
+        "en": "Your composed answers even to unexpected questions inspired a high level of confidence.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-025",
+    "korean": "여유롭다",
+    "pos": "Adjective",
+    "english": "Relaxed, unhurried, graceful",
+    "nuance": "Having emotional and mental breathing room—an attractive quality of seasoned adults",
+    "sentences": [
+      {
+        "ko": "삶을 대하는 태도가 여유로워서 옆에 있으면 저까지 마음이 편해져요.",
+        "en": "Their unhurried attitude toward life puts me at ease just being next to them.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "주말 오후에 삼청동 카페에서 여유롭게 커피 한잔하는 게 요즘 제일 좋아.",
+        "en": "Having a relaxed cup of coffee at a Samcheong-dong cafe on a weekend afternoon is my favorite thing lately.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "일정을 다소 여유롭게 잡아 두었으니 이동 중 서두르지 않으셔도 됩니다.",
+        "en": "We built a bit of breathing room into the schedule, so there is no need to rush during transit.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-026",
+    "korean": "외향적이다",
+    "pos": "Adjective",
+    "english": "Extroverted, outgoing",
+    "nuance": "Energized by social interaction, easily warming up in group settings",
+    "sentences": [
+      {
+        "ko": "일할 때는 외향적으로 보이는데, 사실 주말엔 집에서 조용히 쉬는 걸 좋아해요.",
+        "en": "I seem extroverted at work, though on weekends I actually enjoy resting quietly at home.",
+        "context": "Profile / Polite (-해요)"
+      },
+      {
+        "ko": "네가 워낙 외향적이라 처음 보는 사람들하고도 금방 친해지잖아.",
+        "en": "You're so outgoing that you hit it off with people you've just met in no time.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "외향적이고 사교적인 성향 덕분에 대외 협력 업무에서 두각을 나타내고 있습니다.",
+        "en": "Thanks to their outgoing and sociable nature, they excel in external relations.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-027",
+    "korean": "내향적이다",
+    "pos": "Adjective",
+    "english": "Introverted, inward-looking",
+    "nuance": "Recharging through solitude and preferring deep one-on-one conversations over big parties",
+    "sentences": [
+      {
+        "ko": "저는 조금 내향적인 편이라 큰 모임보다는 둘이 조용히 대화하는 자리가 더 편해요.",
+        "en": "I'm a bit on the introverted side, so I'm more comfortable with a quiet one-on-one talk than a big gathering.",
+        "context": "Profile / Polite (-해요)"
+      },
+      {
+        "ko": "내향적인 사람도 진짜 마음 맞는 친구랑 있으면 수다가 끝이 없더라.",
+        "en": "Even introverted people can talk endlessly when they're with someone they truly click with.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "내향적인 구성원들도 편하게 의견을 낼 수 있도록 사전 서면 공유를 도입했습니다.",
+        "en": "We introduced advance written sharing so introverted team members can contribute comfortably as well.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-028",
+    "korean": "독립적이다",
+    "pos": "Adjective",
+    "english": "Independent, self-reliant",
+    "nuance": "Standing firmly on one's own feet emotionally and practically—key for healthy adult relationships",
+    "sentences": [
+      {
+        "ko": "서로 독립적인 생활을 유지하면서 주말을 함께 보내는 관계가 이상적이에요.",
+        "en": "My ideal relationship is one where we each maintain an independent life and enjoy weekends together.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "혼자서도 잘 지내는 독립적인 사람일수록 연애할 때도 훨씬 건강하더라.",
+        "en": "The more independent someone is on their own, the healthier they tend to be in a relationship.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "스스로 판단하고 실행할 수 있는 독립적인 업무 역량을 높게 평가합니다.",
+        "en": "We highly value the independent capability to make sound judgments and execute autonomously.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-029",
+    "korean": "존중하다",
+    "pos": "Verb",
+    "english": "To respect, honor",
+    "nuance": "Actively valuing someone's autonomy, choices, time, and personal space",
+    "sentences": [
+      {
+        "ko": "가까운 사이일수록 상대의 시간과 프라이버시를 존중해야 한다고 생각해요.",
+        "en": "I believe the closer you are to someone, the more you should respect their time and privacy.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "생각이 달라도 일단 끝까지 들어주고 존중해 주는 게 어른의 매너지.",
+        "en": "Even when you disagree, listening all the way through and respecting the other person is basic adult manners.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "당사는 파트너사의 고유한 브랜드 방향성을 전적으로 존중합니다.",
+        "en": "Our company fully respects our partner's distinct brand direction.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-030",
+    "korean": "선을 지키다",
+    "pos": "Expression",
+    "english": "To maintain healthy boundaries, not cross the line",
+    "nuance": "Knowing how far is appropriate in intimacy, humor, or questions without overstepping",
+    "sentences": [
+      {
+        "ko": "편하게 지내면서도 서로 선을 지킬 줄 아는 사람이 오래가더라고요.",
+        "en": "People who know how to stay comfortable while still respecting boundaries make the most lasting connections.",
+        "context": "Social / Polite (-해요)"
+      },
+      {
+        "ko": "아무리 오래된 친구라도 개인사에는 적당히 선을 지켜주는 게 맞아.",
+        "en": "No matter how long you've been friends, it's right to keep respectful boundaries around personal matters.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "친분이 두터운 거래처일수록 공과 사의 선을 명확히 지키는 것이 원칙입니다.",
+        "en": "The closer we are to a client, the more strictly we maintain clear boundaries between business and personal matters.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-031",
+    "korean": "거리감",
+    "pos": "Noun",
+    "english": "Sense of distance, interpersonal space",
+    "nuance": "Can mean either an uncomfortable aloofness or a healthy, breathable buffer between people",
+    "sentences": [
+      {
+        "ko": "적당한 거리감이 있어야 서로 지치지 않고 오래 볼 수 있는 것 같아요.",
+        "en": "I think having a healthy amount of space keeps both sides from burning out so the relationship lasts.",
+        "context": "Social / Polite (-해요)"
+      },
+      {
+        "ko": "처음엔 좀 거리감이 느껴졌는데, 같이 골프 라운딩 몇 번 돌고 나니 확 가까워졌어.",
+        "en": "At first they felt a bit distant, but after a few rounds of golf together we warmed right up.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "임원과 실무진 사이의 불필요한 거리감을 줄이기 위해 타운홀 미팅을 정례화했습니다.",
+        "en": "We established regular town hall meetings to reduce unnecessary distance between executives and staff.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-032",
+    "korean": "부담 없다",
+    "pos": "Expression",
+    "english": "Low-pressure, comfortable, easy to be around",
+    "nuance": "Putting zero social or emotional strain on the other person—a major compliment in Seoul dating",
+    "sentences": [
+      {
+        "ko": "첫 만남이라 조금 긴장했는데, 분위기가 부담 없어서 참 편했어요.",
+        "en": "I was a little nervous since it was our first meeting, but it felt completely low-pressure and comfortable.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "점심에 강남역 근처에서 부담 없이 커피나 한잔할래?",
+        "en": "Want to grab a casual, no-pressure cup of coffee near Gangnam Station around lunch?",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "일정에 부담 없으신 시간대로 편하게 알려주시면 맞춰서 뵙겠습니다.",
+        "en": "Please let me know whichever time works most comfortably for your schedule, and I will adjust accordingly.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-033",
+    "korean": "편안하다",
+    "pos": "Adjective",
+    "english": "Comfortable, at ease, restful",
+    "nuance": "Calm, unforced emotional ease where you can drop your guard and just be yourself",
+    "sentences": [
+      {
+        "ko": "설렘도 좋지만 오래 만날수록 편안한 사람이 결국 제일 좋더라고요.",
+        "en": "Butterflies are nice, but over time, someone you feel genuinely at ease with turns out to be the best.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "아무 말 안 하고 가만히 있어도 편안한 사이가 진짜 좋은 사이야.",
+        "en": "A relationship where you can sit in total silence and still feel comfortable is the real deal.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "오랜 파트너십 덕분에 언제 뵈어도 편안하게 본론을 나눌 수 있습니다.",
+        "en": "Thanks to our long partnership, we can comfortably get straight to the point whenever we meet.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-034",
+    "korean": "어색하다",
+    "pos": "Adjective",
+    "english": "Awkward, stiff, unnatural",
+    "nuance": "Mild social stiffness during early encounters or unfamiliar transitions",
+    "sentences": [
+      {
+        "ko": "처음 몇 분만 살짝 어색했지, 와인 한 잔 마시니까 금방 자연스러워졌어요.",
+        "en": "Only the first few minutes were slightly awkward; after a glass of wine, things felt natural right away.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "오랜만에 소개팅 자리에 나가려니 괜히 옷 고르는 것도 어색하네.",
+        "en": "Getting ready for a blind date after so long makes even picking out an outfit feel a little awkward.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "초면의 어색함을 덜기 위해 먼저 가벼운 자기소개 시간을 갖겠습니다.",
+        "en": "To ease any initial awkwardness, let's begin with brief self-introductions.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-035",
+    "korean": "서먹하다",
+    "pos": "Adjective",
+    "english": "Slightly estranged, hesitant, out of rhythm",
+    "nuance": "The mild awkwardness that settles in with someone you used to know well, or after a minor disagreement",
+    "sentences": [
+      {
+        "ko": "한동안 연락이 뜸했더니 다시 만났을 때 처음엔 살짝 서먹했어요.",
+        "en": "Because we'd been out of touch for a while, things felt a little stiff when we met again at first.",
+        "context": "Social / Polite (-해요)"
+      },
+      {
+        "ko": "지난번에 의견이 좀 부딪힌 뒤로 둘 사이가 은근히 서먹해졌어.",
+        "en": "Ever since they clashed over that issue last time, things have been subtly chilly between them.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "인사 이동 이후 서먹해진 부서 간 분위기를 풀기 위해 합동 오찬을 마련했습니다.",
+        "en": "We arranged a joint luncheon to warm up the slightly distant atmosphere between departments after the reshuffle.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-036",
+    "korean": "가까워지다",
+    "pos": "Verb",
+    "english": "To grow closer",
+    "nuance": "Gradually deepening emotional or social proximity over shared experiences",
+    "sentences": [
+      {
+        "ko": "같이 전시도 보고 식사도 몇 번 하면서 자연스럽게 가까워졌어요.",
+        "en": "Going to exhibitions and sharing a few meals together helped us grow closer naturally.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "어려운 시기를 함께 겪고 나니까 예전보다 훨씬 가까워진 느낌이야.",
+        "en": "Going through a tough stretch together made us feel much closer than before.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "이번 해외 콘퍼런스에 동행하면서 양사 실무진의 거리가 한층 가까워졌습니다.",
+        "en": "Attending the overseas conference together brought the teams from both companies much closer.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-037",
+    "korean": "친해지다",
+    "pos": "Verb",
+    "english": "To become close, get friendly",
+    "nuance": "Moving past polite formality into warm familiarity",
+    "sentences": [
+      {
+        "ko": "테니스 동호회에서 매주 만나다 보니 멤버들하고 금방 친해졌어요.",
+        "en": "Seeing everyone every week at the tennis club, I got close with the members in no time.",
+        "context": "Social / Polite (-해요)"
+      },
+      {
+        "ko": "나는 낯을 좀 가려서 친해지는 데 시간이 걸리는데, 한번 친해지면 오래 가.",
+        "en": "I'm a little reserved at first so it takes me time to warm up, but once I'm close to someone, it lasts.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "비공식 만찬 자리를 통해 신규 자문위원분들과 한결 친해질 수 있었습니다.",
+        "en": "The informal dinner gave us a chance to build closer rapport with the new advisory board members.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-038",
+    "korean": "멀어지다",
+    "pos": "Verb",
+    "english": "To drift apart, grow distant",
+    "nuance": "Naturally or gradually losing closeness due to differing lifestyles, busyness, or friction",
+    "sentences": [
+      {
+        "ko": "특별히 싸운 건 아닌데 서로 바쁘게 살다 보니 자연스럽게 멀어졌어요.",
+        "en": "We didn't have a falling out or anything—we just got busy with life and drifted apart naturally.",
+        "context": "Social / Polite (-해요)"
+      },
+      {
+        "ko": "가치관이 너무 달라지면 아무리 노력해도 결국 조금씩 멀어지게 되더라.",
+        "en": "When your values diverge too much, you end up drifting apart little by little no matter how hard you try.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "지속적인 소통이 끊기면 핵심 고객과의 관계도 서서히 멀어질 수 있습니다.",
+        "en": "Without steady communication, relationships with key clients can gradually grow distant.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-039",
+    "korean": "소원해지다",
+    "pos": "Verb",
+    "english": "To become estranged, drift out of touch",
+    "nuance": "More refined/literary than 멀어지다; describes a bond cooling off from lack of contact or attention",
+    "sentences": [
+      {
+        "ko": "해외 지사로 발령 난 뒤로는 자주 못 봐서 관계가 조금 소원해졌어요.",
+        "en": "After the transfer to the overseas branch, we couldn't see each other often and grew somewhat out of touch.",
+        "context": "Social / Polite (-해요)"
+      },
+      {
+        "ko": "먼저 연락 안 하다 보면 정말 좋아하던 지인하고도 금방 소원해지더라.",
+        "en": "If you stop reaching out first, you quickly drift apart even from acquaintances you really liked.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "그동안 교류가 소원해졌던 기존 협력사들과 다시 접점을 넓히고 있습니다.",
+        "en": "We are rebuilding touchpoints with former partner firms with whom contact had lapsed.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-040",
+    "korean": "연락하다",
+    "pos": "Verb",
+    "english": "To contact, keep in touch",
+    "nuance": "Covers calling, texting, or messaging on KakaoTalk to stay connected",
+    "sentences": [
+      {
+        "ko": "집에 잘 들어가셨으면 편하실 때 연락해 주세요.",
+        "en": "Please drop me a message whenever it's convenient once you're safely home.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "다음 주에 여의도 쪽 갈 일 있으면 꼭 연락해, 점심 같이 먹자.",
+        "en": "If you're over in Yeouido next week, definitely text me so we can grab lunch together.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "내부 검토가 마무리되는 대로 내일 오전 중으로 다시 연락드리겠습니다.",
+        "en": "As soon as our internal review wraps up, I will reach back out tomorrow morning.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-041",
+    "korean": "안부를 묻다",
+    "pos": "Expression",
+    "english": "To check in on someone, ask how they've been",
+    "nuance": "A warm, thoughtful way to stay connected with friends, dates, or executive contacts",
+    "sentences": [
+      {
+        "ko": "요즘 날씨가 갑자기 추워져서 잘 지내시는지 안부 물으려고 연락했어요.",
+        "en": "The weather turned chilly all of a sudden, so I reached out just to check in on how you've been.",
+        "context": "Social / Polite (-해요)"
+      },
+      {
+        "ko": "명절이나 연말쯤엔 오래 못 본 친구들한테 먼저 안부를 묻는 편이야.",
+        "en": "Around the holidays or year-end, I try to check in first on friends I haven't seen in a while.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "출장 다녀오신 뒤 컨디션은 괜찮으신지 안부 여쭙고자 전화드렸습니다.",
+        "en": "I called to check in and ask how you've been feeling since returning from your business trip.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-042",
+    "korean": "답장",
+    "pos": "Noun",
+    "english": "Reply, response (to a message or email)",
+    "nuance": "The pace and tone of replies often signal interest or respect in modern Korean dating and business",
+    "sentences": [
+      {
+        "ko": "회의가 길어져서 답장이 늦었네요. 죄송해요.",
+        "en": "My meeting ran long so my reply is late—I'm sorry about that.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "아무리 바빠도 관심이 있으면 잠깐이라도 성의 있게 답장해 주더라.",
+        "en": "No matter how busy someone is, if they're interested, they still take a moment to send a thoughtful reply.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "보내주신 자료 잘 확인했으며, 검토 의견은 금일 오후까지 답장드리겠습니다.",
+        "en": "I have received the materials you sent and will reply with our review comments by this afternoon.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-043",
+    "korean": "텀",
+    "pos": "Noun",
+    "english": "Interval, gap (between messages or meetings)",
+    "nuance": "Konglish from 'term', used daily in Korean for pacing between texts, dates, or check-ins",
+    "sentences": [
+      {
+        "ko": "일하는 시간에는 답장 텀이 좀 길어질 수 있으니 미리 이해해 주세요.",
+        "en": "During work hours there can be a bit of a gap between my replies, so thank you for understanding in advance.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "두 번째 만남까지 텀이 너무 길어지면 흐름이 끊기니까 다음 주에 바로 보자.",
+        "en": "If the gap before the second date gets too long, you lose momentum—let's meet up again next week.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "분기별 점검 텀을 조금 줄여서 프로젝트 진행 상황을 더 면밀히 살피겠습니다.",
+        "en": "We will shorten the interval between quarterly reviews to monitor project progress more closely.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-044",
+    "korean": "밀당",
+    "pos": "Noun",
+    "english": "Push-and-pull, dating mind games",
+    "nuance": "Short for 밀고 당기기; in mature adult dating, people usually say they prefer honesty over games",
+    "sentences": [
+      {
+        "ko": "이제는 밀당할 에너지도 없고, 좋으면 좋다고 솔직하게 표현하는 게 편해요.",
+        "en": "At this stage in life I have no energy for push-and-pull games—if I like someone, I'd rather just say so honestly.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "어설프게 밀당하다가 진짜 좋은 사람 놓치는 경우 많이 봤어.",
+        "en": "I've seen plenty of people lose someone genuinely great by trying to play awkward mind games.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "가격 조건을 두고 양측이 막판까지 치열하게 밀당을 이어가고 있습니다.",
+        "en": "Both sides are continuing a tight push-and-pull over pricing terms right down to the wire.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-045",
+    "korean": "썸",
+    "pos": "Noun",
+    "english": "Mutual flirting stage, romantic tension before dating",
+    "nuance": "From English 'something'; the exciting in-between stage where both feel mutual interest before defining the relationship",
+    "sentences": [
+      {
+        "ko": "아직 정식으로 만나는 건 아니고, 요즘 기분 좋게 썸 타는 단계예요.",
+        "en": "We aren't officially dating yet—we're just enjoying that nice getting-to-know-you spark right now.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "한 달 넘게 썸만 타고 있으면 슬슬 서로 마음을 확인해 볼 때가 됐지.",
+        "en": "If you've been in that undefined flirting stage for over a month, it's probably time to see where you both stand.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "사내에서는 물론이고 지인 사이에서도 썸 단계의 이야기는 조심스럽게 지켜보는 편입니다.",
+        "en": "Whether among colleagues or acquaintances, I prefer to stay discreet when two people are still in the early talking stage.",
+        "context": "Social / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-046",
+    "korean": "소개팅",
+    "pos": "Noun",
+    "english": "Arranged blind date (through an acquaintance)",
+    "nuance": "A one-on-one introduction arranged by a trusted friend or colleague—very common for single professionals in Seoul",
+    "sentences": [
+      {
+        "ko": "친한 선배가 괜찮은 분이 있다며 이번 토요일에 소개팅 자리를 잡아줬어요.",
+        "en": "A close senior colleague said they know someone great and set up a blind date for me this Saturday.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "청담동 조용한 이탈리안 레스토랑이 소개팅 장소로 딱 좋더라.",
+        "en": "That quiet Italian restaurant in Cheongdam-dong is an ideal spot for an arranged date.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "주선자의 신뢰가 바탕이 되는 소개팅은 첫 만남부터 서로 예의를 갖추게 됩니다.",
+        "en": "An introduction backed by a trusted mutual acquaintance encourages courtesy on both sides from the very first meeting.",
+        "context": "Social / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-047",
+    "korean": "만남",
+    "pos": "Noun",
+    "english": "Encounter, meeting, seeing someone",
+    "nuance": "A poised, mature word covering first introductions, romantic relationships, and meaningful social gatherings",
+    "sentences": [
+      {
+        "ko": "가볍게 스쳐 지나가는 인연보다 서로에게 힘이 되는 만남을 원해요.",
+        "en": "Rather than a fleeting fling, I want a relationship where we genuinely strengthen each other.",
+        "context": "Profile / Polite (-해요)"
+      },
+      {
+        "ko": "오늘 첫 만남 어땠어? 분위기 괜찮았어?",
+        "en": "How did today's first meeting go? Was the vibe good?",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "바쁘신 와중에도 오늘 뜻깊은 만남의 자리를 함께해 주셔서 진심으로 감사드립니다.",
+        "en": "Thank you sincerely for joining us for this meaningful gathering despite your busy schedule.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-048",
+    "korean": "데이트",
+    "pos": "Noun",
+    "english": "Date, romantic outing",
+    "nuance": "Used comfortably by adults of all ages for intentional quality time together—galleries, dining, drives, or wine bars",
+    "sentences": [
+      {
+        "ko": "이번 주말에는 리움미술관 전시 보고 한남동에서 저녁 데이트 하기로 했어요.",
+        "en": "This weekend we planned a date to see an exhibition at Leeum Museum and have dinner in Hannam-dong.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "굳이 멀리 안 가도 성수동 골목 산책하면서 커피 마시는 데이트가 참 좋더라.",
+        "en": "You don't even have to go far—strolling through the Seongsu-dong alleys with coffee makes for a wonderful date.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "금요일 저녁에는 오랜만에 개인 데이트 일정이 있어 회식은 정중히 사양하겠습니다.",
+        "en": "I have a personal date planned this Friday evening for the first time in a while, so I will politely pass on the team dinner.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-049",
+    "korean": "애프터",
+    "pos": "Noun",
+    "english": "Follow-up date, second-date invitation",
+    "nuance": "Specifically refers to asking someone out again after a blind date or first meeting",
+    "sentences": [
+      {
+        "ko": "헤어지기 전에 다음 주에 또 뵙자며 먼저 애프터를 신청해 주셨어요.",
+        "en": "Before we parted ways, they took the initiative to ask for a second date next week.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "어제 만난 분 정말 마음에 들었으면 망설이지 말고 오늘 바로 애프터 넣어봐.",
+        "en": "If you really liked the person you met yesterday, don't hesitate—ask them for a second date today.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "첫인상이 좋았던 만큼 정중하게 애프터 약속을 제안해 보려 합니다.",
+        "en": "Since the first impression was so positive, I plan to courteously suggest a follow-up meeting.",
+        "context": "Social / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-050",
+    "korean": "고백하다",
+    "pos": "Verb",
+    "english": "To express romantic feelings, ask someone to be exclusive",
+    "nuance": "In adult dating, usually done calmly over dinner or wine rather than with grand dramatic gestures",
+    "sentences": [
+      {
+        "ko": "몇 번의 만남 끝에 진지하게 만나보고 싶다고 담담하게 고백했어요.",
+        "en": "After several dates, I calmly told them that I wanted to see each other seriously.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "마음이 확실하다면 타이밍 놓치기 전에 담백하게 고백하는 게 멋있지.",
+        "en": "If you're sure about how you feel, telling them sincerely and simply before the moment passes is really classy.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "솔직히 고백하자면, 처음 이 제안을 받았을 때는 실현 가능성에 의문이 들었습니다.",
+        "en": "To be completely candid, when I first received this proposal, I had doubts about its feasibility.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-051",
+    "korean": "진지하게 만나다",
+    "pos": "Expression",
+    "english": "To date seriously, see someone with commitment",
+    "nuance": "Signals exclusive, thoughtful, long-term intention rather than casual dating",
+    "sentences": [
+      {
+        "ko": "요즘 마음도 잘 맞고 존중할 수 있는 분과 진지하게 만나고 있어요.",
+        "en": "Lately I've been seriously seeing someone I click with and deeply respect.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "가볍게 시간 보내는 것보다 진지하게 만날 사람을 찾고 있다고 미리 얘기해 두는 게 좋아.",
+        "en": "It's good to be upfront early on that you're looking to date seriously rather than just pass the time.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "서로의 삶과 일정을 배려하며 진지하게 만나고자 하는 분을 기대합니다.",
+        "en": "I hope to meet someone who wishes to build a serious relationship while respecting each other's lives and schedules.",
+        "context": "Profile / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-052",
+    "korean": "사귀다",
+    "pos": "Verb",
+    "english": "To date, be in a relationship; to make friends",
+    "nuance": "Means both being romantically together and building genuine friendships/social circles",
+    "sentences": [
+      {
+        "ko": "서울에 온 지 몇 년 되니까 다양한 분야의 좋은 분들을 많이 사귀게 됐어요.",
+        "en": "After a few years in Seoul, I've made many wonderful friends across all kinds of fields.",
+        "context": "Social / Polite (-해요)"
+      },
+      {
+        "ko": "둘이 사귄 지 벌써 일 년이 넘었다는데 여전히 신혼처럼 잘 지내네.",
+        "en": "They've been dating for over a year already, and they still get along like newlyweds.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "업계 모임에 꾸준히 참석하며 신뢰할 수 있는 동료들을 사귀는 데 힘쓰고 있습니다.",
+        "en": "I attend industry gatherings regularly to build friendships with trustworthy peers.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-053",
+    "korean": "이상형",
+    "pos": "Noun",
+    "english": "Ideal type, preferred partner",
+    "nuance": "Shifts in one's 50s from surface checklists toward emotional steadiness, humor, and lifestyle fit",
+    "sentences": [
+      {
+        "ko": "예전에는 외적인 기준이 있었는데, 지금은 대화가 잘 통하고 따뜻한 분이 이상형이에요.",
+        "en": "I used to have surface criteria, but now my ideal type is simply someone warm whom I can talk to effortlessly.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "자기 관리 잘하고 유머 있는 사람이라면 누구나 이상형에 가깝지 않을까?",
+        "en": "Wouldn't someone who takes good care of themselves and has a sense of humor be close to anyone's ideal type?",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "명확한 이상형을 정해 두기보다 직접 만나 대화를 나누며 판단하는 편입니다.",
+        "en": "Rather than sticking to a rigid ideal type, I prefer to meet in person and let the conversation guide me.",
+        "context": "Profile / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-054",
+    "korean": "자기관리",
+    "pos": "Noun",
+    "english": "Self-care, personal discipline",
+    "nuance": "Encompasses fitness, grooming, health habits, and emotional composure—a huge green flag in 50s dating",
+    "sentences": [
+      {
+        "ko": "바쁜 와중에도 꾸준히 운동하고 자기관리 하시는 모습이 참 멋있어요.",
+        "en": "It's really impressive how you stay active and take such good care of yourself even with a busy schedule.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "50대 넘어가면 체력이랑 인상이 곧 자기관리에서 다 드러나더라.",
+        "en": "Once you pass fifty, your stamina and overall presence really show how well you take care of yourself.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "임원일수록 철저한 건강 관리와 자기관리가 조직의 신뢰로 이어집니다.",
+        "en": "Especially for executives, disciplined health habits and self-management translate directly into organizational trust.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-055",
+    "korean": "취미",
+    "pos": "Noun",
+    "english": "Hobby, pastime",
+    "nuance": "Shared or complementary leisure pursuits (wine, golf, art, hiking, jazz) that enrich adult life",
+    "sentences": [
+      {
+        "ko": "주말에 한강 러닝이랑 와인 시음회 다니는 게 요즘 제 취미예요.",
+        "en": "Running along the Han River and going to wine tastings on weekends are my main hobbies lately.",
+        "context": "Profile / Polite (-해요)"
+      },
+      {
+        "ko": "둘이 같이 즐길 수 있는 취미가 하나라도 있으면 데이트가 훨씬 재밌어져.",
+        "en": "Having even one hobby you can enjoy together makes dating so much more fun.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "업무 외에 건전한 취미 생활을 유지하는 것이 장기적인 번아웃 예방에 도움이 됩니다.",
+        "en": "Maintaining healthy hobbies outside of work helps prevent burnout over the long term.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-056",
+    "korean": "라이프스타일",
+    "pos": "Noun",
+    "english": "Lifestyle, way of living",
+    "nuance": "Daily rhythm, work-life balance, health habits, and social pace—crucial for compatibility",
+    "sentences": [
+      {
+        "ko": "아침형 인간이라 비슷한 라이프스타일을 가진 분과 잘 맞을 것 같아요.",
+        "en": "I'm a morning person, so I think I'd match well with someone who shares a similar lifestyle.",
+        "context": "Profile / Polite (-해요)"
+      },
+      {
+        "ko": "연애할 때 성격도 중요하지만 라이프스타일이 안 맞으면 은근히 피곤하더라.",
+        "en": "Personality matters in dating, of course, but when your lifestyles clash it gets quietly exhausting.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "최근 도심 50대 싱글들의 프리미엄 라이프스타일에 맞춘 멤버십 서비스를 기획 중입니다.",
+        "en": "We are currently designing a membership service tailored to the premium lifestyle of urban singles in their fifties.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-057",
+    "korean": "돌싱",
+    "pos": "Noun",
+    "english": "Divorced single (returned to single life)",
+    "nuance": "Short for 돌아온 싱글; widely used, neutral-to-positive term in modern Korea without old stigma",
+    "sentences": [
+      {
+        "ko": "요즘 서울에는 자기 일도 탄탄하고 멋지게 사는 돌싱분들이 정말 많아요.",
+        "en": "These days in Seoul, there are so many divorced singles with thriving careers living great lives.",
+        "context": "Social / Polite (-해요)"
+      },
+      {
+        "ko": "같은 돌싱이라 그런지 지난 이야기 꺼낼 때도 굳이 설명할 필요 없이 이해가 빠르더라.",
+        "en": "Maybe because we're both divorced singles, we understand each other's past right away without needing long explanations.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "저희 와인 살롱은 미혼과 돌싱 모두 편하게 교류할 수 있는 열린 모임입니다.",
+        "en": "Our wine salon is an open community where both never-married and divorced singles can mingle comfortably.",
+        "context": "Social / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-058",
+    "korean": "비혼",
+    "pos": "Noun",
+    "english": "Choosing not to marry (unmarried by choice)",
+    "nuance": "Distinct from 미혼 (not yet married); actively embracing an unmarried life while still open to companionship or dating",
+    "sentences": [
+      {
+        "ko": "비혼을 선택했다고 해서 연애나 깊은 교류까지 포기하는 건 아니에요.",
+        "en": "Choosing not to marry doesn't mean giving up on romance or deep companionship.",
+        "context": "Social / Polite (-해요)"
+      },
+      {
+        "ko": "내 친구도 비혼주의자인데, 오히려 혼자만의 삶을 엄청 알차게 즐기면서 살아.",
+        "en": "A friend of mine is unmarried by choice too, and honestly they live a remarkably rich, fulfilling life.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "비혼 1인 가구 증가에 맞춰 임직원 복지 제도의 적용 범위도 유연하게 개편했습니다.",
+        "en": "Reflecting the rise of unmarried single-person households, we have updated our employee benefits to be more flexible.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-059",
+    "korean": "싱글",
+    "pos": "Noun",
+    "english": "Single person",
+    "nuance": "Modern, upbeat term for an unattached adult enjoying independence or open to meeting someone",
+    "sentences": [
+      {
+        "ko": "오랫동안 싱글로 지내며 제 삶을 잘 가꿔 왔는데, 이제는 좋은 분과 함께하고 싶어요.",
+        "en": "I've built a fulfilling life while being single for a long time, and now I'd love to share it with someone wonderful.",
+        "context": "Profile / Polite (-해요)"
+      },
+      {
+        "ko": "서울은 4050 싱글들이 문화생활이나 모임 즐기기에 인프라가 정말 잘 돼 있어.",
+        "en": "Seoul has fantastic infrastructure for singles in their 40s and 50s to enjoy culture and social clubs.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "이번 주말 갤러리 프라이빗 투어는 싱글 직장인 회원을 중심으로 진행됩니다.",
+        "en": "This weekend's private gallery tour is organized primarily for single professional members.",
+        "context": "Social / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-060",
+    "korean": "동반자",
+    "pos": "Noun",
+    "english": "Life partner, companion",
+    "nuance": "A deeply respectful word for someone walking alongside you through life's second chapter",
+    "sentences": [
+      {
+        "ko": "서로의 다름을 인정하며 함께 늙어갈 수 있는 든든한 동반자를 만나고 싶어요.",
+        "en": "I hope to meet a steady life partner who embraces our differences as we grow older together.",
+        "context": "Profile / Polite (-해요)"
+      },
+      {
+        "ko": "인생 후반전에는 설렘보다 편안하게 걸어갈 수 있는 동반자가 제일 큰 복이지.",
+        "en": "In the second half of life, having a partner you can walk comfortably beside is the greatest blessing.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "저희 회사는 고객의 성장을 함께 설계하는 신뢰받는 비즈니스 동반자가 되겠습니다.",
+        "en": "Our firm aims to be a trusted business partner designing growth alongside our clients.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-061",
+    "korean": "인맥",
+    "pos": "Noun",
+    "english": "Personal or professional network, connections",
+    "nuance": "The web of trusted relationships cultivated across industries, clubs, and years of career experience",
+    "sentences": [
+      {
+        "ko": "박 대표님은 워낙 인맥이 넓어서 어떤 분야든 믿을 만한 분을 바로 소개해 주세요.",
+        "en": "CEO Park has such a broad network that they can immediately introduce someone trustworthy in almost any field.",
+        "context": "Social / Polite (-해요)"
+      },
+      {
+        "ko": "명함만 많이 모으는 게 아니라 진짜 필요할 때 전화할 수 있는 사람이 진짜 인맥이야.",
+        "en": "A real network isn't about collecting business cards—it's the people you can genuinely call when it counts.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "글로벌 비즈니스 인맥을 바탕으로 신규 해외 시장 진입을 원활히 추진하고 있습니다.",
+        "en": "Leveraging our global business network, we are smoothly advancing our entry into new overseas markets.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-062",
+    "korean": "지인",
+    "pos": "Noun",
+    "english": "Acquaintance, someone one knows",
+    "nuance": "Polite, versatile adult word used for people beyond casual strangers without overstating closeness",
+    "sentences": [
+      {
+        "ko": "친한 지인분이 서래마을에 와인 비스트로를 여셔서 이번 주에 들러보려고요.",
+        "en": "A close acquaintance just opened a wine bistro in Seorae Village, so I'm planning to stop by this week.",
+        "context": "Social / Polite (-해요)"
+      },
+      {
+        "ko": "어플보다는 믿을 만한 지인 소개로 만나는 게 확실히 마음이 놓여.",
+        "en": "Meeting through a trusted acquaintance definitely feels more reassuring than using an app.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "금일 만찬은 업계 주요 지인분들을 모시고 소규모 비공개로 진행됩니다.",
+        "en": "Tonight's dinner will be held privately on a small scale with key industry acquaintances.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-063",
+    "korean": "동호회",
+    "pos": "Noun",
+    "english": "Hobby club, social interest group",
+    "nuance": "Organized adult clubs (golf, tennis, cycling, wine, hiking) that are a mainstay of Seoul social life",
+    "sentences": [
+      {
+        "ko": "주말마다 활동하는 서울 테니스 동호회에서 좋은 분들을 많이 알게 됐어요.",
+        "en": "I've met so many wonderful people through the weekend tennis club I joined in Seoul.",
+        "context": "Social / Polite (-해요)"
+      },
+      {
+        "ko": "와인 동호회 나가 보니까 다들 매너도 좋고 자연스럽게 어울리기 편하더라.",
+        "en": "Joining a wine club turned out great—everyone has good manners and it's easy to mingle naturally.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "사내 동호회 활동을 지원해 부서 간 자연스러운 교류를 장려하고 있습니다.",
+        "en": "We support in-house hobby clubs to encourage natural cross-departmental interaction.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-064",
+    "korean": "모임",
+    "pos": "Noun",
+    "english": "Gathering, meetup, social circle",
+    "nuance": "Covers everything from an intimate 4-person dinner to a monthly executive salon or book club",
+    "sentences": [
+      {
+        "ko": "이번 금요일 저녁에 강남에서 독서 모임이 있는데 같이 참석하실래요?",
+        "en": "There's a book club gathering in Gangnam this Friday evening—would you like to come along?",
+        "context": "Social / Polite (-해요)"
+      },
+      {
+        "ko": "연말이라 모임이 너무 많아서 이번 주는 하루쯤 집에서 푹 쉬려고 해.",
+        "en": "There are so many year-end gatherings that I'm planning to stay home and rest at least one night this week.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "정기 경영자 모임 일정이 다음 달 셋째 주 목요일로 확정되었습니다.",
+        "en": "The regular executive roundtable gathering has been confirmed for the third Thursday of next month.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-065",
+    "korean": "주선하다",
+    "pos": "Verb",
+    "english": "To arrange, set up (an introduction or meeting)",
+    "nuance": "Playing matchmaker or bridge-builder—whether setting up a blind date or a key business intro",
+    "sentences": [
+      {
+        "ko": "이렇게 멋진 분을 소개해 주시고 자리까지 주선해 주셔서 정말 감사해요.",
+        "en": "Thank you so much for introducing me to such a wonderful person and arranging the meeting.",
+        "context": "Social / Polite (-해요)"
+      },
+      {
+        "ko": "두 사람 성격이 딱 맞을 것 같아서 내가 다음 주에 식사 자리 한번 주선해 볼게.",
+        "en": "I think you two would get along great, so let me set up a dinner for next week.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "투자사 대표님과의 단독 미팅을 직접 주선해 주신 덕분에 논의가 크게 진전되었습니다.",
+        "en": "Thanks to your arranging a direct one-on-one meeting with the investment firm's CEO, our talks moved forward significantly.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-066",
+    "korean": "오해",
+    "pos": "Noun",
+    "english": "Misunderstanding",
+    "nuance": "A misreading of tone, texts, or intentions that can quickly snowball if left unspoken",
+    "sentences": [
+      {
+        "ko": "문자만으로 얘기하다 보니 제 의도와 다르게 오해가 생긴 것 같아요.",
+        "en": "Talking only over text seems to have caused a misunderstanding different from what I intended.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "사소한 오해는 혼자 끙끙 앓지 말고 바로 전화해서 얘기하는 게 제일 깔끔해.",
+        "en": "Instead of dwelling on a small misunderstanding alone, calling right away to talk it out is the cleanest fix.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "일정 변경 사유를 사전에 명확히 안내해 불필요한 오해가 없도록 조치하겠습니다.",
+        "en": "We will clearly explain the reason for the schedule change in advance to prevent any unnecessary misunderstanding.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-067",
+    "korean": "풀다",
+    "pos": "Verb",
+    "english": "To resolve, clear up, untangle (misunderstanding or tension)",
+    "nuance": "Used with 오해 (misunderstanding), 마음 (hard feelings), or 분위기 (tense mood) to restore harmony",
+    "sentences": [
+      {
+        "ko": "어제 잠깐 오해가 있었는데 직접 만나서 차분히 얘기하니 금방 풀렸어요.",
+        "en": "There was a brief misunderstanding yesterday, but meeting in person and talking calmly cleared it right up.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "서로 마음 상한 거 오래 두지 말고 오늘 저녁에 한잔하면서 싹 풀자.",
+        "en": "Let's not let hard feelings linger—let's grab a drink tonight and clear the air completely.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "양측의 입장 차이를 솔직하게 공유하며 그동안 쌓인 갈등을 원만히 풀었습니다.",
+        "en": "By candidly sharing both perspectives, we smoothly resolved the tension that had built up.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-068",
+    "korean": "사과하다",
+    "pos": "Verb",
+    "english": "To apologize",
+    "nuance": "Owning a mistake cleanly without excuses—a hallmark of emotional maturity",
+    "sentences": [
+      {
+        "ko": "제가 너무 성급하게 말한 것 같아 미안하다고 먼저 사과했어요.",
+        "en": "I apologized first, saying I was sorry for speaking too hastily.",
+        "context": "Social / Polite (-해요)"
+      },
+      {
+        "ko": "변명 늘어놓지 않고 깔끔하게 사과할 줄 아는 사람이 진짜 어른이지.",
+        "en": "Someone who can apologize cleanly without making excuses is a true adult.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "일정 조율 과정에서 불편을 드린 점에 대해 정중히 사과드립니다.",
+        "en": "I sincerely apologize for the inconvenience caused during the scheduling process.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-069",
+    "korean": "화해하다",
+    "pos": "Verb",
+    "english": "To reconcile, make up",
+    "nuance": "Repairing a rift and moving forward with renewed understanding",
+    "sentences": [
+      {
+        "ko": "서로 감정이 가라앉은 뒤에 진심을 전하고 기분 좋게 화해했어요.",
+        "en": "Once emotions cooled down, we shared how we truly felt and reconciled warmly.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "싸우지 않는 것보다 다툰 뒤에 어떻게 화해하느냐가 훨씬 중요하더라.",
+        "en": "How you make up after a disagreement matters way more than never disagreeing at all.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "오랜 법적 분쟁을 마무리하고 양사가 상호 협력 관계로 화해하게 되었습니다.",
+        "en": "Bringing the long dispute to a close, both companies have reconciled and returned to a cooperative relationship.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-070",
+    "korean": "서운함",
+    "pos": "Noun",
+    "english": "Hurt feeling, quiet disappointment",
+    "nuance": "The noun form of 서운하다; tender disappointment when someone you care about seems thoughtless or distant",
+    "sentences": [
+      {
+        "ko": "작은 서운함이 쌓이기 전에 그때그때 부드럽게 표현하는 게 좋아요.",
+        "en": "It's best to gently voice small hurts as they come up before they pile up.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "기대가 컸던 만큼 솔직히 조금 서운함이 남는 건 어쩔 수 없네.",
+        "en": "Given how much I was looking forward to it, I can't help feeling a little lingering disappointment.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "갑작스러운 담당자 교체에 고객사가 서운함을 느끼지 않도록 인수인계를 세심히 진행하겠습니다.",
+        "en": "We will handle the handover with care so the client does not feel slighted by the sudden change in account lead.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-071",
+    "korean": "눈치",
+    "pos": "Noun",
+    "english": "Social awareness, reading the room",
+    "nuance": "A core Korean social instinct—sensing unspoken mood, timing, and subtle cues without being told",
+    "sentences": [
+      {
+        "ko": "편한 사람 앞에서는 괜히 눈치 보지 않고 자연스럽게 행동할 수 있어서 좋아요.",
+        "en": "I love being around someone comfortable where I can act naturally without constantly walking on eggshells.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "어제 자리에서 분위기가 묘해지니까 다들 슬쩍 눈치 보더라.",
+        "en": "When the mood turned a bit tense at yesterday's dinner, everyone quietly started reading the room.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "상대방의 미묘한 표정 변화를 읽는 눈치와 배려가 원활한 협상의 비결입니다.",
+        "en": "Perceptiveness in reading subtle shifts in expression, paired with consideration, is the key to smooth negotiation.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-072",
+    "korean": "눈치가 빠르다",
+    "pos": "Expression",
+    "english": "To be quick to read the room, perceptive",
+    "nuance": "Praising someone's sharp social intuition—catching hints and adjusting effortlessly",
+    "sentences": [
+      {
+        "ko": "제가 말하기도 전에 조금 추워 보인다고 겉옷을 챙겨주시다니 눈치가 정말 빠르시네요.",
+        "en": "Noticing I looked chilly and offering a jacket before I even said a word—you're remarkably perceptive.",
+        "context": "Dating / Polite (-네요)"
+      },
+      {
+        "ko": "눈치가 빨라서 굳이 길게 설명 안 해도 딱 알아서 챙겨주니까 같이 있으면 편해.",
+        "en": "They're so perceptive that they pick up on things without long explanations, which makes being with them effortless.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "현장 분위기 파악과 눈치가 빠른 김 실장님 덕분에 만찬이 매끄럽게 마무리되었습니다.",
+        "en": "Thanks to Director Kim's sharp read of the room, the dinner wrapped up seamlessly.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-073",
+    "korean": "정이 들다",
+    "pos": "Expression",
+    "english": "To grow fond of, develop deep affection and attachment",
+    "nuance": "Describes the uniquely Korean warmth (정) that quietly roots itself over shared meals, seasons, and time",
+    "sentences": [
+      {
+        "ko": "처음엔 그냥 편한 지인이었는데 자주 보다 보니 어느새 정이 많이 들었어요.",
+        "en": "At first we were just casual acquaintances, but seeing each other often, I've grown deeply fond of them.",
+        "context": "Social / Polite (-해요)"
+      },
+      {
+        "ko": "몇 년째 다니는 동네 와인 바 사장님하고도 이제 가족처럼 정이 들었어.",
+        "en": "After going to my neighborhood wine bar for years, I've grown fond of the owner almost like family.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "지난 5년간 동고동락하며 정이 많이 든 팀원들을 떠나려니 아쉬움이 큽니다.",
+        "en": "It is deeply bittersweet to part with team members I have grown so attached to over five years together.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-074",
+    "korean": "의리",
+    "pos": "Noun",
+    "english": "Loyalty, solidarity, sticking by someone",
+    "nuance": "Standing firmly by friends, partners, or colleagues especially when times aren't convenient",
+    "sentences": [
+      {
+        "ko": "바쁜 일정에도 일부러 지방까지 내려와 준 걸 보고 진짜 의리 있는 사람이라고 느꼈어요.",
+        "en": "Seeing them travel all the way down south despite a packed schedule showed me what true loyalty looks like.",
+        "context": "Social / Polite (-해요)"
+      },
+      {
+        "ko": "우리 20년 넘게 지켜온 의리가 있는데, 힘든 일 있으면 언제든 말해.",
+        "en": "We've had over twenty years of loyalty between us—if you're ever going through a hard time, just say the word.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "어려운 시장 환경 속에서도 끝까지 함께해 준 협력사와의 의리를 결코 잊지 않겠습니다.",
+        "en": "We will never forget the loyalty of the partners who stood by us through difficult market conditions.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-075",
+    "korean": "공감하다",
+    "pos": "Verb",
+    "english": "To empathize, relate to",
+    "nuance": "Validating someone's feelings deeply rather than immediately rushing in with unsolicited fixes",
+    "sentences": [
+      {
+        "ko": "섣불리 조언하기보다 제 이야기에 진심으로 공감해 주셔서 큰 위로가 됐어요.",
+        "en": "Instead of jumping in with hasty advice, genuinely empathizing with my story brought me real comfort.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "비슷한 시기를 지나온 사람이라 그런지 내 고민에 누구보다 잘 공감해 주더라.",
+        "en": "Having been through a similar chapter in life, they related to what I was going through better than anyone.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "현장 실무진이 겪는 애로사항에 깊이 공감하며 현실적인 개선책을 마련하겠습니다.",
+        "en": "We deeply empathize with the challenges faced by field staff and will prepare practical improvements.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-076",
+    "korean": "경청하다",
+    "pos": "Verb",
+    "english": "To listen attentively, truly hear someone out",
+    "nuance": "Elevated, respectful verb for giving someone your undivided attention without interrupting",
+    "sentences": [
+      {
+        "ko": "자기 얘기만 늘어놓지 않고 상대의 말을 차분히 경청하는 분께 호감이 가요.",
+        "en": "I'm drawn to someone who listens attentively instead of talking only about themselves.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "대화 잘하는 사람들을 보면 말을 잘하기보다 남의 얘기를 진짜 잘 경청하더라.",
+        "en": "Great conversationalists aren't just good talkers—they're really good at listening attentively.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "오늘 간담회에서 나온 모든 의견을 겸허히 경청하여 하반기 전략에 반영하겠습니다.",
+        "en": "We will listen attentively to every perspective shared at today's forum and reflect them in our second-half strategy.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-077",
+    "korean": "속마음",
+    "pos": "Noun",
+    "english": "True feelings, inner thoughts",
+    "nuance": "What someone keeps quietly beneath polite surface manners until real trust is established",
+    "sentences": [
+      {
+        "ko": "시간이 좀 흐르면서 이제는 서로의 속마음도 편하게 나눌 수 있게 됐어요.",
+        "en": "As some time has passed, we've reached a place where we can share our true feelings comfortably.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "평소엔 늘 밝게 웃지만 가끔은 속마음을 털어놓을 상대가 필요할 때가 있잖아.",
+        "en": "Even if you always put on a bright smile, sometimes you just need someone you can share your inner thoughts with.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "공식 회의에서는 듣기 어려운 구성원들의 솔직한 속마음을 일대일 면담으로 살피고 있습니다.",
+        "en": "Through one-on-one meetings, we listen for candid thoughts that team members may hesitate to voice in formal meetings.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-078",
+    "korean": "털어놓다",
+    "pos": "Verb",
+    "english": "To open up, confide, get off one's chest",
+    "nuance": "Voluntarily sharing personal worries, past experiences, or hidden emotions with someone you trust",
+    "sentences": [
+      {
+        "ko": "왠지 이분 앞에서는 오랜 고민도 편하게 털어놓을 수 있을 것 같았어요.",
+        "en": "Somehow, I felt like I could comfortably confide even long-held worries to them.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "한남동 바에서 와인 마시다가 오랜만에 속 이야기를 다 털어놓았어.",
+        "en": "Over wine at a bar in Hannam-dong, I opened up and talked about everything on my mind for the first time in ages.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "협업 과정에서 느낀 부담감을 솔직히 털어놓아 주셔서 개선 방향을 빠르게 잡을 수 있었습니다.",
+        "en": "Thank you for candidly sharing the pressure you felt during the collaboration—it helped us set a better course quickly.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-079",
+    "korean": "응원하다",
+    "pos": "Verb",
+    "english": "To cheer on, support wholeheartedly",
+    "nuance": "Warm, encouraging backing for someone's endeavors, new chapters, or personal goals",
+    "sentences": [
+      {
+        "ko": "새로운 사업 준비하시느라 바쁘실 텐데 늘 진심으로 응원하고 있어요.",
+        "en": "I know you must be busy preparing your new venture, and I'm wholeheartedly cheering you on.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "네가 어떤 선택을 하든 친구로서 늘 네 편에서 응원할게.",
+        "en": "Whatever choice you make, as your friend I'll always be in your corner rooting for you.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "새로운 자리에서 더 큰 성과를 이루시길 진심으로 응원하겠습니다.",
+        "en": "I sincerely wish you great success and support you wholeheartedly in your new role.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "relationships-080",
+    "korean": "든든하다",
+    "pos": "Adjective",
+    "english": "Reassuring, supportive, giving a strong sense of security",
+    "nuance": "Feeling emotionally backed and grounded because someone reliable is in your corner",
+    "sentences": [
+      {
+        "ko": "힘든 하루 끝에 제 편이 되어주는 사람이 있다는 생각만으로도 참 든든해요.",
+        "en": "Just knowing there is someone in my corner at the end of a long day feels deeply reassuring.",
+        "context": "Dating / Polite (-해요)"
+      },
+      {
+        "ko": "서울에 마음 터놓을 수 있는 친구가 몇 명만 있어도 인생이 훨씬 든든해.",
+        "en": "Having even a handful of friends in Seoul you can open up to makes life feel so much more grounded.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "오랜 경험을 갖춘 자문단께서 함께해 주시니 이번 프로젝트가 무척 든든합니다.",
+        "en": "Having such an experienced advisory group alongside us gives us tremendous confidence in this project.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  }
+]

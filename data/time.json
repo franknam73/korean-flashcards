@@ -1,0 +1,1922 @@
+[
+  {
+    "id": "time-001",
+    "korean": "일정",
+    "pos": "Noun",
+    "english": "Schedule, itinerary, agenda",
+    "nuance": "Standard Korean term for a planned sequence of appointments, meetings, or travel plans",
+    "sentences": [
+      {
+        "ko": "다음 주 부산 출장 일정이 아직 완전히 정리되지 않았어요.",
+        "en": "Next week's Busan business trip itinerary hasn't been completely sorted out yet.",
+        "context": "Schedule / Polite (-해요)"
+      },
+      {
+        "ko": "이번 주말에 별다른 일정 없으면 성수동에서 저녁이나 같이 먹을까?",
+        "en": "If you don't have any special plans this weekend, want to grab dinner in Seongsu-dong?",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "3분기 이사회 보고 일정을 내일 오전 중으로 공유해 드리겠습니다.",
+        "en": "I will share the Q3 board briefing schedule by tomorrow morning.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-002",
+    "korean": "스케줄",
+    "pos": "Noun",
+    "english": "Schedule, personal calendar",
+    "nuance": "Loanword frequently used in everyday speech and office life when checking personal availability or managing busy calendars",
+    "sentences": [
+      {
+        "ko": "이번 달은 해외 파트너 미팅이 몰려서 스케줄이 꽤 빡빡해요.",
+        "en": "With overseas partner meetings piling up this month, my schedule is pretty tight.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "네 스케줄 확인해 보고 다음 주 수요일이나 목요일 중에 편한 날 알려 줘.",
+        "en": "Check your calendar and let me know whether next Wednesday or Thursday works better.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "대표님 다음 주 스케줄에 건강검진 예약 시간을 반영해 두었습니다.",
+        "en": "I have added your medical checkup appointment to next week's schedule.",
+        "context": "Schedule / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-003",
+    "korean": "조율하다",
+    "pos": "Verb",
+    "english": "To coordinate, align, adjust",
+    "nuance": "Actively reconciling multiple parties' calendars, times, or terms so everyone agrees",
+    "sentences": [
+      {
+        "ko": "참석자들 시간이 다 달라서 회의 날짜를 다시 조율해야 해요.",
+        "en": "Everyone has different availability, so we need to coordinate the meeting date again.",
+        "context": "Schedule / Polite (-해요)"
+      },
+      {
+        "ko": "골프 라운딩 시간은 멤버들끼리 단톡방에서 편하게 조율해 보자.",
+        "en": "Let's casually coordinate the golf tee time with the group in our chat.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "본사 임원진과 화상 회의 시간을 최종 조율한 뒤 회신드리겠습니다.",
+        "en": "I will reply once I finish aligning the video conference time with headquarters executives.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-004",
+    "korean": "앞당기다",
+    "pos": "Verb",
+    "english": "To move up, bring forward",
+    "nuance": "Shifting a scheduled meeting, launch, or departure to an earlier time or date",
+    "sentences": [
+      {
+        "ko": "오후에 갑자기 외부 미팅이 잡혀서 점심 약속을 30분만 앞당겨도 될까요?",
+        "en": "An outside meeting came up suddenly this afternoon—could we move lunch up by 30 minutes?",
+        "context": "Schedule / Polite (-해요)"
+      },
+      {
+        "ko": "비가 온다길래 제주도 가는 비행기를 하루 앞당겨서 예약했어.",
+        "en": "They said rain is coming, so I moved my flight to Jeju up by a day.",
+        "context": "Travel / Casual (-해)"
+      },
+      {
+        "ko": "시장 변화에 대응하기 위해 신제품 출시 시점을 4분기 초로 앞당기기로 결정했습니다.",
+        "en": "To respond to market shifts, we decided to move the product launch forward to early Q4.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-005",
+    "korean": "미루다",
+    "pos": "Verb",
+    "english": "To put off, postpone, delay",
+    "nuance": "Everyday verb for pushing something back, whether rescheduling a dinner or procrastinating on an errand",
+    "sentences": [
+      {
+        "ko": "바쁘다는 핑계로 치과 정기 검진을 몇 달째 미루고 있어요.",
+        "en": "I've been putting off my routine dental checkup for months with the excuse of being busy.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "오늘 컨디션이 별로면 저녁 약속은 다음 주로 미뤄도 괜찮아.",
+        "en": "If you're not feeling great today, it's totally fine to push dinner to next week.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "세부 예산 검토가 끝나지 않아 최종 보고를 금요일 오후로 미루었습니다.",
+        "en": "Because the detailed budget review isn't finished, we pushed the final report to Friday afternoon.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-006",
+    "korean": "연기하다",
+    "pos": "Verb",
+    "english": "To postpone, defer formally",
+    "nuance": "More formal and official than 미루다; used for meetings, contracts, flights, or scheduled events",
+    "sentences": [
+      {
+        "ko": "태풍 영향으로 이번 주 토요일에 예정된 야외 행사가 다음 주로 연기됐어요.",
+        "en": "Due to the typhoon, the outdoor event scheduled for this Saturday was postponed to next week.",
+        "context": "Schedule / Polite (-해요)"
+      },
+      {
+        "ko": "급한 출장이 잡히는 바람에 강릉 여행을 어쩔 수 없이 연기했어.",
+        "en": "An urgent business trip came up, so I had no choice but to postpone my Gangneung trip.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "법무팀의 추가 검토 요청에 따라 계약 체결식을 일주일 연기하겠습니다.",
+        "en": "At the legal team's request for further review, we will postpone the signing ceremony by one week.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-007",
+    "korean": "취소하다",
+    "pos": "Verb",
+    "english": "To cancel",
+    "nuance": "Calling off a reservation, appointment, flight, or scheduled meeting altogether",
+    "sentences": [
+      {
+        "ko": "일정이 바뀌어서 오늘 저녁 레스토랑 예약을 미리 취소했어요.",
+        "en": "My schedule changed, so I canceled tonight's restaurant reservation in advance.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "갑자기 감기 기운이 돌아서 내일 아침 골프 예약은 취소해야겠어.",
+        "en": "I suddenly feel a cold coming on, so I'd better cancel tomorrow morning's golf tee time.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "현지 기상 악화로 오전 도쿄행 항공편이 전면 취소되었습니다.",
+        "en": "Due to severe weather at the destination, the morning flight to Tokyo has been completely canceled.",
+        "context": "Travel / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-008",
+    "korean": "확정하다",
+    "pos": "Verb",
+    "english": "To confirm, finalize, lock in",
+    "nuance": "Settling a tentative date, venue, or plan so it is officially fixed",
+    "sentences": [
+      {
+        "ko": "항공권 가격이 더 오르기 전에 가을 휴가 날짜를 빨리 확정해야 해요.",
+        "en": "I need to lock in my autumn vacation dates before airfare goes up any further.",
+        "context": "Travel / Polite (-해요)"
+      },
+      {
+        "ko": "이번 주 금요일 모임 장소는 한남동 와인 바로 확정했어.",
+        "en": "I finalized the wine bar in Hannam-dong as our spot for Friday's get-together.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "내년도 사업 계획 발표 일시를 11월 14일 오전 10시로 확정하였습니다.",
+        "en": "We have confirmed the presentation of next year's business plan for November 14 at 10:00 AM.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-009",
+    "korean": "임시",
+    "pos": "Noun",
+    "english": "Temporary, provisional, interim",
+    "nuance": "Something arranged as a stopgap or placeholder until a permanent schedule or decision is set",
+    "sentences": [
+      {
+        "ko": "정확한 시간은 아직 안 정해져서 캘린더에 임시로만 표시해 뒀어요.",
+        "en": "The exact time isn't set yet, so I just marked it tentatively on my calendar.",
+        "context": "Schedule / Polite (-해요)"
+      },
+      {
+        "ko": "단골 카페가 공사 중이라 이번 주만 임시로 휴무래.",
+        "en": "My regular café is under renovation, so they're temporarily closed just for this week.",
+        "context": "Seoul Life / Casual (-해)"
+      },
+      {
+        "ko": "긴급 안건 논의를 위해 내일 오후 3시에 임시 임원 회의를 소집합니다.",
+        "en": "We are convening an interim executive meeting tomorrow at 3:00 PM to discuss an urgent agenda item.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-010",
+    "korean": "보류하다",
+    "pos": "Verb",
+    "english": "To put on hold, shelve, suspend",
+    "nuance": "Pausing a decision, project, or booking without canceling it outright, pending more information",
+    "sentences": [
+      {
+        "ko": "금리 추이를 조금 더 지켜보려고 신규 투자 결정은 당분간 보류했어요.",
+        "en": "I put the new investment decision on hold for now to watch interest rate trends a bit longer.",
+        "context": "Finance / Polite (-해요)"
+      },
+      {
+        "ko": "다음 달 일본 여행 계획은 회사 상황이 정리될 때까지 일단 보류해 뒀어.",
+        "en": "I put next month's Japan trip on hold for now until things settle down at work.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "추가 검증 자료가 확보될 때까지 해당 제휴안의 승인을 보류하겠습니다.",
+        "en": "We will hold off on approving the partnership proposal until additional verification data is secured.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-011",
+    "korean": "마감",
+    "pos": "Noun",
+    "english": "Deadline, closing time, cutoff",
+    "nuance": "Used for project deadlines, accounting closes, application cutoffs, and restaurant last-order/closing times",
+    "sentences": [
+      {
+        "ko": "이번 주 금요일이 3분기 실적 보고서 마감이라 요즘 야근이 잦아요.",
+        "en": "This Friday is the Q3 performance report deadline, so I've been working late a lot lately.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "그 식당은 저녁 주문 마감이 8시 반이니까 좀 서둘러서 가야 해.",
+        "en": "Last order at that restaurant is 8:30 PM, so we need to hurry over.",
+        "context": "Dining / Casual (-해)"
+      },
+      {
+        "ko": "제안서 접수 마감 시한인 오늘 오후 6시 전까지 제출을 완료해 주시기 바랍니다.",
+        "en": "Please complete submission before today's 6:00 PM proposal deadline.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-012",
+    "korean": "기한",
+    "pos": "Noun",
+    "english": "Time limit, due date, term",
+    "nuance": "An allotted window or due date by which a task, payment, or contract must be fulfilled",
+    "sentences": [
+      {
+        "ko": "종합소득세 납부 기한을 놓치지 않게 미리 알림을 설정해 뒀어요.",
+        "en": "I set a reminder in advance so I don't miss the income tax payment due date.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "호텔 바우처 사용 기한이 이번 달 말까지던데 얼른 써야겠어.",
+        "en": "My hotel voucher expires at the end of this month, so I'd better use it soon.",
+        "context": "Seoul Life / Casual (-해)"
+      },
+      {
+        "ko": "계약서에 명시된 납품 기한을 철저히 준수해 주시기를 부탁드립니다.",
+        "en": "We kindly ask that you strictly observe the delivery deadline stipulated in the contract.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-013",
+    "korean": "시한",
+    "pos": "Noun",
+    "english": "Strict deadline, expiration limit",
+    "nuance": "Carries a sharper sense of finality or urgency than 기한; often used for ultimatums, negotiations, or hard cutoffs",
+    "sentences": [
+      {
+        "ko": "최종 답변 시한이 내일 정오까지라서 오늘 밤에 결정을 내려야 해요.",
+        "en": "The final response deadline is noon tomorrow, so I have to make a decision tonight.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "공모전 제출 시한이 코앞인데 아직 마지막 문구를 못 골랐네.",
+        "en": "The submission cutoff is right around the corner and I still haven't picked the final wording.",
+        "context": "Personal / Casual (-해)"
+      },
+      {
+        "ko": "협상 타결 시한을 이달 말로 정하고 실무 협의를 집중적으로 진행하고 있습니다.",
+        "en": "We have set the end of this month as the deadline to close negotiations and are focusing working-level talks.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-014",
+    "korean": "촉박하다",
+    "pos": "Adjective",
+    "english": "Tight, pressing, running short of time",
+    "nuance": "Describes a deadline or window that feels dangerously close, leaving almost no buffer",
+    "sentences": [
+      {
+        "ko": "출발 시간이 생각보다 촉박해서 공항철도를 타는 게 더 안전할 것 같아요.",
+        "en": "Departure time is tighter than I expected, so taking the Airport Railroad seems safer.",
+        "context": "Travel / Polite (-해요)"
+      },
+      {
+        "ko": "준비할 시간이 너무 촉박해서 이번 모임은 그냥 간단하게 밥만 먹자.",
+        "en": "We're way too pressed for time to plan anything big, so let's just grab a simple meal.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "심사 일정이 상당히 촉박하오니 수정본을 오늘 오후까지 보내 주시기 바랍니다.",
+        "en": "As the review timeline is quite tight, please send the revised draft by this afternoon.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-015",
+    "korean": "빠듯하다",
+    "pos": "Adjective",
+    "english": "Tight, barely enough, packed",
+    "nuance": "Having just barely enough time (or budget) with zero breathing room between commitments",
+    "sentences": [
+      {
+        "ko": "여의도에서 5시에 끝나고 강남으로 넘어가려면 이동 시간이 좀 빠듯해요.",
+        "en": "Finishing in Yeouido at 5 and getting over to Gangnam leaves a pretty tight transit window.",
+        "context": "Schedule / Polite (-해요)"
+      },
+      {
+        "ko": "이번 주 평일은 저녁마다 약속이 차 있어서 시간이 영 빠듯해.",
+        "en": "My weeknights are booked solid this week, so my schedule is really cramped.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "4분기 목표 달성을 위한 개발 일정이 빠듯하지만 핵심 기능부터 우선 마무리하겠습니다.",
+        "en": "The development timeline for our Q4 targets is tight, but we will finish the core features first.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-016",
+    "korean": "여유 있다",
+    "pos": "Expression",
+    "english": "To have time to spare, be unhurried",
+    "nuance": "Comfortable breathing room in one's schedule, allowing a calm pace without rushing",
+    "sentences": [
+      {
+        "ko": "비행기 탑승까지 아직 두 시간 가까이 여유 있어서 라운지에서 커피 한잔하려고요.",
+        "en": "I still have nearly two hours to spare before boarding, so I'm going to grab a coffee in the lounge.",
+        "context": "Travel / Polite (-해요)"
+      },
+      {
+        "ko": "이번 주 금요일 오후는 모처럼 여유 있으니까 천천히 점심 먹고 산책하자.",
+        "en": "I actually have a relaxed Friday afternoon for once, so let's have a leisurely lunch and a walk.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "검토 기간을 일주일 정도 여유 있게 잡아야 완성도를 높일 수 있습니다.",
+        "en": "We need to build in about a week of buffer for review to raise the overall quality.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-017",
+    "korean": "넉넉하다",
+    "pos": "Adjective",
+    "english": "Ample, generous, plenty (of time)",
+    "nuance": "Generous allocation of time so that delays or unexpected issues won't cause stress",
+    "sentences": [
+      {
+        "ko": "금요일 퇴근길엔 차가 많이 막히니까 이동 시간을 넉넉하게 잡으시는 게 좋아요.",
+        "en": "Friday rush hour traffic is heavy, so it's best to allow plenty of travel time.",
+        "context": "Schedule / Polite (-해요)"
+      },
+      {
+        "ko": "미리 준비해 둔 덕분에 마감까지 시간이 아직 넉넉해서 마음이 편하네.",
+        "en": "Since I prepped ahead of time, I still have ample time before the deadline and feel at ease.",
+        "context": "Everyday / Casual (-해)"
+      },
+      {
+        "ko": "파트너사 내부 승인 절차를 고려하여 회신 기한을 넉넉하게 설정해 드렸습니다.",
+        "en": "Considering your internal approval process, we set a generous deadline for your response.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-018",
+    "korean": "겹치다",
+    "pos": "Verb",
+    "english": "To overlap, conflict (schedules)",
+    "nuance": "Two appointments, trips, or events falling on the same date or time slot",
+    "sentences": [
+      {
+        "ko": "죄송하지만 목요일 오후 2시에 다른 거래처 미팅이랑 시간이 겹쳐요.",
+        "en": "I'm sorry, but Thursday at 2 PM overlaps with another client meeting.",
+        "context": "Schedule / Polite (-해요)"
+      },
+      {
+        "ko": "공교롭게도 친구 결혼식이랑 제주 출장이 딱 겹쳐 버렸어.",
+        "en": "Unfortunately, my friend's wedding and my Jeju business trip landed on the exact same day.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "두 행사의 일정이 겹치지 않도록 10월 셋째 주로 조정해 주시기 바랍니다.",
+        "en": "Please adjust it to the third week of October so the two events do not overlap.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-019",
+    "korean": "비다",
+    "pos": "Verb",
+    "english": "To be open, free, available (a slot)",
+    "nuance": "Used naturally for an open slot in one's calendar, a free evening, or an open restaurant reservation",
+    "sentences": [
+      {
+        "ko": "내일 오후 3시부터 5시 사이가 잠깐 비는데 그때 통화 가능하세요?",
+        "en": "I have a free window tomorrow between 3 and 5 PM—are you available for a call then?",
+        "context": "Schedule / Polite (-해요)"
+      },
+      {
+        "ko": "다음 주 화요일 저녁 비어 있으면 오랜만에 소주 한잔할까?",
+        "en": "If you're free next Tuesday evening, want to grab a drink for the first time in a while?",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "건강검진 센터에 취소 건이 생겨 이번 주 금요일 오전 예약이 비어 있습니다.",
+        "en": "A cancellation came up at the checkup center, so a Friday morning slot is open this week.",
+        "context": "Health / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-020",
+    "korean": "틈틈이",
+    "pos": "Adverb",
+    "english": "Whenever there is a spare moment, in between tasks",
+    "nuance": "Making steady use of brief pauses during a busy day rather than waiting for a long block of free time",
+    "sentences": [
+      {
+        "ko": "회의 사이에 틈틈이 스트레칭을 했더니 어깨 결림이 훨씬 덜해요.",
+        "en": "Stretching in between meetings whenever I get a moment has really eased my shoulder tension.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "요즘 바빠서 길게는 못 읽고 이동할 때 틈틈이 책 보고 있어.",
+        "en": "I'm too busy for long reading sessions lately, so I read bit by bit while commuting.",
+        "context": "Everyday / Casual (-해)"
+      },
+      {
+        "ko": "출장 중에도 틈틈이 이메일을 확인하여 긴급 사안에 대응하고 있습니다.",
+        "en": "Even while on a business trip, I check emails whenever I have a spare moment to handle urgent matters.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-021",
+    "korean": "짬을 내다",
+    "pos": "Expression",
+    "english": "To carve out time, squeeze in a moment",
+    "nuance": "Intentionally freeing up a small window in a packed day for something worthwhile",
+    "sentences": [
+      {
+        "ko": "아무리 바빠도 주 세 번은 짬을 내서 헬스장에 가려고 해요.",
+        "en": "No matter how busy I get, I try to carve out time to hit the gym three times a week.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "점심시간에 잠깐 짬을 내서 근처 갤러리 전시 보고 왔어.",
+        "en": "I squeezed in a quick visit to a nearby gallery exhibition during my lunch break.",
+        "context": "Seoul Life / Casual (-해)"
+      },
+      {
+        "ko": "바쁘신 와중에도 귀한 짬을 내어 자리해 주셔서 진심으로 감사드립니다.",
+        "en": "Thank you sincerely for carving out precious time from your busy schedule to join us.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-022",
+    "korean": "평일",
+    "pos": "Noun",
+    "english": "Weekday",
+    "nuance": "Monday through Friday, often contrasted with weekend crowds, golf fees, or dinner availability",
+    "sentences": [
+      {
+        "ko": "주말에는 예약이 너무 치열해서 건강검진은 일부러 평일로 잡았어요.",
+        "en": "Weekend slots are too competitive, so I deliberately booked my checkup on a weekday.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "그 유명 빵집은 주말엔 줄이 길어서 평일 오전에 가는 게 최고야.",
+        "en": "That popular bakery has huge lines on weekends, so going on a weekday morning is best.",
+        "context": "Seoul Life / Casual (-해)"
+      },
+      {
+        "ko": "평일 오후 6시 이후 접수된 문의는 익일 오전에 순차적으로 처리됩니다.",
+        "en": "Inquiries received after 6:00 PM on weekdays are processed sequentially the following morning.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-023",
+    "korean": "주말",
+    "pos": "Noun",
+    "english": "Weekend",
+    "nuance": "Saturday and Sunday, typically for rest, golf, dining with friends, or short trips outside Seoul",
+    "sentences": [
+      {
+        "ko": "주중에 너무 무리해서 이번 주말에는 집에서 푹 쉬면서 재충전하려고요.",
+        "en": "I pushed myself too hard during the week, so I plan to rest and recharge at home this weekend.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "주말에 날씨 좋으면 양평 쪽으로 드라이브 다녀올까 해.",
+        "en": "If the weather's nice this weekend, I'm thinking of taking a drive out to Yangpyeong.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "주말 동안 서버 정기 점검이 진행되어 일부 사내 시스템 접속이 제한됩니다.",
+        "en": "Scheduled server maintenance will take place over the weekend, restricting access to some internal systems.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-024",
+    "korean": "연휴",
+    "pos": "Noun",
+    "english": "Consecutive holidays, long weekend",
+    "nuance": "Multi-day holiday stretches like Chuseok, Seollal, or three-day weekends when flights and roads fill up",
+    "sentences": [
+      {
+        "ko": "추석 연휴 항공권은 몇 달 전부터 이미 거의 매진이더라고요.",
+        "en": "Flights for the Chuseok holiday stretch were already nearly sold out months in advance.",
+        "context": "Travel / Polite (-해요)"
+      },
+      {
+        "ko": "이번 황금연휴에는 사람 많은 곳 피해서 서울 시내 호텔에서 조용히 쉴 거야.",
+        "en": "For this long holiday weekend, I'm avoiding crowds and relaxing quietly at a hotel in Seoul.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "연휴 직전에는 물류 배송이 집중되므로 발주 일정을 앞당겨 주시기 바랍니다.",
+        "en": "Logistics shipments peak right before long holidays, so please move your order dates up.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-025",
+    "korean": "공휴일",
+    "pos": "Noun",
+    "english": "Public holiday, national holiday",
+    "nuance": "Official red-letter calendar days when banks, government offices, and most businesses close",
+    "sentences": [
+      {
+        "ko": "다음 주 월요일이 대체 공휴일이라 사흘 내리 쉴 수 있어요.",
+        "en": "Next Monday is a substitute public holiday, so we get three days off in a row.",
+        "context": "Schedule / Polite (-해요)"
+      },
+      {
+        "ko": "공휴일에도 문 여는 내과가 동네에 하나 있어서 참 다행이야.",
+        "en": "I'm really glad there's an internal medicine clinic in the neighborhood that stays open on public holidays.",
+        "context": "Seoul Life / Casual (-해)"
+      },
+      {
+        "ko": "법정 공휴일에는 고객 상담 센터가 휴무이오니 온라인 게시판을 이용해 주십시오.",
+        "en": "Our customer service center is closed on statutory public holidays, so please use the online board.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-026",
+    "korean": "분기",
+    "pos": "Noun",
+    "english": "Quarter (fiscal/business quarter)",
+    "nuance": "One of the four three-month business periods (1분기–4분기) central to corporate planning and reporting",
+    "sentences": [
+      {
+        "ko": "3분기 실적 마감이 끝나야 조금 숨을 돌릴 수 있을 것 같아요.",
+        "en": "I think I'll finally be able to catch my breath once the Q3 earnings close is wrapped up.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "오랜 친구들 모임은 분기마다 한 번씩은 꼭 얼굴 보기로 했어.",
+        "en": "My longtime friends and I agreed to make sure we get together at least once a quarter.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "이번 분기 영업이익이 전년 동기 대비 12퍼센트 증가하였습니다.",
+        "en": "Operating profit for this quarter rose 12 percent compared to the same period last year.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-027",
+    "korean": "상반기",
+    "pos": "Noun",
+    "english": "First half of the year (H1)",
+    "nuance": "January through June; widely used in business reviews, hiring cycles, and annual goal-setting",
+    "sentences": [
+      {
+        "ko": "상반기 동안 진행한 신규 프로젝트가 예상보다 좋은 성과를 냈어요.",
+        "en": "The new project we ran during the first half of the year delivered better results than expected.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "올해 상반기는 어떻게 지나갔는지도 모르게 정신없이 흘러갔네.",
+        "en": "The first half of this year flew by in such a blur I barely noticed it passing.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "상반기 경영 실적 점검 회의는 7월 첫째 주 화요일에 개최될 예정입니다.",
+        "en": "The first-half business performance review meeting will be held on the first Tuesday of July.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-028",
+    "korean": "하반기",
+    "pos": "Noun",
+    "english": "Second half of the year (H2)",
+    "nuance": "July through December; associated with budget adjustments, peak campaigns, and year-end targets",
+    "sentences": [
+      {
+        "ko": "하반기에는 해외 출장이 많아서 미리 체력 관리를 좀 해야겠어요.",
+        "en": "I have a lot of overseas business trips in the second half of the year, so I need to stay in shape.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "상반기에 너무 달렸으니 하반기엔 틈틈이 휴가도 챙겨 써야지.",
+        "en": "I ran too hard in the first half, so I'm going to make sure I use my vacation days in the second half.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "하반기 마케팅 예산 배분안을 다음 주 월요일까지 제출해 주시기 바랍니다.",
+        "en": "Please submit the second-half marketing budget allocation plan by next Monday.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-029",
+    "korean": "연말",
+    "pos": "Noun",
+    "english": "Year-end",
+    "nuance": "Late November through December, busy with closing books, year-end gatherings, and fully booked restaurants",
+    "sentences": [
+      {
+        "ko": "연말이라 그런지 괜찮은 식당은 벌써 한 달 전부터 예약이 꽉 찼어요.",
+        "en": "Because it's year-end, all the good restaurants are already booked solid a month ahead.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "연말 모임이 줄줄이 잡혀 있어서 간 건강 좀 챙겨야겠어.",
+        "en": "With year-end gatherings lined up back to back, I really need to take care of my liver.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "연말 결산 일정에 맞추어 모든 법인카드 정산을 12월 20일까지 완료해 주십시오.",
+        "en": "In line with the year-end closing schedule, please complete all corporate card settlements by December 20.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-030",
+    "korean": "연초",
+    "pos": "Noun",
+    "english": "Beginning of the year",
+    "nuance": "January and early February, marked by New Year kickoffs, fresh routines, and annual planning",
+    "sentences": [
+      {
+        "ko": "연초에 세웠던 아침 러닝 루틴을 올해는 아직까지 잘 지키고 있어요.",
+        "en": "I've actually kept up the morning running routine I set at the beginning of the year.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "연초에는 다들 신년회로 바쁘니까 우리는 2월쯤에 느긋하게 보자.",
+        "en": "Everyone's swamped with New Year dinners early in the year, so let's meet at a relaxed pace around February.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "연초 시무식에서 발표된 중장기 전략에 따라 조직 개편을 추진하겠습니다.",
+        "en": "We will proceed with the reorganization in accordance with the mid-to-long-term strategy announced at the New Year kickoff.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-031",
+    "korean": "월초",
+    "pos": "Noun",
+    "english": "Beginning of the month",
+    "nuance": "The first week or so of a month, when monthly targets, retainers, and schedules kick off",
+    "sentences": [
+      {
+        "ko": "월초에는 월간 계획 회의가 몰려 있어서 오전 시간이 늘 정신없어요.",
+        "en": "Monthly planning meetings pile up at the beginning of the month, so my mornings are always hectic.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "다음 달 월초에 하루 휴가 내고 속초에 회 먹으러 다녀올까 해.",
+        "en": "I'm thinking of taking a day off early next month to head to Sokcho for fresh sashimi.",
+        "context": "Travel / Casual (-해)"
+      },
+      {
+        "ko": "임대료 및 관리비 청구서는 매달 월초에 등록된 이메일로 발송됩니다.",
+        "en": "Rent and maintenance invoices are sent to your registered email at the beginning of each month.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-032",
+    "korean": "월말",
+    "pos": "Noun",
+    "english": "End of the month",
+    "nuance": "The closing days of a month, associated with billing cycles, sales closes, and tight deadlines",
+    "sentences": [
+      {
+        "ko": "월말 정산 업무 때문에 이번 주에는 평일 저녁 약속을 잡기가 어려워요.",
+        "en": "Because of month-end closing duties, it's hard to make weeknight plans this week.",
+        "context": "Schedule / Polite (-해요)"
+      },
+      {
+        "ko": "월말에 카드 명세서 볼 때마다 외식비가 왜 이렇게 많이 나오나 싶어.",
+        "en": "Every time I check my credit card statement at month-end, I wonder how dining out added up so fast.",
+        "context": "Everyday / Casual (-해)"
+      },
+      {
+        "ko": "월말 매출 마감 전까지 미수금 현황을 재점검하여 보고해 주시기 바랍니다.",
+        "en": "Please double-check the accounts receivable status and report before the month-end sales close.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-033",
+    "korean": "당일",
+    "pos": "Noun",
+    "english": "The very day, same day",
+    "nuance": "The exact day an event occurs; common for same-day cancellations, day trips, or same-day delivery",
+    "sentences": [
+      {
+        "ko": "예약 당일에 취소하면 위약금이 발생하니까 하루 전까지는 결정해야 해요.",
+        "en": "Canceling on the day of the reservation incurs a penalty, so I need to decide by the day before.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "KTX 타면 금방이니까 이번 대전 출장은 당일치기로 다녀올 거야.",
+        "en": "It's quick on the KTX, so I'm doing this Daejeon trip as a same-day round trip.",
+        "context": "Travel / Casual (-해)"
+      },
+      {
+        "ko": "행사 당일 오전 9시부터 로비에서 참석자 등록이 시작됩니다.",
+        "en": "Attendee registration will begin in the lobby at 9:00 AM on the day of the event.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-034",
+    "korean": "전날",
+    "pos": "Noun",
+    "english": "The day before, previous day",
+    "nuance": "Used when preparing for an event, fasting before a checkup, or confirming appointments the day prior",
+    "sentences": [
+      {
+        "ko": "건강검진 전날 저녁 9시 이후부터는 물도 마시지 말라고 하더라고요.",
+        "en": "They told me not to drink even water after 9 PM the night before my medical checkup.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "출국 전날 밤에 짐 싸려면 정신없으니까 주말에 미리 챙겨 놔야지.",
+        "en": "Packing the night before a flight is too hectic, so I'll get my suitcase ready over the weekend.",
+        "context": "Travel / Casual (-해)"
+      },
+      {
+        "ko": "중요 프레젠테이션 전날에는 최종 리허설을 통해 발표 자료를 점검합니다.",
+        "en": "The day before an important presentation, we review the slides through a final rehearsal.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-035",
+    "korean": "다음 날",
+    "pos": "Noun",
+    "english": "The next day, following day",
+    "nuance": "Natural everyday phrase for the day immediately after an event, late night, or meeting",
+    "sentences": [
+      {
+        "ko": "요즘은 밤늦게 와인을 마시면 다음 날 아침 컨디션이 확 떨어져요.",
+        "en": "These days, if I drink wine late at night, I really feel it the next morning.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "골프 라운딩 다녀온 다음 날은 꼭 허벅지가 뻐근하더라.",
+        "en": "The day after a round of golf, my thighs always feel stiff.",
+        "context": "Sports / Casual (-해)"
+      },
+      {
+        "ko": "회의록은 정리되는 대로 다음 날 오전까지 전 참석자께 공유드리겠습니다.",
+        "en": "As soon as the minutes are organized, I will share them with all attendees by the following morning.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-036",
+    "korean": "며칠",
+    "pos": "Noun",
+    "english": "A few days, several days",
+    "nuance": "Indefinite short stretch of roughly 2 to 5 days; also used to ask 'what date of the month?'",
+    "sentences": [
+      {
+        "ko": "요즘 며칠째 미세먼지가 심해서 한강 산책을 못 나가고 있어요.",
+        "en": "Fine dust has been bad for several days now, so I haven't been able to go for my Han River walk.",
+        "context": "Seoul Life / Polite (-해요)"
+      },
+      {
+        "ko": "너무 무리하지 말고 며칠이라도 휴가 내서 푹 쉬다 와.",
+        "en": "Don't overdo it—take even a few days off and get some real rest.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "최종 승인까지는 행정 절차상 며칠 정도 더 소요될 전망입니다.",
+        "en": "Due to administrative procedures, final approval is expected to take a few more days.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-037",
+    "korean": "보름",
+    "pos": "Noun",
+    "english": "Fifteen days, half a month",
+    "nuance": "Traditional yet very common Korean duration meaning roughly two weeks / fifteen days",
+    "sentences": [
+      {
+        "ko": "유럽 출장까지 이제 보름밖에 안 남아서 슬슬 준비를 시작해야 해요.",
+        "en": "There are only about two weeks left until my Europe business trip, so I need to start preparing.",
+        "context": "Travel / Polite (-해요)"
+      },
+      {
+        "ko": "허리 삐끗한 뒤로 보름 동안 운동 쉬었더니 몸이 근질근질해.",
+        "en": "After resting from exercise for half a month because of my tweaked back, I'm itching to move again.",
+        "context": "Health / Casual (-해)"
+      },
+      {
+        "ko": "맞춤 양복 제작 및 가봉을 완료하는 데 약 보름가량 소요됩니다.",
+        "en": "Completing a bespoke suit and fitting takes approximately fifteen days.",
+        "context": "Seoul Life / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-038",
+    "korean": "남짓",
+    "pos": "Noun",
+    "english": "Just over, slightly more than",
+    "nuance": "Bound noun placed after a duration or number (한 시간 남짓, 한 달 남짓) meaning 'a little over'",
+    "sentences": [
+      {
+        "ko": "집에서 인천공항까지 차가 안 막히면 한 시간 남짓 걸려요.",
+        "en": "When there's no traffic, it takes just over an hour from my place to Incheon Airport.",
+        "context": "Travel / Polite (-해요)"
+      },
+      {
+        "ko": "올해가 이제 한 달 남짓 남았다니 시간 참 빠르네.",
+        "en": "Hard to believe there's just over a month left in the year—time flies.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "이번 정기 임원 세미나는 질의응답을 포함해 두 시간 남짓 진행될 예정입니다.",
+        "en": "This regular executive seminar is scheduled to run just over two hours, including Q&A.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-039",
+    "korean": "조만간",
+    "pos": "Adverb",
+    "english": "Before long, sometime soon",
+    "nuance": "Warm, natural way to refer to the near future without locking in a specific date yet",
+    "sentences": [
+      {
+        "ko": "바쁜 시즌이 거의 끝나가니까 조만간 날짜 잡아서 식사 한번 하시죠.",
+        "en": "Our busy season is almost wrapping up, so let's pick a date and have a meal sometime soon.",
+        "context": "Social / Polite (-해요)"
+      },
+      {
+        "ko": "새로 옮긴 사무실 구경하러 조만간 커피 사 들고 들를게.",
+        "en": "I'll drop by with coffee sometime soon to check out your new office.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "검토 중인 신규 협력 건에 대해 조만간 공식적인 입장을 전달드리겠습니다.",
+        "en": "We will convey our official position on the partnership under review before long.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-040",
+    "korean": "머지않아",
+    "pos": "Adverb",
+    "english": "Soon, in the near future, before long",
+    "nuance": "Slightly more reflective or formal than 조만간, expressing confidence that an outcome or season is approaching",
+    "sentences": [
+      {
+        "ko": "아침저녁 바람이 선선해진 걸 보니 머지않아 단풍 시즌이 오겠네요.",
+        "en": "Feeling the cool morning and evening breeze, autumn foliage season will be here before long.",
+        "context": "Seoul Life / Polite (-네요)"
+      },
+      {
+        "ko": "그동안 고생 많이 했으니까 머지않아 꼭 좋은 소식 들려올 거야.",
+        "en": "You've worked so hard all this time—good news is bound to come soon.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "현재 진행 중인 임상 시험의 중간 결과가 머지않아 발표될 예정입니다.",
+        "en": "Interim results of the ongoing clinical trial are expected to be announced in the near future.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-041",
+    "korean": "당분간",
+    "pos": "Adverb",
+    "english": "For the time being, for now",
+    "nuance": "Indicating a temporary state or policy that will stay in place for an unspecified period",
+    "sentences": [
+      {
+        "ko": "건강검진 수치가 조금 올라서 당분간은 술자리를 줄이려고 해요.",
+        "en": "My checkup numbers crept up a bit, so I'm going to cut back on drinking gatherings for now.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "큰 프로젝트 하나 막 끝냈으니까 당분간은 칼퇴하면서 쉬어.",
+        "en": "You just wrapped up a huge project, so leave work on time and rest for the time being.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "후임자가 선임될 때까지 당분간 본부장이 해당 업무를 겸임합니다.",
+        "en": "Until a successor is appointed, the division head will concurrently oversee the role for the time being.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-042",
+    "korean": "한동안",
+    "pos": "Noun",
+    "english": "For a while, for quite some time",
+    "nuance": "A noticeable stretch of time in the past or future, typically weeks or months",
+    "sentences": [
+      {
+        "ko": "무릎 상태가 안 좋아서 한동안 골프를 쉬었다가 최근에 다시 시작했어요.",
+        "en": "My knee wasn't great so I took a break from golf for a while, and I just started back up recently.",
+        "context": "Sports / Polite (-해요)"
+      },
+      {
+        "ko": "그 식당 한동안 뜸했는데 요즘 메뉴가 새로 바뀌었다더라.",
+        "en": "I hadn't been to that restaurant for a while, and apparently they've revamped their menu lately.",
+        "context": "Dining / Casual (-해)"
+      },
+      {
+        "ko": "글로벌 공급망 불안정으로 인해 원자재 가격 변동이 한동안 지속될 전망입니다.",
+        "en": "Due to global supply chain instability, raw material price fluctuations are expected to persist for a while.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-043",
+    "korean": "꾸준히",
+    "pos": "Adverb",
+    "english": "Consistently, steadily, persistently",
+    "nuance": "Positive emphasis on maintaining a habit, effort, or growth rate without dropping off",
+    "sentences": [
+      {
+        "ko": "작년부터 필라테스를 꾸준히 다녔더니 자세가 확실히 좋아졌어요.",
+        "en": "Going to Pilates consistently since last year has noticeably improved my posture.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "나이 들수록 무리하게 하기보다 매일 30분씩 꾸준히 걷는 게 최고야.",
+        "en": "As you get older, walking steadily for 30 minutes a day beats pushing yourself too hard.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "최근 3년간 해외 법인의 매출이 꾸준히 성장세를 기록하고 있습니다.",
+        "en": "Over the past three years, our overseas subsidiary's revenue has recorded steady growth.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-044",
+    "korean": "수시로",
+    "pos": "Adverb",
+    "english": "Frequently, at any time, on an ongoing basis",
+    "nuance": "Checking or doing something repeatedly whenever needed, without waiting for a fixed schedule",
+    "sentences": [
+      {
+        "ko": "비행기 출발 시간이 바뀔 수도 있어서 공항 앱을 수시로 확인하고 있어요.",
+        "en": "The departure time might change, so I'm checking the airport app constantly.",
+        "context": "Travel / Polite (-해요)"
+      },
+      {
+        "ko": "혈압은 집에서도 수시로 재 보고 기록해 두는 게 좋대.",
+        "en": "They say it's good to check your blood pressure frequently at home and keep a log.",
+        "context": "Health / Casual (-해)"
+      },
+      {
+        "ko": "현장 진행 상황을 수시로 보고받아 리스크에 선제적으로 대응하겠습니다.",
+        "en": "We will receive ongoing updates from the field to respond proactively to risks.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-045",
+    "korean": "간간이",
+    "pos": "Adverb",
+    "english": "Occasionally, now and then, intermittently",
+    "nuance": "Happening at light, irregular intervals—like an occasional phone call, breeze, or drizzle",
+    "sentences": [
+      {
+        "ko": "은퇴하신 전 직장 상사분과도 명절마다 간간이 안부를 주고받아요.",
+        "en": "I still exchange greetings now and then around holidays with my retired former boss.",
+        "context": "Social / Polite (-해요)"
+      },
+      {
+        "ko": "오늘 오전에는 비가 간간이 내리다가 오후엔 맑게 갠대.",
+        "en": "They say rain will fall intermittently this morning and then clear up in the afternoon.",
+        "context": "Everyday / Casual (-해)"
+      },
+      {
+        "ko": "본격적인 계약 이전에도 실무진 간에 간간이 의견 교환이 이루어졌습니다.",
+        "en": "Even prior to formal contracting, working-level staff occasionally exchanged views.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-046",
+    "korean": "이따금",
+    "pos": "Adverb",
+    "english": "Once in a while, from time to time",
+    "nuance": "Gentle, slightly nostalgic tone for things done sporadically when the mood strikes",
+    "sentences": [
+      {
+        "ko": "머리가 복잡할 때는 이따금 혼자 북촌 골목을 천천히 걸어요.",
+        "en": "When my head feels cluttered, I occasionally take a slow solo walk through the alleys of Bukchon.",
+        "context": "Seoul Life / Polite (-해요)"
+      },
+      {
+        "ko": "평소엔 집밥 위주로 먹다가 이따금 제대로 된 스테이크가 당길 때가 있어.",
+        "en": "I usually stick to home-cooked meals, but once in a while I crave a proper steak.",
+        "context": "Dining / Casual (-해)"
+      },
+      {
+        "ko": "장시간 비행 후에는 이따금 시차 적응에 며칠이 걸리는 경우도 있습니다.",
+        "en": "After a long-haul flight, it occasionally takes several days to adjust to the time difference.",
+        "context": "Travel / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-047",
+    "korean": "종종",
+    "pos": "Adverb",
+    "english": "Often, fairly frequently",
+    "nuance": "More frequent than 간간이 or 이따금, yet softer than 자주; natural in both casual and polished speech",
+    "sentences": [
+      {
+        "ko": "광화문 쪽에 미팅이 있을 때면 이 국밥집에 종종 들러요.",
+        "en": "Whenever I have a meeting around Gwanghwamun, I often drop by this gukbap spot.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "요즘은 주말 아침에 혼자 조조 영화 보러 종종 가는데 꽤 괜찮더라.",
+        "en": "Lately I often go to early-morning movies by myself on weekends, and it's actually really nice.",
+        "context": "Seoul Life / Casual (-해)"
+      },
+      {
+        "ko": "해외 거래처와 시차 문제로 야간 화상 회의를 진행하는 일이 종종 발생합니다.",
+        "en": "Due to time zone differences with overseas clients, late-night video calls occur fairly often.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-048",
+    "korean": "빈번하다",
+    "pos": "Adjective",
+    "english": "Frequent, recurring repeatedly",
+    "nuance": "Formal adjective describing repeated occurrences, often problems, travel, or exchanges",
+    "sentences": [
+      {
+        "ko": "요즘 해외 출장이 너무 빈번해서 시차 적응할 틈이 없어요.",
+        "en": "My overseas trips have been so frequent lately that I barely have time to recover from jet lag.",
+        "context": "Travel / Polite (-해요)"
+      },
+      {
+        "ko": "이 구간은 출퇴근 시간대에 접촉 사고가 유독 빈번하더라고.",
+        "en": "Fender-benders happen especially frequently along this stretch during rush hour.",
+        "context": "Seoul Life / Casual (-해)"
+      },
+      {
+        "ko": "일정 변경이 빈번하게 발생하면 협력사와의 신뢰에 영향을 줄 수 있습니다.",
+        "en": "If schedule changes occur frequently, it can affect trust with our partner companies.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-049",
+    "korean": "매번",
+    "pos": "Adverb",
+    "english": "Every time, each time",
+    "nuance": "Neutral or appreciative expression for something that happens consistently on every occasion",
+    "sentences": [
+      {
+        "ko": "오실 때마다 이렇게 좋은 와인을 챙겨 와 주셔서 매번 감사해요.",
+        "en": "Thank you every time for bringing such great wine whenever you visit.",
+        "context": "Social / Polite (-해요)"
+      },
+      {
+        "ko": "여긴 메뉴 고를 때마다 다 맛있어 보여서 매번 고민하게 돼.",
+        "en": "Everything looks so good here that I agonize over the menu every time.",
+        "context": "Dining / Casual (-해)"
+      },
+      {
+        "ko": "정기 감사 때마다 자료를 꼼꼼히 준비해 주셔서 매번 수월하게 마치고 있습니다.",
+        "en": "Thanks to your thorough preparation for each regular audit, we wrap it up smoothly every time.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-050",
+    "korean": "번번이",
+    "pos": "Adverb",
+    "english": "Every single time (often with frustration)",
+    "nuance": "Unlike neutral 매번, 번번이 usually carries exasperation over repeated misses, rejections, or setbacks",
+    "sentences": [
+      {
+        "ko": "인기 있는 오마카세 식당이라 예약 오픈 날마다 시도해도 번번이 실패해요.",
+        "en": "It's such a popular omakase spot that even when I try on booking day, I fail every single time.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "우산 안 챙긴 날에만 번번이 소나기가 쏟아지더라.",
+        "en": "It pours down rain every single time I forget to bring an umbrella.",
+        "context": "Everyday / Casual (-해)"
+      },
+      {
+        "ko": "핵심 조건에서 이견을 좁히지 못해 협상이 번번이 난항을 겪었습니다.",
+        "en": "Unable to narrow the gap on key terms, negotiations ran into obstacles every single time.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-051",
+    "korean": "직전",
+    "pos": "Noun",
+    "english": "Right before, just prior to",
+    "nuance": "Moments or days immediately preceding a deadline, flight, or meeting",
+    "sentences": [
+      {
+        "ko": "발표 직전에 슬라이드 오타를 발견해서 급히 수정했어요.",
+        "en": "I spotted a typo on a slide right before the presentation and fixed it in a hurry.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "출발 직전에 여권 챙겼는지 꼭 한 번 더 확인해.",
+        "en": "Make sure you double-check that you have your passport right before heading out.",
+        "context": "Travel / Casual (-해)"
+      },
+      {
+        "ko": "계약 체결 직전까지 양측 법률 대리인이 세부 문구를 최종 검토하였습니다.",
+        "en": "Both sides' legal counsel reviewed the fine print right up until just before signing.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-052",
+    "korean": "직후",
+    "pos": "Noun",
+    "english": "Right after, immediately following",
+    "nuance": "The immediate moment following an event, meal, meeting, or announcement",
+    "sentences": [
+      {
+        "ko": "점심 식사 직후에 15분만 걸어도 오후에 덜 졸리더라고요.",
+        "en": "Even a 15-minute walk right after lunch keeps me from getting drowsy in the afternoon.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "연휴 직후 월요일은 도로도 사무실도 유난히 더 바쁜 느낌이야.",
+        "en": "The Monday right after a long holiday always feels extra hectic both on the road and at the office.",
+        "context": "Seoul Life / Casual (-해)"
+      },
+      {
+        "ko": "이사회 종료 직후 주요 의결 사항을 보도자료로 배포할 예정입니다.",
+        "en": "Immediately following the board meeting, we will issue a press release on the key resolutions.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-053",
+    "korean": "도중",
+    "pos": "Noun",
+    "english": "In the middle of, midway through",
+    "nuance": "An interruption or event occurring partway through a journey, meeting, or process",
+    "sentences": [
+      {
+        "ko": "회의 도중에 급한 전화가 와서 잠시 자리를 비워야 했어요.",
+        "en": "An urgent call came in during the meeting, so I had to step out for a moment.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "라운딩 도중에 갑자기 소나기가 내려서 전반만 치고 철수했어.",
+        "en": "A sudden downpour hit midway through our golf round, so we called it off after the front nine.",
+        "context": "Sports / Casual (-해)"
+      },
+      {
+        "ko": "이동 도중 교통 정체가 발생하여 도착 예정 시각이 다소 늦어지고 있습니다.",
+        "en": "Traffic congestion occurred en route, so our estimated arrival time is running slightly late.",
+        "context": "Schedule / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-054",
+    "korean": "그동안",
+    "pos": "Noun",
+    "english": "In the meantime, during that time, all this while",
+    "nuance": "Refers warmly or reflectively to the span of time elapsed up until now or between meetings",
+    "sentences": [
+      {
+        "ko": "오랜만이네요, 그동안 별일 없이 잘 지내셨어요?",
+        "en": "Long time no see—have you been doing well all this while?",
+        "context": "Social / Polite (-해요)"
+      },
+      {
+        "ko": "그동안 바빠서 연락 못 했는데 이번 주에 저녁 한번 내가 살게.",
+        "en": "I've been too busy to reach out lately—dinner's on me this week.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "그동안 추진해 온 해외 시장 진출 전략이 이제 가시적인 성과를 내고 있습니다.",
+        "en": "The overseas expansion strategy we have pursued all this while is now yielding tangible results.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-055",
+    "korean": "그사이에",
+    "pos": "Expression",
+    "english": "Meanwhile, in that short interval",
+    "nuance": "Highlights how something shifted or got done within a brief gap of time",
+    "sentences": [
+      {
+        "ko": "잠깐 자리 비운 그사이에 부재중 전화가 세 통이나 와 있었어요.",
+        "en": "In the brief moment I stepped away, three missed calls came in.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "몇 달 안 왔더니 그사이에 동네에 멋진 와인 숍이 또 생겼네.",
+        "en": "I stayed away for just a few months, and meanwhile another great wine shop opened in the neighborhood.",
+        "context": "Seoul Life / Casual (-해)"
+      },
+      {
+        "ko": "오전 회의를 마치고 점심 전 그사이에 결재 서류를 모두 검토하겠습니다.",
+        "en": "I will review all approval documents in the window between the morning meeting and lunch.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-056",
+    "korean": "미리",
+    "pos": "Adverb",
+    "english": "In advance, beforehand",
+    "nuance": "Everyday, versatile adverb for proactive planning, booking, or giving a heads-up",
+    "sentences": [
+      {
+        "ko": "주말에는 주차장이 금방 차니까 20분쯤 미리 도착하시는 게 편해요.",
+        "en": "The parking lot fills up quickly on weekends, so it's easier if you arrive about 20 minutes early.",
+        "context": "Schedule / Polite (-해요)"
+      },
+      {
+        "ko": "혹시 일정 바뀌면 당일에 말하지 말고 하루 전에 미리 알려 줘.",
+        "en": "If your plans change, don't wait until the day of—let me know a day in advance.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "원활한 회의 진행을 위해 관련 보고서를 미리 검토해 오시기 바랍니다.",
+        "en": "For a smooth meeting, please review the relevant report beforehand.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-057",
+    "korean": "사전에",
+    "pos": "Adverb",
+    "english": "Prior to, in advance (formal)",
+    "nuance": "Polished business and administrative equivalent of 미리; used for prior approval, notice, or coordination",
+    "sentences": [
+      {
+        "ko": "주차 등록을 사전에 해 두어야 무료 출차가 가능해요.",
+        "en": "You need to register your plate in advance to exit without a parking fee.",
+        "context": "Seoul Life / Polite (-해요)"
+      },
+      {
+        "ko": "큰 변동 사항이 있으면 사전에 한마디만 해 주면 서로 편하지.",
+        "en": "When there's a big change, a quick heads-up beforehand makes things easier for everyone.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "외부 강연이나 인터뷰를 진행하실 경우 사전에 홍보팀과 협의해 주십시오.",
+        "en": "If you plan to give an external lecture or interview, please coordinate with the PR team beforehand.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-058",
+    "korean": "즉석에서",
+    "pos": "Adverb",
+    "english": "On the spot, right then and there",
+    "nuance": "Deciding, agreeing, or making something spontaneously without prior preparation",
+    "sentences": [
+      {
+        "ko": "분위기가 좋아서 모임 끝나고 즉석에서 다음 달 여행 날짜까지 잡았어요.",
+        "en": "The mood was so great that after dinner we picked next month's trip dates right on the spot.",
+        "context": "Social / Polite (-해요)"
+      },
+      {
+        "ko": "이 집은 주문하자마자 즉석에서 면을 뽑아 줘서 식감이 완전히 달라.",
+        "en": "This place pulls the noodles to order on the spot, so the texture is completely different.",
+        "context": "Dining / Casual (-해)"
+      },
+      {
+        "ko": "제안 내용이 명확하여 대표님께서 회의 도중 즉석에서 예산을 승인하셨습니다.",
+        "en": "Because the proposal was clear, the CEO approved the budget on the spot during the meeting.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-059",
+    "korean": "즉각",
+    "pos": "Adverb",
+    "english": "Immediately, promptly, right away",
+    "nuance": "Decisive, urgent immediacy in professional responses, crisis handling, or action",
+    "sentences": [
+      {
+        "ko": "고객 불만이 접수되면 담당 팀에서 즉각 확인하고 연락드리고 있어요.",
+        "en": "Whenever a customer complaint comes in, the team checks and follows up immediately.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "카드 해외 결제 문자가 이상하게 오길래 즉각 정지 신청했어.",
+        "en": "A suspicious overseas charge text popped up on my card, so I froze it immediately.",
+        "context": "Everyday / Casual (-해)"
+      },
+      {
+        "ko": "보안 취약점이 발견되는 즉시 즉각적인 차단 조치를 시행하겠습니다.",
+        "en": "The moment a security vulnerability is detected, we will implement immediate blocking measures.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-060",
+    "korean": "신속하게",
+    "pos": "Adverb",
+    "english": "Promptly, swiftly, rapidly",
+    "nuance": "Polished term emphasizing speed combined with efficiency and competence",
+    "sentences": [
+      {
+        "ko": "급한 요청이었는데 거래처에서 자료를 정말 신속하게 보내 줬어요.",
+        "en": "It was an urgent request, and the partner sent the documents over remarkably promptly.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "공항에서 수하물이 의외로 신속하게 나와서 리무진 버스를 바로 탔어.",
+        "en": "My luggage came out surprisingly fast at the airport, so I caught the limousine bus right away.",
+        "context": "Travel / Casual (-해)"
+      },
+      {
+        "ko": "접수된 민원 사항은 관련 부서와 협조하여 신속하게 처리하겠습니다.",
+        "en": "We will coordinate with the relevant departments to handle the submitted inquiry promptly.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-061",
+    "korean": "지체 없이",
+    "pos": "Expression",
+    "english": "Without delay, straightaway",
+    "nuance": "Firm, reliable commitment to act right away with zero stalling",
+    "sentences": [
+      {
+        "ko": "수정된 계약서가 도착하면 지체 없이 검토해서 회신드릴게요.",
+        "en": "As soon as the revised contract arrives, I'll review it and reply without delay.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "가슴이 답답한 증상이 계속되면 미루지 말고 지체 없이 병원 가 봐.",
+        "en": "If that chest tightness keeps up, don't put it off—go see a doctor without delay.",
+        "context": "Health / Casual (-해)"
+      },
+      {
+        "ko": "최종 결재가 완료되는 대로 지체 없이 대금을 송금해 드리겠습니다.",
+        "en": "As soon as final approval is completed, we will remit payment without delay.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-062",
+    "korean": "늦어지다",
+    "pos": "Verb",
+    "english": "To be delayed, run late",
+    "nuance": "Natural everyday verb when a meeting runs over, a reply takes longer, or arrival is pushed back",
+    "sentences": [
+      {
+        "ko": "앞선 회의가 길어져서 도착이 15분 정도 늦어질 것 같아요.",
+        "en": "My earlier meeting is running long, so I think I'll arrive about 15 minutes late.",
+        "context": "Schedule / Polite (-해요)"
+      },
+      {
+        "ko": "오늘 퇴근이 좀 늦어질 것 같으니까 먼저 시켜서 먹고 있어.",
+        "en": "I'm going to be getting off work a bit late today, so go ahead and order without me.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "현지 통관 절차가 예상보다 까다로워 납품 일정이 다소 늦어지고 있습니다.",
+        "en": "Local customs clearance is stricter than expected, so the delivery schedule is running slightly late.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-063",
+    "korean": "지연되다",
+    "pos": "Verb",
+    "english": "To be delayed (formal)",
+    "nuance": "Used officially for flights, trains, construction, payments, or project schedules",
+    "sentences": [
+      {
+        "ko": "안개 때문에 김포행 비행기가 한 시간 가까이 지연되고 있어요.",
+        "en": "Because of fog, my flight to Gimpo is delayed by nearly an hour.",
+        "context": "Travel / Polite (-해요)"
+      },
+      {
+        "ko": "인테리어 자재 수급이 밀려서 아파트 리모델링이 일주일 지연됐대.",
+        "en": "Supply of interior materials backed up, so the apartment remodel was delayed by a week.",
+        "context": "Seoul Life / Casual (-해)"
+      },
+      {
+        "ko": "시스템 점검 작업으로 인해 출금 서비스가 일시적으로 지연되고 있습니다.",
+        "en": "Due to system maintenance, withdrawal services are temporarily experiencing delays.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-064",
+    "korean": "정시에",
+    "pos": "Adverb",
+    "english": "On time, punctually, right on schedule",
+    "nuance": "Starting or arriving right at the scheduled hour (flights, trains, meetings, clocking out)",
+    "sentences": [
+      {
+        "ko": "다행히 날씨가 좋아서 항공편이 지연 없이 정시에 출발했어요.",
+        "en": "Luckily the weather was clear, so the flight departed right on schedule without delay.",
+        "context": "Travel / Polite (-해요)"
+      },
+      {
+        "ko": "오늘은 웬일로 일이 깔끔하게 끝나서 오랜만에 정시에 퇴근했어.",
+        "en": "For once everything wrapped up cleanly today, so I left work right on time.",
+        "context": "Everyday / Casual (-해)"
+      },
+      {
+        "ko": "행사가 정시에 개회될 수 있도록 시작 10분 전까지 착석해 주시기 바랍니다.",
+        "en": "Please be seated 10 minutes before start time so the event can open punctually.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-065",
+    "korean": "제때",
+    "pos": "Adverb",
+    "english": "On time, in a timely manner, when needed",
+    "nuance": "Doing something at the right moment—eating meals on time, submitting reports before cutoff, treating symptoms early",
+    "sentences": [
+      {
+        "ko": "아무리 바빠도 끼니는 제때 챙겨 드셔야 위가 상하지 않아요.",
+        "en": "No matter how busy you are, you have to eat your meals on time so your stomach doesn't suffer.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "엔진 오일을 제때 갈아 줘야 차가 오래 잔고장 없이 굴러가.",
+        "en": "Changing the engine oil on time keeps a car running for years without minor breakdowns.",
+        "context": "Everyday / Casual (-해)"
+      },
+      {
+        "ko": "핵심 부품이 제때 공급되지 않아 생산 라인 가동 계획을 조정하였습니다.",
+        "en": "Because key components were not supplied in time, we adjusted the production line schedule.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-066",
+    "korean": "딱 맞춰",
+    "pos": "Expression",
+    "english": "Just in time, right on the dot",
+    "nuance": "Arriving or finishing cleanly right at the exact target time or right as something starts",
+    "sentences": [
+      {
+        "ko": "차가 조금 밀렸는데 다행히 예약 시간에 딱 맞춰 도착했어요.",
+        "en": "Traffic was a bit slow, but luckily I arrived right on the dot for the reservation.",
+        "context": "Dining / Polite (-해요)"
+      },
+      {
+        "ko": "단풍 절정 시기에 딱 맞춰서 설악산 예약한 거 정말 잘한 것 같아.",
+        "en": "Booking Seoraksan right in time for peak autumn foliage turned out to be a great call.",
+        "context": "Travel / Casual (-해)"
+      },
+      {
+        "ko": "본사 보고 일정에 딱 맞춰 최종 감사 보고서 작성을 완료했습니다.",
+        "en": "We finished drafting the final audit report right on schedule for the headquarters briefing.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-067",
+    "korean": "아슬아슬하게",
+    "pos": "Adverb",
+    "english": "Barely in time, by a hair's breadth",
+    "nuance": "Making a train, flight, or deadline with seconds or minutes to spare after a tense rush",
+    "sentences": [
+      {
+        "ko": "서울역에서 뛰어가서 부산행 KTX를 아슬아슬하게 탔어요.",
+        "en": "I sprinted through Seoul Station and barely caught the KTX to Busan.",
+        "context": "Travel / Polite (-해요)"
+      },
+      {
+        "ko": "주차장 입구에서 막히는 바람에 티오프 시간에 아슬아슬하게 도착했네.",
+        "en": "Getting stuck at the parking entrance meant I barely made it for our tee-off time.",
+        "context": "Sports / Casual (-해)"
+      },
+      {
+        "ko": "입찰 서류 접수 마감 5분 전에 아슬아슬하게 제출을 마쳤습니다.",
+        "en": "We narrowly completed submitting the bid documents five minutes before the cutoff.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-068",
+    "korean": "훌쩍",
+    "pos": "Adverb",
+    "english": "Rapidly, before you know it (time flying by)",
+    "nuance": "Evocative adverb capturing how years or seasons slip far past without feeling every step",
+    "sentences": [
+      {
+        "ko": "서울에 자리 잡고 산 지도 벌써 20년이 훌쩍 넘었어요.",
+        "en": "It's already been well over twenty years since I settled down in Seoul.",
+        "context": "Seoul Life / Polite (-해요)"
+      },
+      {
+        "ko": "정신없이 일하다 보니 반백 년이 훌쩍 지나가 버렸네.",
+        "en": "Working nonstop, half a century flew right past me.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "창립 30주년을 훌쩍 넘긴 지금까지 변함없는 성원을 보내 주셔서 감사드립니다.",
+        "en": "Thank you for your unwavering support well past our 30th anniversary.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-069",
+    "korean": "순식간에",
+    "pos": "Adverb",
+    "english": "In an instant, in the blink of an eye",
+    "nuance": "Emphasizes astonishing speed—a weekend vanishing, tickets selling out, or a situation turning",
+    "sentences": [
+      {
+        "ko": "사흘 연휴가 눈 깜짝할 새 순식간에 지나가 버렸어요.",
+        "en": "The three-day weekend vanished in the blink of an eye.",
+        "context": "Everyday / Polite (-해요)"
+      },
+      {
+        "ko": "유명 클래식 공연 예매 열리자마자 좋은 자리는 순식간에 매진됐어.",
+        "en": "As soon as tickets opened for that classical concert, the good seats sold out in an instant.",
+        "context": "Seoul Life / Casual (-해)"
+      },
+      {
+        "ko": "시장의 예상을 벗어난 금리 발표 직후 환율이 순식간에 급등하였습니다.",
+        "en": "Immediately after the unexpected rate announcement, the exchange rate surged in an instant.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-070",
+    "korean": "어느덧",
+    "pos": "Adverb",
+    "english": "Before one knows it, already (reflective)",
+    "nuance": "Poetic, warm adult tone for quietly realizing a season, year, or milestone has arrived",
+    "sentences": [
+      {
+        "ko": "어느덧 10월 중순이라 저녁에 한강 바람이 제법 쌀쌀하네요.",
+        "en": "Before I knew it, it's mid-October, and the evening breeze off the Han River is quite brisk.",
+        "context": "Seoul Life / Polite (-네요)"
+      },
+      {
+        "ko": "우리가 처음 골프 치러 다닌 지도 어느덧 10년이 다 되어 가네.",
+        "en": "Before we knew it, it's been almost ten years since we first started playing golf together.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "어느덧 올해도 마지막 분기를 앞두고 있어 연간 목표 달성 현황을 점검하고자 합니다.",
+        "en": "As we find ourselves approaching the final quarter of the year, I would like to review our annual target progress.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-071",
+    "korean": "벌써",
+    "pos": "Adverb",
+    "english": "Already",
+    "nuance": "Expresses surprise that something happened sooner or faster than expected",
+    "sentences": [
+      {
+        "ko": "얘기하다 보니 시간이 벌써 밤 10시가 넘었네요.",
+        "en": "Chatting away, it's already past 10 PM.",
+        "context": "Social / Polite (-네요)"
+      },
+      {
+        "ko": "어? 벌써 도착했어? 나 지금 막 주차장에 들어왔어.",
+        "en": "Oh, you're here already? I literally just pulled into the parking garage.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "차기 연도 글로벌 컨퍼런스 참가 신청이 벌써 80퍼센트 이상 마감되었습니다.",
+        "en": "Registration for next year's global conference is already more than 80 percent full.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-072",
+    "korean": "여태",
+    "pos": "Adverb",
+    "english": "Until now, all this time, still",
+    "nuance": "Stronger than 아직; expresses surprise, disbelief, or gentle impatience that something hasn't changed up to this point",
+    "sentences": [
+      {
+        "ko": "지난주에 보낸 견적서 회신이 여태 안 와서 한 번 더 확인해 봐야겠어요.",
+        "en": "We still haven't heard back on the quote we sent last week, so I need to follow up.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "점심시간이 훨씬 지났는데 여태 밥도 못 먹고 일하고 있었어?",
+        "en": "Lunchtime passed ages ago—have you really been working all this time without eating?",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "협약 체결 후 석 달이 지났으나 여태 구체적인 실행안이 제출되지 않았습니다.",
+        "en": "Three months have passed since the agreement was signed, yet no concrete action plan has been submitted so far.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-073",
+    "korean": "이제야",
+    "pos": "Adverb",
+    "english": "Only now, finally at last",
+    "nuance": "Carries relief or realization that something took a long time before finally happening",
+    "sentences": [
+      {
+        "ko": "연말 결산을 다 끝내고 나니 이제야 한숨 돌릴 여유가 생기네요.",
+        "en": "Only now that the year-end close is done do I finally have room to take a breather.",
+        "context": "Work / Polite (-네요)"
+      },
+      {
+        "ko": "오십 줄에 들어서고 나니까 이제야 혼자 보내는 주말이 얼마나 좋은지 알겠어.",
+        "en": "Only now in my fifties do I truly appreciate how wonderful a quiet solo weekend is.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "장기간 이어진 인허가 절차가 이제야 최종 마무리 단계에 접어들었습니다.",
+        "en": "The protracted licensing process has only now entered its final stage of completion.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-074",
+    "korean": "마침내",
+    "pos": "Adverb",
+    "english": "Finally, at last, eventually",
+    "nuance": "Elevated sense of culmination after sustained effort, patience, or anticipation",
+    "sentences": [
+      {
+        "ko": "반년 넘게 준비해 온 신규 브랜드가 마침내 다음 주에 문을 열어요.",
+        "en": "The new brand we've been preparing for over half a year is finally launching next week.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "몇 달을 기다린 끝에 마침내 그 와이너리 빈티지 한 병을 구했어.",
+        "en": "After waiting for months, I finally got my hands on a bottle of that winery's vintage.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "양사 간의 긴 협상 끝에 마침내 전략적 제휴 계약을 체결하게 되었습니다.",
+        "en": "After lengthy negotiations between both companies, we have finally signed the strategic partnership.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-075",
+    "korean": "끝내",
+    "pos": "Adverb",
+    "english": "In the end, ultimately",
+    "nuance": "Final outcome after a long struggle or wait, frequently paired with regret or unmet resolution",
+    "sentences": [
+      {
+        "ko": "끝까지 일정을 맞춰 보려 했지만 끝내 참석하지 못하게 됐어요.",
+        "en": "I tried until the very end to make my schedule work, but in the end I couldn't attend.",
+        "context": "Schedule / Polite (-해요)"
+      },
+      {
+        "ko": "비 그치길 기다렸는데 끝내 해가 안 떠서 그냥 카페에서 쉬다 왔어.",
+        "en": "I waited for the rain to stop, but the sun never came out in the end, so I just relaxed at a café.",
+        "context": "Everyday / Casual (-해)"
+      },
+      {
+        "ko": "세 차례에 걸쳐 재협의를 진행했으나 핵심 조건에 대해 끝내 합의에 이르지 못했습니다.",
+        "en": "We held three rounds of renegotiations, yet ultimately failed to reach an agreement on core terms.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-076",
+    "korean": "기어코",
+    "pos": "Adverb",
+    "english": "Eventually, no matter what, stubbornly",
+    "nuance": "Strong determination (or exasperation) that someone pushed through against all odds to make something happen",
+    "sentences": [
+      {
+        "ko": "연습량이 부족했는데도 포기하지 않더니 기어코 싱글 스코어를 기록했네요.",
+        "en": "Even without enough practice, you didn't give up and finally broke into single-digit golf scores.",
+        "context": "Sports / Polite (-네요)"
+      },
+      {
+        "ko": "그렇게 말렸는데도 기어코 비 오는 날 산에 올라갔다가 감기 걸렸어.",
+        "en": "Everyone tried to talk me out of it, yet I insisted on hiking in the rain and caught a cold.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "수차례의 시행착오를 거친 끝에 연구팀이 기어코 독자 기술 개발에 성공했습니다.",
+        "en": "After numerous rounds of trial and error, the research team succeeded in developing proprietary technology against all odds.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-077",
+    "korean": "오래간만에",
+    "pos": "Adverb",
+    "english": "After a long time, for the first time in ages",
+    "nuance": "Full, slightly warmer/more emphatic form of 오랜만에 when savoring a reunion or rare break",
+    "sentences": [
+      {
+        "ko": "오래간만에 옛 동료들과 만나서 시간 가는 줄 모르고 얘기했어요.",
+        "en": "I caught up with former colleagues for the first time in ages and completely lost track of time.",
+        "context": "Social / Polite (-해요)"
+      },
+      {
+        "ko": "주말에 오래간만에 알람 안 맞추고 늦잠 잤더니 몸이 가볍네.",
+        "en": "Sleeping in without an alarm on the weekend for the first time in ages left me feeling refreshed.",
+        "context": "Everyday / Casual (-해)"
+      },
+      {
+        "ko": "오래간만에 서울 본사를 방문해 주신 해외 지사장님들을 진심으로 환영합니다.",
+        "en": "We warmly welcome our overseas branch directors visiting Seoul headquarters for the first time in a long while.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-078",
+    "korean": "격주로",
+    "pos": "Adverb",
+    "english": "Every other week, biweekly",
+    "nuance": "Repeating on an alternating-week cadence—common for executive syncs, PT lessons, or wine/book clubs",
+    "sentences": [
+      {
+        "ko": "골프 레슨은 매주 가기엔 부담스러워서 격주로 받고 있어요.",
+        "en": "Weekly golf lessons felt like too much, so I'm taking them every other week.",
+        "context": "Sports / Polite (-해요)"
+      },
+      {
+        "ko": "우리 독서 모임은 격주로 토요일 오전에 서촌 카페에서 모여.",
+        "en": "Our book club meets every other Saturday morning at a café in Seochon.",
+        "context": "Social / Casual (-해)"
+      },
+      {
+        "ko": "실무 부담을 줄이기 위해 전체 점검 회의를 매주에서 격주로 조정하였습니다.",
+        "en": "To ease the operational burden, we adjusted the full review meeting from weekly to biweekly.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-079",
+    "korean": "정기적으로",
+    "pos": "Adverb",
+    "english": "Regularly, on a fixed schedule",
+    "nuance": "Scheduled, predictable intervals for health checkups, board meetings, maintenance, or reviews",
+    "sentences": [
+      {
+        "ko": "오십 대가 되면서부터는 1년에 한 번 정기적으로 종합 건강검진을 받아요.",
+        "en": "Ever since entering my fifties, I get a comprehensive medical checkup regularly once a year.",
+        "context": "Health / Polite (-해요)"
+      },
+      {
+        "ko": "좋은 사람들과 정기적으로 만나서 밥 먹는 게 제일 큰 활력이야.",
+        "en": "Meeting up regularly with good people over a meal is my biggest source of energy.",
+        "context": "Friends / Casual (-해)"
+      },
+      {
+        "ko": "당사는 매월 말 정기적으로 보안 점검 및 데이터 백업을 실시하고 있습니다.",
+        "en": "Our company regularly conducts security audits and data backups at the end of every month.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  },
+  {
+    "id": "time-080",
+    "korean": "비정기적으로",
+    "pos": "Adverb",
+    "english": "Irregularly, on an ad hoc basis",
+    "nuance": "Occurring as needed rather than on a fixed calendar—used for ad hoc briefings, pop-up events, or irregular shifts",
+    "sentences": [
+      {
+        "ko": "해외 자문 업무는 고정된 날짜 없이 필요할 때마다 비정기적으로 진행돼요.",
+        "en": "My overseas advisory work has no fixed dates and takes place on an ad hoc basis whenever needed.",
+        "context": "Work / Polite (-해요)"
+      },
+      {
+        "ko": "그 셰프가 비정기적으로 여는 와인 페어링 디너가 예약하기 엄청 힘들대.",
+        "en": "Apparently the wine pairing dinners that chef hosts irregularly are super hard to book.",
+        "context": "Dining / Casual (-해)"
+      },
+      {
+        "ko": "긴급 이슈 발생 시에는 정규 회의 외에도 비정기적으로 대책 회의를 소집합니다.",
+        "en": "When urgent issues arise, we convene ad hoc response meetings in addition to regular sessions.",
+        "context": "Work / Formal (-습니다)"
+      }
+    ]
+  }
+]

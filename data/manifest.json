@@ -1,0 +1,90 @@
+[
+  {
+    "id": "emotions",
+    "titleEn": "Emotions & Feelings",
+    "titleKo": "감정과 기분",
+    "icon": "💭",
+    "description": "Nuanced moods, quiet satisfaction, frustration, relief, and emotional depth in daily Seoul life.",
+    "file": "./data/emotions.json"
+  },
+  {
+    "id": "food",
+    "titleEn": "Taste, Food & Restaurants",
+    "titleKo": "맛 · 음식 · 식당",
+    "icon": "🍲",
+    "description": "Textures, rich flavors, ordering, dining etiquette, and talking about great spots in Seoul.",
+    "file": "./data/food.json"
+  },
+  {
+    "id": "sports",
+    "titleEn": "Sports, Coaching & Athletics",
+    "titleKo": "스포츠 · 코칭 · 운동",
+    "icon": "🏃",
+    "description": "Training, team dynamics, technique, stamina, and encouraging teammates or players.",
+    "file": "./data/sports.json"
+  },
+  {
+    "id": "relationships",
+    "titleEn": "Relationships, Dating & Profiles",
+    "titleKo": "인간관계 · 연애 · 프로필",
+    "icon": "🤝",
+    "description": "Building trust, social chemistry, boundaries, dating, and describing personality traits.",
+    "file": "./data/relationships.json"
+  },
+  {
+    "id": "transit",
+    "titleEn": "Public Transit, Driving & Meeting Up",
+    "titleKo": "대중교통 · 운전 · 약속",
+    "icon": "🚇",
+    "description": "Navigating Seoul subways, traffic, parking, directions, and coordinating meetups.",
+    "file": "./data/transit.json"
+  },
+  {
+    "id": "time",
+    "titleEn": "Time & Scheduling",
+    "titleKo": "시간 · 기간 · 일정",
+    "icon": "🗓️",
+    "description": "Deadlines, rescheduling, frequency, routines, and managing a busy calendar.",
+    "file": "./data/time.json"
+  },
+  {
+    "id": "business",
+    "titleEn": "Business Meetings, Transactions & Work",
+    "titleKo": "비즈니스 · 미팅 · 업무",
+    "icon": "💼",
+    "description": "Negotiations, executive briefings, proposals, partnerships, and professional communication.",
+    "file": "./data/business.json"
+  },
+  {
+    "id": "connectors",
+    "titleEn": "Conversational Connectors & Nuance",
+    "titleKo": "연결 표현 · 추임새",
+    "icon": "💬",
+    "description": "Natural discourse markers, softeners, pivots, and filler expressions used by native speakers.",
+    "file": "./data/connectors.json"
+  },
+  {
+    "id": "health",
+    "titleEn": "Health, Conditioning & Recovery",
+    "titleKo": "건강 · 컨디션 · 회복",
+    "icon": "🩺",
+    "description": "Checkups, energy levels, sleep, aches, recovery, and staying in top shape.",
+    "file": "./data/health.json"
+  },
+  {
+    "id": "housing",
+    "titleEn": "Housing, Errands & Seoul Life",
+    "titleKo": "주거 · 생활 · 심부름",
+    "icon": "🏙️",
+    "description": "Apartments, banking, deliveries, repairs, and handling everyday errands in Korea.",
+    "file": "./data/housing.json"
+  },
+  {
+    "id": "smalltalk",
+    "titleEn": "Small Talk, Media & Weekend Plans",
+    "titleKo": "스몰토크 · 문화 · 여가",
+    "icon": "☕",
+    "description": "Exhibitions, films, travel, weather, hobbies, and relaxed weekend conversation.",
+    "file": "./data/smalltalk.json"
+  }
+]
